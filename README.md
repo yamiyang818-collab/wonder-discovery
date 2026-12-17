@@ -26,5 +26,11 @@
 - 不复制整篇受版权保护的文章；以摘要、短引文和链接为主。
 - 每期独立归档，不覆盖历史。
 
+## 一键导入腾讯云 EdgeOne Makers
+
+[![使用 EdgeOne Makers 部署](https://cdnstatic.tencentcs.com/edgeone/pages/deploy.svg)](https://console.cloud.tencent.com/edgeone/makers/new?repository-url=https%3A%2F%2Fgithub.com%2Fyamiyang818-collab%2Fwonder-discovery)
+
+点击上方按钮后，在腾讯云控制台确认 GitHub 授权并选择本仓库。纯静态 HTML 项目无需安装依赖或构建命令，输出目录使用仓库根目录（`.`）。选择加速区域后点击开始部署。首次成功部署后，EdgeOne 会监听所选分支的新提交并自动重新部署。
+
 ## 自动化状态
 当前仓库已具备静态站点基础与历史内容目录。EdgeOne Pages 的 GitHub 授权、项目创建和首次公网部署仍需在腾讯云控制台完成；未验证前不声称已上线。
