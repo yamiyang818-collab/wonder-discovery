@@ -2,7 +2,11 @@
   {
     "date": "2026-12-17",
     "day": 2,
-    "title": "知识如何转化为社会能力？",
-    "path": "issues/2026-12-17.md"
+    "title": {
+      "zh": "知识如何转化为社会能力？",
+      "en": "How does knowledge become a capability in society?"
+    },
+    "htmlPath": "issues/2026-12-17.html",
+    "markdownPath": "issues/2026-12-17.md"
   }
 ]
