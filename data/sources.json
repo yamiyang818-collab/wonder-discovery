@@ -11,14 +11,20 @@
         "zh": "竞争政策",
         "en": "Competition"
       },
-      "institution": "OECD",
+      "institution": {
+        "zh": "经济合作与发展组织",
+        "en": "Organisation for Economic Co-operation and Development"
+      },
       "pageType": {
         "zh": "持续更新的主题介绍页",
         "en": "Continuously updated topic page"
       },
       "sourceUrl": "https://www.oecd.org/en/topics/competition.html",
       "captureDate": "2026-12-17",
-      "licenseStatus": "OECD Open Access Policy: most written content published from 2024-07-01 generally CC BY 4.0; page-specific and third-party exceptions must be checked.",
+      "licenseStatus": {
+        "zh": "OECD开放获取政策说明：2024年7月1日后发布的大多数书面内容通常适用CC BY 4.0，但具体页面可能存在例外或第三方材料，必须核对版权标识。",
+        "en": "The OECD Open Access Policy states that most written content published from 1 July 2024 is generally under CC BY 4.0, but page-specific exceptions or third-party materials may apply. Check the specific copyright notice."
+      },
       "localFile": "sources/oecd-competition-snapshot.html",
       "keyPoints": [
         {
