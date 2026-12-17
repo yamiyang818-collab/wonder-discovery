@@ -1,0 +1,43 @@
+{
+  "capturedAt": "2026-12-17",
+  "language": [
+    "zh-CN",
+    "en"
+  ],
+  "records": [
+    {
+      "id": "oecd-competition-topic-2026-12-17",
+      "title": {
+        "zh": "竞争政策",
+        "en": "Competition"
+      },
+      "institution": "OECD",
+      "pageType": {
+        "zh": "持续更新的主题介绍页",
+        "en": "Continuously updated topic page"
+      },
+      "sourceUrl": "https://www.oecd.org/en/topics/competition.html",
+      "captureDate": "2026-12-17",
+      "licenseStatus": "OECD Open Access Policy: most written content published from 2024-07-01 generally CC BY 4.0; page-specific and third-party exceptions must be checked.",
+      "localFile": "../sources/oecd-competition-snapshot.html",
+      "keyPoints": [
+        {
+          "zh": "竞争法、有效执法和竞争政策有助于消费者福利、经济增长、市场灵活性和创新。",
+          "en": "Competition law, effective enforcement and competition policy support consumer welfare, economic growth, market flexibility and innovation."
+        },
+        {
+          "zh": "竞争市场通过质量、价格、选择和创新激励改善消费者与企业结果。",
+          "en": "Competitive markets improve outcomes through quality, prices, choice and incentives to innovate."
+        },
+        {
+          "zh": "竞争执法针对卡特尔、滥用市场支配地位和反竞争并购。",
+          "en": "Competition enforcement addresses cartels, abuses of dominance and anti-competitive mergers."
+        },
+        {
+          "zh": "数字化带来平台生态、数据使用和市场边界变化等挑战。",
+          "en": "Digitalisation creates challenges involving platform ecosystems, data use and changing market boundaries."
+        }
+      ]
+    }
+  ]
+}
