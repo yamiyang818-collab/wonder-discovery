@@ -1,49 +1,57 @@
 # 惊奇与探索｜Wonder & Discovery
 
-**一个综合性的双语探索与成长系统。 / An integrated bilingual exploration and growth system.**
+**一座开放、可漫游、可共同建设的知识探索岛。 / An open island of knowledge to explore and build together.**
 
-惊奇与探索不是文章集合或电子图书馆，而是以真实问题为起点，连接科学、技术、经济、社会、人文、哲学、艺术与语言的长期学习系统。 / Wonder & Discovery is not merely an article collection or digital library. It is a long-term learning system built around real questions and connections across science, technology, economics, society, the humanities, philosophy, art and language.
+这里不是一门需要按时完成的课程，也不是追逐热点的资讯流。它从真实问题出发，穿过科学、技术、自然、社会、哲学、艺术与文化，让好奇心成为理解世界、独立思考、创造作品和建立连接的起点。 / This is neither a course to rush through nor a feed chasing trends. It begins with real questions and wanders across science, technology, nature, society, philosophy, art and culture, turning curiosity into understanding, independent thought, original work and human connection.
 
-## 项目结构 / Project structure
+## 体验入口 / Start here
 
-- `index.html`：双语探索首页、学习系统、知识领域、学习打卡和本地资料检索。 / Bilingual homepage, learning system, knowledge fields, check-ins and local resource search.
-- `issues/YYYY-MM-DD.html`：按日期独立保存的双语课程页面。 / Date-based bilingual lesson archives.
-- `issues/YYYY-MM-DD.md`：课程Markdown原始记录。 / Markdown source records for lessons.
-- `reading/*.html`：双语专题阅读和研究导读，全部为仓库内静态页面。 / Bilingual thematic readings and research guides, stored as static local pages.
-- `sources/*.html`：从公开来源采集并整理的静态来源档案，含双语内容、采集日期、出处和版权说明。 / Static source records captured and curated from public sources, including bilingual content, capture dates, attribution and copyright notes.
-- `data/sources.json`：本地静态资料索引，供站内搜索使用。 / Local static source index used by site search.
-- `assets/`：本地图片、字体等静态资源。 / Local images, fonts and other static assets.
+- `index.html` — 探索岛首页：今日奇问、随机探索、主题远征、创造工坊、静态知识收藏、站内搜索与英文朗读。 / The island homepage: daily questions, random discovery, expeditions, creative challenges, static library, local search and English listening.
+- `field-guide.html` — 探索指南：发现问题、寻找证据、绘制机制、挑战观点、创造作品。 / Field guide: notice questions, find evidence, map mechanisms, challenge ideas and create work.
+- `commons.html` — 开放公地：公开阅读、分享邀请卡、共同创作原则与社区建设说明。 / The Commons: public reading, shareable invitations, collaboration principles and the roadmap for community building.
 
-## 双语标准 / Bilingual standard
+## 内容与档案 / Content and archive
 
-- 所有导航、按钮、栏目标题、正文、图注、学习提示和资料元数据均提供中文与英文。 / All navigation, buttons, section headings, body text, captions, learning prompts and source metadata are provided in Chinese and English.
-- 中文与英文按段落或内容单元对应，不以零散英文标签代替完整双语内容。 / Chinese and English are paired by paragraph or content unit; isolated English labels do not count as bilingual content.
-- 英文段落支持调用设备提供的 English (United Kingdom) 语音；语音质量取决于浏览器和设备。 / English paragraphs can be read using an available English (United Kingdom) system voice; voice quality depends on the browser and device.
+- `issues/YYYY-MM-DD.html` — 按日期独立保存的双语探索记录。 / Date-based bilingual exploration issues.
+- `issues/YYYY-MM-DD.md` — 对应的Markdown原始记录。 / Corresponding Markdown source records.
+- `reading/*.html` — 双语专题阅读和研究导读。 / Bilingual thematic readings and research guides.
+- `sources/*.html` — 本地静态来源档案，记录来源、采集日期、双语要点、编辑解释和版权说明。 / Local static source records with attribution, capture dates, bilingual key points, editorial interpretation and copyright notes.
+- `data/sources.json` — 来源元数据。 / Source metadata.
+- `data/search-index.json` — 本地双语搜索索引。 / Local bilingual search index.
+
+## 设计原则 / Design principles
+
+1. **问题优先 / Questions first** — 不按僵硬学科边界限制探索；从问题出发，跨领域建立连接。 / Do not let rigid disciplinary boundaries constrain exploration; begin with questions and connect fields.
+2. **证据优先 / Evidence first** — 区分原始证据、专业解释、编辑推断和个人观点。 / Distinguish primary evidence, expert interpretation, editorial inference and personal opinion.
+3. **作品导向 / Make things** — 把理解变成图解、短文、实验、模型、观察记录或其他可检查的作品。 / Turn understanding into diagrams, essays, experiments, models, field notes or other inspectable work.
+4. **允许修正 / Revision is progress** — 保留不确定性、反例和重要修订，不把改变看法当作失败。 / Preserve uncertainty, counterexamples and important revisions; changing one's mind is not failure.
+5. **不以打卡替代学习 / No streaks as a proxy** — 不用速度、排名或连续打卡衡量探索质量。 / Do not measure exploration by speed, rankings or streaks.
+6. **开放分享 / Open sharing** — 鼓励分享问题、来源和原创作品，尊重署名、隐私与授权。 / Encourage sharing questions, sources and original work while respecting attribution, privacy and licences.
+
+## 双语与朗读 / Bilingual and listening support
+
+- 所有主要页面的导航、标题、说明、学习提示和正文采用中英对应内容。 / Navigation, headings, explanations, learning prompts and body text on the main pages are paired in Chinese and English.
+- 英文段落提供单段及整页朗读按钮，优先选择设备可用的 English (United Kingdom) 语音。实际音色取决于浏览器和操作系统。 / English paragraphs provide individual and full-page playback, preferring an available English (United Kingdom) system voice. Voice quality depends on the browser and operating system.
 
 ## 静态资料原则 / Static resource policy
 
-- 网站内的专题阅读、历史课程和来源资料均保存为本地HTML、JSON或Markdown文件。 / Thematic readings, historical lessons and source records are stored as local HTML, JSON or Markdown files.
-- 页面不嵌入源网站，不把阅读链接直接指向源网页，不依赖远程脚本或未经授权的API。 / Pages do not embed source websites, reading links do not redirect to source webpages, and the site does not depend on remote scripts or unauthorised APIs.
-- 每份来源档案记录机构、标题、来源地址（作为出处文本）、采集日期、页面性质和授权说明。 / Each source record documents the institution, title, source address as attribution text, capture date, page type and licensing note.
-- 只有在具体许可允许时才复制或翻译原文；否则使用摘要、必要短引文和独立解释。 / Original text is copied or translated only where the specific licence permits it; otherwise, use summaries, necessary short quotations and original analysis.
-- OECD开放获取政策说明：2024年7月1日后发布的大多数书面内容通常采用CC BY 4.0，但可能存在例外或第三方材料；必须逐项核对具体版权声明。 / The OECD Open Access Policy states that most written content published from 1 July 2024 is generally under CC BY 4.0, subject to exceptions and third-party material; specific copyright notices must be checked.
+- 阅读页、课程档案、来源资料和搜索索引均存储在仓库中，以静态HTML、JSON或Markdown呈现。 / Reading pages, issue archives, source records and search indexes are stored in this repository as static HTML, JSON or Markdown.
+- 页面不嵌入来源网站，不依赖远程脚本或未经授权的API。 / Pages do not embed source websites or depend on remote scripts or unauthorised APIs.
+- 每份来源档案尽可能记录机构、标题、原始出处、采集日期、页面性质和授权说明。 / Each source record documents the institution, title, original attribution, capture date, page type and licensing note wherever possible.
+- 静态保存不等于自动获得版权。只有在具体许可允许时才复制或翻译原文；否则使用摘要、必要短引文和独立解释。 / Static preservation does not grant copyright. Reproduce or translate source text only where the specific licence permits; otherwise use summaries, necessary short quotations and original analysis.
 
-## 本地预览 / Local preview
+## 开放公地当前阶段 / Current stage of the Commons
 
-直接用浏览器打开 `index.html` 可查看静态页面；本地文件模式下浏览器可能限制JSON搜索读取，建议通过本地静态服务器预览。 / Open `index.html` in a browser to view the static site. Browsers may restrict JSON search in local-file mode, so a local static server is recommended.
+网站当前支持公开阅读、页面链接分享和可复制的探索邀请卡；尚未接入用户账号、评论区或自动投稿系统。任何后续社区功能都应先明确隐私、审核、署名、授权和内容管理规则。 / The site currently supports public reading, page sharing and a copyable exploration invitation. User accounts, comments and automated submissions are not yet connected. Any future community features must first define privacy, moderation, attribution, licensing and content-management rules.
 
-## GitHub Pages部署 / GitHub Pages deployment
+## 本地预览与部署 / Local preview and deployment
 
-仓库默认分支为 `main`，静态网站入口为根目录 `index.html`。每次提交到已配置的发布分支后，GitHub Pages会按仓库设置发布。 / The default branch is `main`, and the static site entry point is the root `index.html`. GitHub Pages publishes commits to the configured deployment branch according to repository settings.
+直接通过浏览器访问GitHub Pages发布地址即可使用。若在本地文件模式打开，部分浏览器可能限制JSON读取；建议通过本地静态服务器预览。 / Visit the published GitHub Pages address to use the site. When opening files directly from disk, some browsers may restrict JSON loading; a local static server is recommended for preview.
 
-## 编辑原则 / Editorial principles
+## 编辑标准 / Editorial standards
 
-- 一手来源优先，区分研究结论、机构观点与编辑解释。 / Prefer primary sources and distinguish research findings, institutional positions and editorial interpretation.
-- 明确区分发布日期、事件发生时间和本地采集时间。 / Distinguish publication dates, event dates and local capture dates.
-- 每个核心判断尽可能给出证据、反例、适用边界和不确定性。 / Provide evidence, counterexamples, scope conditions and uncertainty for major claims wherever possible.
+- 优先选择原始研究、经典著作、机构报告、原始数据和可核验的一手资料。 / Prioritise original research, classic works, institutional reports, original data and verifiable primary materials.
+- 区分发布日期、事件时间和本地采集时间。 / Distinguish publication dates, event dates and local capture dates.
+- 重大判断尽可能提供证据、反例、适用边界与不确定性。 / Provide evidence, counterexamples, scope conditions and uncertainty for important claims.
 - 不把经典著作冒充新闻，不把观点写成事实。 / Never present classic works as news or opinions as facts.
-- 历史课程按日期独立归档，不覆盖已发布内容。 / Archive each lesson independently by date; never overwrite published history.
-
-## 部署与状态 / Deployment and status
-
-网站托管配置由GitHub Pages仓库设置管理。代码提交成功不等于发布检查完成；如需确认公网更新，应在部署完成后访问网站验证。 / Hosting is managed through the repository's GitHub Pages settings. A successful code commit does not itself prove that the public deployment has completed; verify the live site after deployment.
+- 历史内容按日期独立归档，不覆盖已发布记录。 / Archive historical content by date and never overwrite published records.
