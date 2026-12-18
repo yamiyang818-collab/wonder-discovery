@@ -6,6 +6,8 @@
 
 ## 体验入口 / Start here
 
+- `explore.html` — 多层级探索地图：领域 → 主题 → 核心问题 → 机制与证据；包含 90 个节点、面包屑、树形导航、站内搜索和跨层级跳转。 / Multi-level atlas: fields → topics → questions → mechanisms and evidence, with 90 nodes, breadcrumbs, tree navigation, search and cross-level links.
+
 - `index.html` — 探索岛首页：今日奇问、随机探索、主题远征、创造工坊、静态知识收藏、站内搜索与英文朗读。 / The island homepage: daily questions, random discovery, expeditions, creative challenges, static library, local search and English listening.
 - `field-guide.html` — 探索指南：发现问题、寻找证据、绘制机制、挑战观点、创造作品。 / Field guide: notice questions, find evidence, map mechanisms, challenge ideas and create work.
 - `commons.html` — 开放公地：公开阅读、分享邀请卡、共同创作原则与社区建设说明。 / The Commons: public reading, shareable invitations, collaboration principles and the roadmap for community building.
