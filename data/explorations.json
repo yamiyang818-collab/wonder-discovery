@@ -26,11 +26,13 @@
       "sections": [
         {
           "title": "这条路径关注什么",
-          "body": "从地球深处到生命网络，理解自然系统如何形成、运行与演化。"
+          "body": "从地球深处到生命网络，理解自然系统如何形成、运行与演化。",
+          "bodyEn": "Explore how natural systems form, function and evolve, from Earth's interior to interconnected webs of life."
         },
         {
           "title": "如何继续",
-          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
+          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Explore how natural systems form, function and evolve, from Earth's interior to interconnected webs of life.",
@@ -51,11 +53,13 @@
       "sections": [
         {
           "title": "本主题的核心",
-          "body": "从海底地形追踪板块构造、地幔对流与地球演化。"
+          "body": "从海底地形追踪板块构造、地幔对流与地球演化。",
+          "bodyEn": "Trace plate tectonics, mantle convection and Earth's evolution through the landscapes of the ocean floor."
         },
         {
           "title": "建议的探索顺序",
-          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Trace plate tectonics, mantle convection and Earth's evolution through the landscapes of the ocean floor.",
@@ -86,19 +90,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "板块拉开 → 热地幔上涌 → 压力下降发生部分熔融 → 岩浆补充并冷却 → 新洋壳形成 → 海底向两侧扩张。"
+          "body": "板块拉开 → 热地幔上涌 → 压力下降发生部分熔融 → 岩浆补充并冷却 → 新洋壳形成 → 海底向两侧扩张。",
+          "bodyEn": "Plates separate; hot mantle rises; pressure drops and partial melting occurs; magma cools to form new oceanic crust; the seafloor spreads outward."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "关键证据包括洋中脊两侧近似对称的磁异常条带、海洋地壳年龄随离脊距离增加，以及热流和地震活动分布。"
+          "body": "关键证据包括洋中脊两侧近似对称的磁异常条带、海洋地壳年龄随离脊距离增加，以及热流和地震活动分布。",
+          "bodyEn": "Evidence includes symmetrical magnetic stripes on both sides of ridges, older oceanic crust farther from the ridge, and distinctive heat-flow and earthquake patterns."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "不同洋中脊的扩张速率、岩浆供给和断层作用不同；慢速扩张洋中脊可能出现更复杂的构造地貌。"
+          "body": "不同洋中脊的扩张速率、岩浆供给和断层作用不同；慢速扩张洋中脊可能出现更复杂的构造地貌。",
+          "bodyEn": "Ridges differ in spreading rate, magma supply and faulting. Slow-spreading ridges can have especially complex tectonic topography."
         }
       ],
       "enDesc": "Mid-ocean ridges are vast seafloor mountain systems formed mainly at divergent plate boundaries. As plates separate, mantle material rises, undergoes decompression melting and creates new oceanic crust.",
-      "enLead": "Mid-ocean ridges are vast seafloor mountain systems formed mainly at divergent plate boundaries. As plates separate, mantle material rises, undergoes decompression melting and creates new oceanic crust."
+      "enLead": "Mid-ocean ridges are vast seafloor mountain systems formed mainly at divergent plate boundaries. As plates separate, mantle material rises, undergoes decompression melting and creates new oceanic crust.",
+      "enMechanism": "Plates separate; hot mantle rises; pressure drops and partial melting occurs; magma cools to form new oceanic crust; the seafloor spreads outward.",
+      "enEvidence": "Evidence includes symmetrical magnetic stripes on both sides of ridges, older oceanic crust farther from the ridge, and distinctive heat-flow and earthquake patterns.",
+      "enLimits": "Ridges differ in spreading rate, magma supply and faulting. Slow-spreading ridges can have especially complex tectonic topography."
     },
     "ocean-earth-q1-d1": {
       "id": "ocean-earth-q1-d1",
@@ -113,11 +123,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "地幔并非整体熔化，而是在特定温压条件下发生部分熔融；熔融程度、含水量和地幔成分会影响岩浆供给。"
+          "body": "地幔并非整体熔化，而是在特定温压条件下发生部分熔融；熔融程度、含水量和地幔成分会影响岩浆供给。",
+          "bodyEn": "The mantle does not melt all at once. It undergoes partial melting under particular pressure and temperature conditions; the degree of melting, water content and mantle composition influence magma supply."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -140,11 +152,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "海底磁条带记录地磁场反转，结合海底岩石测年和沉积物厚度，构成海底扩张的重要证据链。"
+          "body": "海底磁条带记录地磁场反转，结合海底岩石测年和沉积物厚度，构成海底扩张的重要证据链。",
+          "bodyEn": "Magnetic stripes on the ocean floor record reversals of Earth's magnetic field. Combined with rock dating and sediment thickness, they provide key evidence for seafloor spreading."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -179,19 +193,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "板块汇聚 → 较冷较密的海洋岩石圈弯曲下沉 → 海沟形成 → 板片继续进入地幔 → 脱水、地震与弧前/火山弧过程发展。"
+          "body": "板块汇聚 → 较冷较密的海洋岩石圈弯曲下沉 → 海沟形成 → 板片继续进入地幔 → 脱水、地震与弧前/火山弧过程发展。",
+          "bodyEn": "Plates converge; dense oceanic lithosphere bends and sinks; a trench forms; the slab descends into the mantle, driving dehydration, earthquakes and volcanic-arc processes."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "海沟地形、地震震源深度沿倾斜带分布、地震层析成像及火山弧地球化学特征共同支持俯冲模型。"
+          "body": "海沟地形、地震震源深度沿倾斜带分布、地震层析成像及火山弧地球化学特征共同支持俯冲模型。",
+          "bodyEn": "Trench topography, inclined earthquake zones, seismic tomography and the geochemistry of volcanic arcs jointly support the subduction model."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "并非所有汇聚边界都形成相同形态；板片年龄、速度、角度、沉积物和上覆板块性质都会影响系统结构。"
+          "body": "并非所有汇聚边界都形成相同形态；板片年龄、速度、角度、沉积物和上覆板块性质都会影响系统结构。",
+          "bodyEn": "Not all convergent boundaries look alike. Slab age, speed, dip, sediment and the overriding plate all influence the system."
         }
       ],
       "enDesc": "Deep-sea trenches usually form at convergent plate boundaries. When dense oceanic lithosphere bends and sinks beneath another plate, it creates a long, narrow depression on the seafloor.",
-      "enLead": "Deep-sea trenches usually form at convergent plate boundaries. When dense oceanic lithosphere bends and sinks beneath another plate, it creates a long, narrow depression on the seafloor."
+      "enLead": "Deep-sea trenches usually form at convergent plate boundaries. When dense oceanic lithosphere bends and sinks beneath another plate, it creates a long, narrow depression on the seafloor.",
+      "enMechanism": "Plates converge; dense oceanic lithosphere bends and sinks; a trench forms; the slab descends into the mantle, driving dehydration, earthquakes and volcanic-arc processes.",
+      "enEvidence": "Trench topography, inclined earthquake zones, seismic tomography and the geochemistry of volcanic arcs jointly support the subduction model.",
+      "enLimits": "Not all convergent boundaries look alike. Slab age, speed, dip, sediment and the overriding plate all influence the system."
     },
     "ocean-earth-q2-d1": {
       "id": "ocean-earth-q2-d1",
@@ -206,11 +226,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "冷却后的海洋岩石圈整体密度增加，负浮力可驱动其下沉；板片自身重量也会对俯冲产生拉力。"
+          "body": "冷却后的海洋岩石圈整体密度增加，负浮力可驱动其下沉；板片自身重量也会对俯冲产生拉力。",
+          "bodyEn": "As oceanic lithosphere cools, its overall density increases. This negative buoyancy helps pull it down, while the weight of the descending slab can add slab-pull force."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -233,11 +255,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "板片界面摩擦滑动可产生地震；板片释放的流体促进上覆地幔楔熔融，为火山弧提供岩浆。"
+          "body": "板片界面摩擦滑动可产生地震；板片释放的流体促进上覆地幔楔熔融，为火山弧提供岩浆。",
+          "bodyEn": "Frictional slip along the plate interface can generate earthquakes. Fluids released by the descending slab promote melting in the overlying mantle wedge, supplying magma to volcanic arcs."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -262,11 +286,13 @@
       "sections": [
         {
           "title": "本主题的核心",
-          "body": "探索没有阳光的生态系统如何获取能量并维持生命。"
+          "body": "探索没有阳光的生态系统如何获取能量并维持生命。",
+          "bodyEn": "Explore how ecosystems without sunlight obtain energy and sustain complex forms of life."
         },
         {
           "title": "建议的探索顺序",
-          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Explore how ecosystems without sunlight obtain energy and sustain complex forms of life.",
@@ -297,19 +323,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "海水渗入地壳并受热 → 与岩石反应获得化学物质 → 热液喷出 → 微生物氧化硫化物等获取能量 → 有机物合成并进入食物网。"
+          "body": "海水渗入地壳并受热 → 与岩石反应获得化学物质 → 热液喷出 → 微生物氧化硫化物等获取能量 → 有机物合成并进入食物网。",
+          "bodyEn": "Seawater enters the crust and is heated; reactions with rocks change its chemistry; hydrothermal fluids rise; microbes use chemical energy to build organic matter, which enters the food web."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "喷口流体化学、微生物基因组、稳定同位素、共生组织和原位生态观察构成证据链。"
+          "body": "喷口流体化学、微生物基因组、稳定同位素、共生组织和原位生态观察构成证据链。",
+          "bodyEn": "Evidence comes from vent-fluid chemistry, microbial genomes, stable isotopes, symbiotic tissues and observations made in the deep sea."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "不同喷口的化学组成差异很大；生态系统对温度、毒性、氧气和喷口活动变化十分敏感。"
+          "body": "不同喷口的化学组成差异很大；生态系统对温度、毒性、氧气和喷口活动变化十分敏感。",
+          "bodyEn": "Vent chemistry varies greatly between sites. Ecosystems can be sensitive to temperature, toxicity, oxygen and changes in vent activity."
         }
       ],
       "enDesc": "Hydrothermal-vent ecosystems do not rely primarily on sunlight-driven photosynthesis. Microbes use chemical energy from reduced compounds to drive chemosynthesis and support complex food webs.",
-      "enLead": "Hydrothermal-vent ecosystems do not rely primarily on sunlight-driven photosynthesis. Microbes use chemical energy from reduced compounds to drive chemosynthesis and support complex food webs."
+      "enLead": "Hydrothermal-vent ecosystems do not rely primarily on sunlight-driven photosynthesis. Microbes use chemical energy from reduced compounds to drive chemosynthesis and support complex food webs.",
+      "enMechanism": "Seawater enters the crust and is heated; reactions with rocks change its chemistry; hydrothermal fluids rise; microbes use chemical energy to build organic matter, which enters the food web.",
+      "enEvidence": "Evidence comes from vent-fluid chemistry, microbial genomes, stable isotopes, symbiotic tissues and observations made in the deep sea.",
+      "enLimits": "Vent chemistry varies greatly between sites. Ecosystems can be sensitive to temperature, toxicity, oxygen and changes in vent activity."
     },
     "deep-life-q1-d1": {
       "id": "deep-life-q1-d1",
@@ -324,11 +356,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "两者都能把无机碳转化为有机物，但能量来源不同：光合作用使用光能，化能合成使用无机化学反应释放的能量。"
+          "body": "两者都能把无机碳转化为有机物，但能量来源不同：光合作用使用光能，化能合成使用无机化学反应释放的能量。",
+          "bodyEn": "Both processes can convert inorganic carbon into organic matter, but photosynthesis captures light energy while chemosynthesis uses energy released by chemical reactions."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -351,11 +385,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "部分管虫、贝类等宿主提供稳定环境和原料，体内共生微生物提供有机营养，双方形成高度依赖的关系。"
+          "body": "部分管虫、贝类等宿主提供稳定环境和原料，体内共生微生物提供有机营养，双方形成高度依赖的关系。",
+          "bodyEn": "Some hosts, including tube worms and clams, provide symbiotic microbes with a stable habitat and raw materials. The microbes supply organic nutrients, creating a close partnership."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -390,19 +426,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "环境压力筛选 → 分子结构与细胞膜调整 → 感觉系统和行为改变 → 能量预算与繁殖策略适应。"
+          "body": "环境压力筛选 → 分子结构与细胞膜调整 → 感觉系统和行为改变 → 能量预算与繁殖策略适应。",
+          "bodyEn": "Environmental pressure favours molecular and physiological adaptations; proteins and membranes maintain function; sensory systems and behaviour adjust; organisms balance energy, feeding and reproduction."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "深海采样、压力舱实验、基因组比较和原位影像帮助研究适应机制。"
+          "body": "深海采样、压力舱实验、基因组比较和原位影像帮助研究适应机制。",
+          "bodyEn": "Deep-sea sampling, pressure-chamber experiments, comparative genomics and in-situ imaging help researchers investigate these adaptations."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "不同深度和谱系的适应策略差异明显；实验室减压后观察可能无法完整代表原位生理状态。"
+          "body": "不同深度和谱系的适应策略差异明显；实验室减压后观察可能无法完整代表原位生理状态。",
+          "bodyEn": "Strategies differ across depths and evolutionary lineages. Laboratory observations after decompression may not fully represent life in its natural environment."
         }
       ],
       "enDesc": "Deep-sea animals face intense hydrostatic pressure, cold, scarce food and little light. They have evolved adaptations in cell membranes, pressure-stable proteins, sensory systems and energy use.",
-      "enLead": "Deep-sea animals face intense hydrostatic pressure, cold, scarce food and little light. They have evolved adaptations in cell membranes, pressure-stable proteins, sensory systems and energy use."
+      "enLead": "Deep-sea animals face intense hydrostatic pressure, cold, scarce food and little light. They have evolved adaptations in cell membranes, pressure-stable proteins, sensory systems and energy use.",
+      "enMechanism": "Environmental pressure favours molecular and physiological adaptations; proteins and membranes maintain function; sensory systems and behaviour adjust; organisms balance energy, feeding and reproduction.",
+      "enEvidence": "Deep-sea sampling, pressure-chamber experiments, comparative genomics and in-situ imaging help researchers investigate these adaptations.",
+      "enLimits": "Strategies differ across depths and evolutionary lineages. Laboratory observations after decompression may not fully represent life in its natural environment."
     },
     "deep-life-q2-d1": {
       "id": "deep-life-q2-d1",
@@ -417,11 +459,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "高压会改变蛋白质构象与分子相互作用；深海生物可能通过相容性溶质和蛋白质序列特征维持功能。"
+          "body": "高压会改变蛋白质构象与分子相互作用；深海生物可能通过相容性溶质和蛋白质序列特征维持功能。",
+          "bodyEn": "High pressure can alter protein structure and molecular interactions. Deep-sea organisms may preserve protein function through compatible solutes and distinctive protein sequences."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -444,11 +488,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "生物发光可用于捕食、伪装、交流和防御，其颜色、强度和控制机制随生态位而异。"
+          "body": "生物发光可用于捕食、伪装、交流和防御，其颜色、强度和控制机制随生态位而异。",
+          "bodyEn": "Bioluminescence can support predation, camouflage, communication and defence. Its colour, intensity and control mechanisms vary with an organism's ecological niche."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -473,11 +519,13 @@
       "sections": [
         {
           "title": "这条路径关注什么",
-          "body": "从计算基础到智能系统，理解机器如何学习、推断并影响现实世界。"
+          "body": "从计算基础到智能系统，理解机器如何学习、推断并影响现实世界。",
+          "bodyEn": "Understand how machines learn, reason and affect the real world, from computing foundations to intelligent systems."
         },
         {
           "title": "如何继续",
-          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
+          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Understand how machines learn, reason and affect the real world, from computing foundations to intelligent systems.",
@@ -498,11 +546,13 @@
       "sections": [
         {
           "title": "本主题的核心",
-          "body": "拆开数据、表示、训练、推理与工具使用，理解模型能力从何而来。"
+          "body": "拆开数据、表示、训练、推理与工具使用，理解模型能力从何而来。",
+          "bodyEn": "Unpack data, representations, training, inference and tool use to understand where model capabilities come from."
         },
         {
           "title": "建议的探索顺序",
-          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Unpack data, representations, training, inference and tool use to understand where model capabilities come from.",
@@ -534,19 +584,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "文本 → token序列 → 向量嵌入 → 注意力与前馈网络反复变换 → 输出概率分布 → 采样/选择token → 追加上下文并继续。"
+          "body": "文本 → token序列 → 向量嵌入 → 注意力与前馈网络反复变换 → 输出概率分布 → 采样/选择token → 追加上下文并继续。",
+          "bodyEn": "Text is tokenised and embedded; attention and feed-forward layers transform the representations; the model predicts a probability distribution for the next token; a token is selected and the process repeats."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "可通过模型架构论文、训练目标、消融实验、基准评测和可复现的推理观察理解各组件作用。"
+          "body": "可通过模型架构论文、训练目标、消融实验、基准评测和可复现的推理观察理解各组件作用。",
+          "bodyEn": "Architecture papers, training objectives, ablation studies, benchmark evaluations and reproducible inference experiments help explain the role of each component."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "预测下一个token不等于显式拥有人的理解；模型行为还受数据、训练方式、上下文和解码策略影响。"
+          "body": "预测下一个token不等于显式拥有人的理解；模型行为还受数据、训练方式、上下文和解码策略影响。",
+          "bodyEn": "Next-token prediction does not by itself establish human-like understanding. Behaviour also depends on data, training methods, context and decoding strategy."
         }
       ],
       "enDesc": "A language model splits text into tokens, maps context into vector representations, and uses neural-network layers to calculate the probability of the next token. It generates a sequence one step at a time.",
-      "enLead": "A language model splits text into tokens, maps context into vector representations, and uses neural-network layers to calculate the probability of the next token. It generates a sequence one step at a time."
+      "enLead": "A language model splits text into tokens, maps context into vector representations, and uses neural-network layers to calculate the probability of the next token. It generates a sequence one step at a time.",
+      "enMechanism": "Text is tokenised and embedded; attention and feed-forward layers transform the representations; the model predicts a probability distribution for the next token; a token is selected and the process repeats.",
+      "enEvidence": "Architecture papers, training objectives, ablation studies, benchmark evaluations and reproducible inference experiments help explain the role of each component.",
+      "enLimits": "Next-token prediction does not by itself establish human-like understanding. Behaviour also depends on data, training methods, context and decoding strategy."
     },
     "ai-models-q1-d1": {
       "id": "ai-models-q1-d1",
@@ -561,11 +617,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "Attention根据查询与键的匹配程度计算权重，再对值向量加权汇总，使模型在当前位置整合上下文中不同token的信息。"
+          "body": "Attention根据查询与键的匹配程度计算权重，再对值向量加权汇总，使模型在当前位置整合上下文中不同token的信息。",
+          "bodyEn": "Attention scores how strongly a query matches different keys, then combines value vectors using those weights. This lets a model integrate information from different tokens in its context."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -588,11 +646,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "自回归模型把已生成内容作为后续上下文，反复预测下一个token；这使生成过程具有顺序性，也会累积早期错误。"
+          "body": "自回归模型把已生成内容作为后续上下文，反复预测下一个token；这使生成过程具有顺序性，也会累积早期错误。",
+          "bodyEn": "An autoregressive model feeds previously generated tokens back into its context and predicts the next one repeatedly. Generation is sequential, so early errors can accumulate."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -628,19 +688,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "问题输入 → 模型形成条件概率分布 → 生成流畅文本；若事实约束不足或检索证据缺失，语言连贯性可能与事实准确性脱钩。"
+          "body": "问题输入 → 模型形成条件概率分布 → 生成流畅文本；若事实约束不足或检索证据缺失，语言连贯性可能与事实准确性脱钩。",
+          "bodyEn": "The prompt conditions a probability distribution and the model generates fluent text. Without adequate evidence or factual constraints, linguistic coherence can become detached from accuracy."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "通过事实核验集、引用可追溯性测试、校准评估、检索消融和对抗性问题测试幻觉风险。"
+          "body": "通过事实核验集、引用可追溯性测试、校准评估、检索消融和对抗性问题测试幻觉风险。",
+          "bodyEn": "Risks can be studied with fact-checking datasets, citation-traceability tests, calibration measures, retrieval ablations and adversarial prompts."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "幻觉不是单一原因；不同任务、模型、提示和评估定义下的发生率不可直接比较。"
+          "body": "幻觉不是单一原因；不同任务、模型、提示和评估定义下的发生率不可直接比较。",
+          "bodyEn": "Hallucination has multiple causes. Rates cannot be compared directly across different tasks, models, prompts or evaluation definitions."
         }
       ],
       "enDesc": "A model generates sequences that are probable given its context and training distribution; it is not automatically connected to a reliable fact database. Missing evidence, ambiguous prompts or outdated knowledge can produce fluent but incorrect answers.",
-      "enLead": "A model generates sequences that are probable given its context and training distribution; it is not automatically connected to a reliable fact database. Missing evidence, ambiguous prompts or outdated knowledge can produce fluent but incorrect answers."
+      "enLead": "A model generates sequences that are probable given its context and training distribution; it is not automatically connected to a reliable fact database. Missing evidence, ambiguous prompts or outdated knowledge can produce fluent but incorrect answers.",
+      "enMechanism": "The prompt conditions a probability distribution and the model generates fluent text. Without adequate evidence or factual constraints, linguistic coherence can become detached from accuracy.",
+      "enEvidence": "Risks can be studied with fact-checking datasets, citation-traceability tests, calibration measures, retrieval ablations and adversarial prompts.",
+      "enLimits": "Hallucination has multiple causes. Rates cannot be compared directly across different tasks, models, prompts or evaluation definitions."
     },
     "ai-models-q2-d1": {
       "id": "ai-models-q2-d1",
@@ -655,11 +721,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "语言模型直接优化预测目标，流畅性是统计学习结果；事实真实性需要额外证据约束与验证机制。"
+          "body": "语言模型直接优化预测目标，流畅性是统计学习结果；事实真实性需要额外证据约束与验证机制。",
+          "bodyEn": "Language models optimise prediction objectives. Fluency is a result of statistical learning; factual accuracy requires additional evidence, constraints and verification."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -682,11 +750,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "检索系统先从可信语料找证据，再将证据放入上下文；它能改善可追溯性，但仍可能检索错误、误读或编造引用。"
+          "body": "检索系统先从可信语料找证据，再将证据放入上下文；它能改善可追溯性，但仍可能检索错误、误读或编造引用。",
+          "bodyEn": "A retrieval system searches trusted material for evidence and places it in the model's context. This can improve traceability, but retrieval may still be wrong, misread or paired with fabricated citations."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -711,11 +781,13 @@
       "sections": [
         {
           "title": "本主题的核心",
-          "body": "从特征重要性深入到反事实、因果机制和解释的边界。"
+          "body": "从特征重要性深入到反事实、因果机制和解释的边界。",
+          "bodyEn": "Move beyond feature importance to counterfactuals, causal mechanisms and the limits of explanations."
         },
         {
           "title": "建议的探索顺序",
-          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Move beyond feature importance to counterfactuals, causal mechanisms and the limits of explanations.",
@@ -747,19 +819,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "原始输入x → 模型预测y → 定义目标结果y' → 搜索满足约束的变化δ → 检查新输入x+δ是否合理且确实改变预测。"
+          "body": "原始输入x → 模型预测y → 定义目标结果y' → 搜索满足约束的变化δ → 检查新输入x+δ是否合理且确实改变预测。",
+          "bodyEn": "Start with input x and prediction y; define a target outcome y′; search for a constrained change δ; then test whether x + δ is plausible and changes the prediction."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "评价时应检查目标成功率、变化幅度、现实可行性、数据分布合理性、稳定性和群体公平性。"
+          "body": "评价时应检查目标成功率、变化幅度、现实可行性、数据分布合理性、稳定性和群体公平性。",
+          "bodyEn": "Evaluation should consider target success, size of change, real-world feasibility, plausibility within the data distribution, stability and group fairness."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "能改变模型输出，不代表现实世界采取该行动就一定产生相同结果；相关性解释也不等于因果建议。"
+          "body": "能改变模型输出，不代表现实世界采取该行动就一定产生相同结果；相关性解释也不等于因果建议。",
+          "bodyEn": "Changing a model's output does not prove that taking the suggested action would change the real-world outcome. A correlational explanation is not automatically a causal recommendation."
         }
       ],
       "enDesc": "A counterfactual explanation searches for a small, plausible and actionable input change that would produce a specified change in model output. It asks what would happen if certain conditions were different.",
-      "enLead": "A counterfactual explanation searches for a small, plausible and actionable input change that would produce a specified change in model output. It asks what would happen if certain conditions were different."
+      "enLead": "A counterfactual explanation searches for a small, plausible and actionable input change that would produce a specified change in model output. It asks what would happen if certain conditions were different.",
+      "enMechanism": "Start with input x and prediction y; define a target outcome y′; search for a constrained change δ; then test whether x + δ is plausible and changes the prediction.",
+      "enEvidence": "Evaluation should consider target success, size of change, real-world feasibility, plausibility within the data distribution, stability and group fairness.",
+      "enLimits": "Changing a model's output does not prove that taking the suggested action would change the real-world outcome. A correlational explanation is not automatically a causal recommendation."
     },
     "ai-explainability-q1-d1": {
       "id": "ai-explainability-q1-d1",
@@ -774,11 +852,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "数学上最小的变化可能违反业务约束，例如要求年龄变小或历史记录改变。实际系统必须加入可行动性、不可改变特征和领域规则。"
+          "body": "数学上最小的变化可能违反业务约束，例如要求年龄变小或历史记录改变。实际系统必须加入可行动性、不可改变特征和领域规则。",
+          "bodyEn": "The mathematically smallest change may violate practical constraints, such as asking someone to become younger or alter an unchangeable history. Real systems must account for actionability and domain rules."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -801,11 +881,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "模型反事实描述模型输入变化对预测的影响；因果反事实描述干预现实变量后结果如何变化。两者只有在因果结构与假设充分时才可能对应。"
+          "body": "模型反事实描述模型输入变化对预测的影响；因果反事实描述干预现实变量后结果如何变化。两者只有在因果结构与假设充分时才可能对应。",
+          "bodyEn": "A model counterfactual describes how changing an input affects a prediction. A causal counterfactual describes what would happen if a real-world variable were intervened upon. They align only under justified causal assumptions."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -841,19 +923,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "模型系统由数据、训练、模型结构、接口、部署和人类决策组成；单一解释工具只覆盖其中部分环节。"
+          "body": "模型系统由数据、训练、模型结构、接口、部署和人类决策组成；单一解释工具只覆盖其中部分环节。",
+          "bodyEn": "A model system includes data, training, architecture, interfaces, deployment and human decisions. A single explanation method covers only part of this wider system."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "结合模型卡、数据说明、独立审计、行为测试、日志与真实场景监测，才能形成较完整的问责链。"
+          "body": "结合模型卡、数据说明、独立审计、行为测试、日志与真实场景监测，才能形成较完整的问责链。",
+          "bodyEn": "Model cards, dataset documentation, independent audits, behavioural tests, logs and real-world monitoring can together support a stronger accountability chain."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "解释可能不稳定、过度简化或迎合使用者直觉；需要验证解释是否忠实反映模型。"
+          "body": "解释可能不稳定、过度简化或迎合使用者直觉；需要验证解释是否忠实反映模型。",
+          "bodyEn": "Explanations may be unstable, oversimplified or shaped to fit users' intuitions. Their faithfulness to the model's actual behaviour must be tested."
         }
       ],
       "enDesc": "A local explanation, feature-importance score or natural-language rationale offers only one view of model behaviour. It does not fully reveal training data, internal mechanisms, deployment context or social effects.",
-      "enLead": "A local explanation, feature-importance score or natural-language rationale offers only one view of model behaviour. It does not fully reveal training data, internal mechanisms, deployment context or social effects."
+      "enLead": "A local explanation, feature-importance score or natural-language rationale offers only one view of model behaviour. It does not fully reveal training data, internal mechanisms, deployment context or social effects.",
+      "enMechanism": "A model system includes data, training, architecture, interfaces, deployment and human decisions. A single explanation method covers only part of this wider system.",
+      "enEvidence": "Model cards, dataset documentation, independent audits, behavioural tests, logs and real-world monitoring can together support a stronger accountability chain.",
+      "enLimits": "Explanations may be unstable, oversimplified or shaped to fit users' intuitions. Their faithfulness to the model's actual behaviour must be tested."
     },
     "ai-explainability-q2-d1": {
       "id": "ai-explainability-q2-d1",
@@ -868,11 +956,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "对解释指出的重要特征做删除、替换或扰动，观察模型输出是否按解释预期变化；并比较不同解释方法的一致性。"
+          "body": "对解释指出的重要特征做删除、替换或扰动，观察模型输出是否按解释预期变化；并比较不同解释方法的一致性。",
+          "bodyEn": "Remove, replace or perturb the features identified by an explanation and observe whether the model changes as predicted. Results can also be compared across explanation methods."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -895,11 +985,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "开发者、部署者、监管者和受影响者关注不同问题；透明度应匹配风险、角色和可采取的行动。"
+          "body": "开发者、部署者、监管者和受影响者关注不同问题；透明度应匹配风险、角色和可采取的行动。",
+          "bodyEn": "Developers, deployers, regulators and affected people ask different questions. Transparency should match the level of risk, each person's role and the actions they can take."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -924,11 +1016,13 @@
       "sections": [
         {
           "title": "这条路径关注什么",
-          "body": "理解市场、制度、企业、城市与技术如何共同塑造社会。"
+          "body": "理解市场、制度、企业、城市与技术如何共同塑造社会。",
+          "bodyEn": "Understand how markets, institutions, firms, cities and technologies jointly shape social life."
         },
         {
           "title": "如何继续",
-          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
+          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Understand how markets, institutions, firms, cities and technologies jointly shape social life.",
@@ -949,11 +1043,13 @@
       "sections": [
         {
           "title": "本主题的核心",
-          "body": "从企业行为和市场结构，追问创新、效率与消费者福利。"
+          "body": "从企业行为和市场结构，追问创新、效率与消费者福利。",
+          "bodyEn": "Explore how firms and market structures influence innovation, efficiency and consumer welfare."
         },
         {
           "title": "建议的探索顺序",
-          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Explore how firms and market structures influence innovation, efficiency and consumer welfare.",
@@ -984,19 +1080,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "市场机会与竞争压力 → 企业预期利润和创新激励 → 研发、模仿或差异化策略 → 市场结构与生产率变化。"
+          "body": "市场机会与竞争压力 → 企业预期利润和创新激励 → 研发、模仿或差异化策略 → 市场结构与生产率变化。",
+          "bodyEn": "Market opportunities and competitive pressure shape expected returns; firms then invest in research, imitate or differentiate; market structure and productivity change in turn."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "可结合企业层面研发数据、专利质量、市场进入退出、价格与生产率研究进行判断。"
+          "body": "可结合企业层面研发数据、专利质量、市场进入退出、价格与生产率研究进行判断。",
+          "bodyEn": "Firm-level R&D data, patent quality, market entry and exit, prices and productivity studies can be combined to assess the relationship."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "行业技术周期、融资约束、监管和网络效应会改变竞争与创新之间的关系。"
+          "body": "行业技术周期、融资约束、监管和网络效应会改变竞争与创新之间的关系。",
+          "bodyEn": "Technology cycles, financing constraints, regulation and network effects can all change how competition affects innovation."
         }
       ],
       "enDesc": "Competition can encourage firms to improve efficiency, reduce costs and pursue differentiated innovation. Yet the relationship between competitive pressure and innovation investment is not simply linear.",
-      "enLead": "Competition can encourage firms to improve efficiency, reduce costs and pursue differentiated innovation. Yet the relationship between competitive pressure and innovation investment is not simply linear."
+      "enLead": "Competition can encourage firms to improve efficiency, reduce costs and pursue differentiated innovation. Yet the relationship between competitive pressure and innovation investment is not simply linear.",
+      "enMechanism": "Market opportunities and competitive pressure shape expected returns; firms then invest in research, imitate or differentiate; market structure and productivity change in turn.",
+      "enEvidence": "Firm-level R&D data, patent quality, market entry and exit, prices and productivity studies can be combined to assess the relationship.",
+      "enLimits": "Technology cycles, financing constraints, regulation and network effects can all change how competition affects innovation."
     },
     "competition-q1-d1": {
       "id": "competition-q1-d1",
@@ -1011,11 +1113,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "当创新收益难以被企业保留、融资不足或利润空间过窄时，激烈竞争可能压缩长期研发资源。"
+          "body": "当创新收益难以被企业保留、融资不足或利润空间过窄时，激烈竞争可能压缩长期研发资源。",
+          "bodyEn": "When firms cannot capture innovation returns, lack access to finance or face margins that are too thin, intense competition may reduce resources for long-term research and development."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1038,11 +1142,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "市场力量可能提供研发资源，也可能削弱改进激励；关键在于潜在竞争、可进入性和创新收益分配。"
+          "body": "市场力量可能提供研发资源，也可能削弱改进激励；关键在于潜在竞争、可进入性和创新收益分配。",
+          "bodyEn": "Market power can provide resources for research, but it may also weaken incentives to improve. Potential competition, ease of entry and the distribution of innovation gains all matter."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1077,19 +1183,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "用户增长 → 匹配机会和互补品增加 → 平台价值提升 → 更多用户加入；数据、品牌和生态可能进一步强化反馈。"
+          "body": "用户增长 → 匹配机会和互补品增加 → 平台价值提升 → 更多用户加入；数据、品牌和生态可能进一步强化反馈。",
+          "bodyEn": "User growth creates more matching opportunities and complementary products; platform value rises; further users join. Data, brand and ecosystem advantages may reinforce the loop."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "观察用户增长、留存、跨边弹性、多归属使用和平台规则变化。"
+          "body": "观察用户增长、留存、跨边弹性、多归属使用和平台规则变化。",
+          "bodyEn": "Examine user growth, retention, cross-side elasticities, multi-homing and changes in platform rules."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "网络效应并非必然导致赢家通吃；多平台使用、差异化、监管和互操作性可改变市场结果。"
+          "body": "网络效应并非必然导致赢家通吃；多平台使用、差异化、监管和互操作性可改变市场结果。",
+          "bodyEn": "Network effects do not inevitably create winner-takes-all markets. Multi-homing, differentiation, regulation and interoperability can change outcomes."
         }
       ],
       "enDesc": "Platforms connect multiple groups of users. Growth on one side can increase value on another, creating feedback loops and advantages of scale.",
-      "enLead": "Platforms connect multiple groups of users. Growth on one side can increase value on another, creating feedback loops and advantages of scale."
+      "enLead": "Platforms connect multiple groups of users. Growth on one side can increase value on another, creating feedback loops and advantages of scale.",
+      "enMechanism": "User growth creates more matching opportunities and complementary products; platform value rises; further users join. Data, brand and ecosystem advantages may reinforce the loop.",
+      "enEvidence": "Examine user growth, retention, cross-side elasticities, multi-homing and changes in platform rules.",
+      "enLimits": "Network effects do not inevitably create winner-takes-all markets. Multi-homing, differentiation, regulation and interoperability can change outcomes."
     },
     "competition-q2-d1": {
       "id": "competition-q2-d1",
@@ -1104,11 +1216,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "直接效应是同一侧用户增多提高彼此价值；间接效应是另一侧参与者增加改善本侧用户体验。"
+          "body": "直接效应是同一侧用户增多提高彼此价值；间接效应是另一侧参与者增加改善本侧用户体验。",
+          "bodyEn": "A direct network effect occurs when more users on the same side increase value for one another. An indirect effect occurs when growth on another side improves this group's experience."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1131,11 +1245,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "分析数据迁移、社交关系、默认设置、合同限制、兼容性与多归属成本，而不只看用户规模。"
+          "body": "分析数据迁移、社交关系、默认设置、合同限制、兼容性与多归属成本，而不只看用户规模。",
+          "bodyEn": "Examine data portability, social connections, default settings, contracts, compatibility and the cost of using multiple platforms—not just user numbers."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1160,11 +1276,13 @@
       "sections": [
         {
           "title": "本主题的核心",
-          "body": "追踪知识如何从研究走向产品、产业和规模化应用。"
+          "body": "追踪知识如何从研究走向产品、产业和规模化应用。",
+          "bodyEn": "Follow knowledge as it moves from research into products, industries and large-scale applications."
         },
         {
           "title": "建议的探索顺序",
-          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Follow knowledge as it moves from research into products, industries and large-scale applications.",
@@ -1196,19 +1314,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "科学发现 → 原型验证 → 工程化与可靠性测试 → 试点客户 → 规模制造 → 市场扩散与生态形成。"
+          "body": "科学发现 → 原型验证 → 工程化与可靠性测试 → 试点客户 → 规模制造 → 市场扩散与生态形成。",
+          "bodyEn": "Scientific discovery leads to prototype validation, engineering and reliability tests, pilot customers, scaled manufacturing, and eventually market diffusion."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "跟踪技术性能、良率、成本曲线、客户复购、供应链能力和部署数据。"
+          "body": "跟踪技术性能、良率、成本曲线、客户复购、供应链能力和部署数据。",
+          "bodyEn": "Track technical performance, manufacturing yield, cost curves, repeat customers, supply-chain capability and deployment data."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "技术成熟不等于市场成熟；监管、基础设施和用户行为可能成为决定性约束。"
+          "body": "技术成熟不等于市场成熟；监管、基础设施和用户行为可能成为决定性约束。",
+          "bodyEn": "Technical maturity does not guarantee market readiness. Regulation, infrastructure and user behaviour may become decisive constraints."
         }
       ],
       "enDesc": "Commercialisation usually requires scientific feasibility, engineering reliability, competitive costs, supply-chain capability, customer demand, standards and capital to mature together.",
-      "enLead": "Commercialisation usually requires scientific feasibility, engineering reliability, competitive costs, supply-chain capability, customer demand, standards and capital to mature together."
+      "enLead": "Commercialisation usually requires scientific feasibility, engineering reliability, competitive costs, supply-chain capability, customer demand, standards and capital to mature together.",
+      "enMechanism": "Scientific discovery leads to prototype validation, engineering and reliability tests, pilot customers, scaled manufacturing, and eventually market diffusion.",
+      "enEvidence": "Track technical performance, manufacturing yield, cost curves, repeat customers, supply-chain capability and deployment data.",
+      "enLimits": "Technical maturity does not guarantee market readiness. Regulation, infrastructure and user behaviour may become decisive constraints."
     },
     "innovation-q1-d1": {
       "id": "innovation-q1-d1",
@@ -1223,11 +1347,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "实验室原型通常在受控条件下运行，量产还需解决公差、良率、维护、供应商一致性和成本问题。"
+          "body": "实验室原型通常在受控条件下运行，量产还需解决公差、良率、维护、供应商一致性和成本问题。",
+          "bodyEn": "Laboratory prototypes operate under controlled conditions. Mass production must also solve tolerances, yield, maintenance, supplier consistency and cost."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1250,11 +1376,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "观察客户是否愿意付费、是否重复采购、是否愿意改变现有流程，以及产品是否解决高优先级问题。"
+          "body": "观察客户是否愿意付费、是否重复采购、是否愿意改变现有流程，以及产品是否解决高优先级问题。",
+          "bodyEn": "Look for willingness to pay, repeat purchases, readiness to change existing workflows and evidence that the product solves a high-priority problem."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1290,19 +1418,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "投入与能力 → 关键环节形成差异化 → 供应链依赖和议价关系 → 价值捕获与利润分配。"
+          "body": "投入与能力 → 关键环节形成差异化 → 供应链依赖和议价关系 → 价值捕获与利润分配。",
+          "bodyEn": "Inputs and capabilities create differentiation at critical stages; supply-chain dependence shapes bargaining relationships; value is captured and distributed across the chain."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "结合成本结构、毛利率、供应商集中度、客户集中度、替代周期和资本回报率分析。"
+          "body": "结合成本结构、毛利率、供应商集中度、客户集中度、替代周期和资本回报率分析。",
+          "bodyEn": "Analyse cost structures, gross margins, supplier and customer concentration, substitution cycles and returns on capital."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "会计利润不等于全部价值；风险承担、无形资产和周期位置也影响价值捕获。"
+          "body": "会计利润不等于全部价值；风险承担、无形资产和周期位置也影响价值捕获。",
+          "bodyEn": "Accounting profit is not the whole of value. Risk-bearing, intangible assets and position in the industry cycle also matter."
         }
       ],
       "enDesc": "Value distribution depends on scarce capabilities, bargaining power, substitutability, intellectual property, customer control, capital intensity and economies of scale.",
-      "enLead": "Value distribution depends on scarce capabilities, bargaining power, substitutability, intellectual property, customer control, capital intensity and economies of scale."
+      "enLead": "Value distribution depends on scarce capabilities, bargaining power, substitutability, intellectual property, customer control, capital intensity and economies of scale.",
+      "enMechanism": "Inputs and capabilities create differentiation at critical stages; supply-chain dependence shapes bargaining relationships; value is captured and distributed across the chain.",
+      "enEvidence": "Analyse cost structures, gross margins, supplier and customer concentration, substitution cycles and returns on capital.",
+      "enLimits": "Accounting profit is not the whole of value. Risk-bearing, intangible assets and position in the industry cycle also matter."
     },
     "innovation-q2-d1": {
       "id": "innovation-q2-d1",
@@ -1317,11 +1451,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "短期难以替代、认证周期长或掌握关键技术的环节，通常拥有更强的谈判地位。"
+          "body": "短期难以替代、认证周期长或掌握关键技术的环节，通常拥有更强的谈判地位。",
+          "bodyEn": "A segment that is difficult to replace, requires long certification cycles or controls critical technology usually has greater negotiating leverage."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1344,11 +1480,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "技术迭代、标准变化、客户自制、供应链重组和新进入者都可能重新分配价值。"
+          "body": "技术迭代、标准变化、客户自制、供应链重组和新进入者都可能重新分配价值。",
+          "bodyEn": "Technological shifts, new standards, customer insourcing, supply-chain restructuring and new entrants can all redistribute value across an industry."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1373,11 +1511,13 @@
       "sections": [
         {
           "title": "这条路径关注什么",
-          "body": "学习如何提出问题、构建解释、检验主张并修正判断。"
+          "body": "学习如何提出问题、构建解释、检验主张并修正判断。",
+          "bodyEn": "Learn to ask sharper questions, build explanations, test claims and revise beliefs."
         },
         {
           "title": "如何继续",
-          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
+          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Learn to ask sharper questions, build explanations, test claims and revise beliefs.",
@@ -1398,11 +1538,13 @@
       "sections": [
         {
           "title": "本主题的核心",
-          "body": "从相关性走向机制、干预、反馈与系统行为。"
+          "body": "从相关性走向机制、干预、反馈与系统行为。",
+          "bodyEn": "Move from correlation to mechanisms, interventions, feedback and system behaviour."
         },
         {
           "title": "建议的探索顺序",
-          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Move from correlation to mechanisms, interventions, feedback and system behaviour.",
@@ -1434,19 +1576,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "提出因果假设 → 绘制变量关系 → 识别混杂与选择机制 → 设计干预或准实验 → 检查替代解释。"
+          "body": "提出因果假设 → 绘制变量关系 → 识别混杂与选择机制 → 设计干预或准实验 → 检查替代解释。",
+          "bodyEn": "Propose a causal hypothesis; map variable relationships; identify confounding and selection; design an intervention or quasi-experiment; test alternative explanations."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "随机试验、自然实验、工具变量、断点回归和纵向数据可在不同假设下提供因果证据。"
+          "body": "随机试验、自然实验、工具变量、断点回归和纵向数据可在不同假设下提供因果证据。",
+          "bodyEn": "Randomised trials, natural experiments, instrumental variables, regression discontinuity and longitudinal data can provide causal evidence under different assumptions."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "每种识别策略依赖特定假设；统计显著不自动代表机制正确或外部可推广。"
+          "body": "每种识别策略依赖特定假设；统计显著不自动代表机制正确或外部可推广。",
+          "bodyEn": "Every identification strategy relies on assumptions. Statistical significance does not automatically prove a mechanism or guarantee generalisability."
         }
       ],
       "enDesc": "When two variables change together, the pattern may reflect direct causation, reverse causality, a common cause, selection bias or coincidence. Causal claims require a mechanism and an identification strategy.",
-      "enLead": "When two variables change together, the pattern may reflect direct causation, reverse causality, a common cause, selection bias or coincidence. Causal claims require a mechanism and an identification strategy."
+      "enLead": "When two variables change together, the pattern may reflect direct causation, reverse causality, a common cause, selection bias or coincidence. Causal claims require a mechanism and an identification strategy.",
+      "enMechanism": "Propose a causal hypothesis; map variable relationships; identify confounding and selection; design an intervention or quasi-experiment; test alternative explanations.",
+      "enEvidence": "Randomised trials, natural experiments, instrumental variables, regression discontinuity and longitudinal data can provide causal evidence under different assumptions.",
+      "enLimits": "Every identification strategy relies on assumptions. Statistical significance does not automatically prove a mechanism or guarantee generalisability."
     },
     "causal-q1-d1": {
       "id": "causal-q1-d1",
@@ -1461,11 +1609,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "混杂变量同时影响原因变量和结果变量，使观察到的关联混合了目标因果效应与其他路径。"
+          "body": "混杂变量同时影响原因变量和结果变量，使观察到的关联混合了目标因果效应与其他路径。",
+          "bodyEn": "A confounder influences both the proposed cause and the outcome, mixing the causal effect of interest with other pathways in the observed association."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1488,11 +1638,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "观察比较自然发生的差异；干预主动改变某变量，目标是识别在其他条件可比时的结果变化。"
+          "body": "观察比较自然发生的差异；干预主动改变某变量，目标是识别在其他条件可比时的结果变化。",
+          "bodyEn": "Observation compares naturally occurring differences. An intervention deliberately changes a variable to identify how outcomes respond under suitably comparable conditions."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1528,19 +1680,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "个体规则 + 局部互动 + 反馈 → 非线性累积 → 稳定模式或突变 → 宏观涌现性质。"
+          "body": "个体规则 + 局部互动 + 反馈 → 非线性累积 → 稳定模式或突变 → 宏观涌现性质。",
+          "bodyEn": "Local rules, interactions and feedback accumulate non-linearly, producing stable patterns or abrupt shifts and giving rise to system-level properties."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "多主体模型、网络分析、实验观察和跨尺度测量可用于识别涌现机制。"
+          "body": "多主体模型、网络分析、实验观察和跨尺度测量可用于识别涌现机制。",
+          "bodyEn": "Agent-based models, network analysis, experiments and measurements across scales can help identify emergence mechanisms."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "模型出现某种模式不代表真实系统就是该机制；需要验证规则与现实证据是否吻合。"
+          "body": "模型出现某种模式不代表真实系统就是该机制；需要验证规则与现实证据是否吻合。",
+          "bodyEn": "A pattern appearing in a model does not prove that the real system follows the same mechanism. Model rules must be checked against evidence."
         }
       ],
       "enDesc": "When many local units interact according to relatively simple rules, the system can develop large-scale patterns and properties that are not obvious from any single unit.",
-      "enLead": "When many local units interact according to relatively simple rules, the system can develop large-scale patterns and properties that are not obvious from any single unit."
+      "enLead": "When many local units interact according to relatively simple rules, the system can develop large-scale patterns and properties that are not obvious from any single unit.",
+      "enMechanism": "Local rules, interactions and feedback accumulate non-linearly, producing stable patterns or abrupt shifts and giving rise to system-level properties.",
+      "enEvidence": "Agent-based models, network analysis, experiments and measurements across scales can help identify emergence mechanisms.",
+      "enLimits": "A pattern appearing in a model does not prove that the real system follows the same mechanism. Model rules must be checked against evidence."
     },
     "causal-q2-d1": {
       "id": "causal-q2-d1",
@@ -1555,11 +1713,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "正反馈放大变化，负反馈抵消偏离；二者组合可产生稳定、振荡或快速转变。"
+          "body": "正反馈放大变化，负反馈抵消偏离；二者组合可产生稳定、振荡或快速转变。",
+          "bodyEn": "Positive feedback amplifies change, while negative feedback counteracts deviations. Together, they can produce stability, oscillation or rapid transitions."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1582,11 +1742,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "部分宏观统计规律可预测，但个体路径和突发事件可能高度敏感，预测范围需明确。"
+          "body": "部分宏观统计规律可预测，但个体路径和突发事件可能高度敏感，预测范围需明确。",
+          "bodyEn": "Some large-scale statistical patterns may be predictable, while individual trajectories and sudden events can be highly sensitive. The scope of prediction must be explicit."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1611,11 +1773,13 @@
       "sections": [
         {
           "title": "本主题的核心",
-          "body": "观察科学共同体如何建立证据标准、改变范式并修正错误。"
+          "body": "观察科学共同体如何建立证据标准、改变范式并修正错误。",
+          "bodyEn": "Explore how scientific communities establish standards of evidence, change paradigms and correct errors."
         },
         {
           "title": "建议的探索顺序",
-          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Explore how scientific communities establish standards of evidence, change paradigms and correct errors.",
@@ -1647,19 +1811,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "理论提出 → 推导预测 → 观察与实验 → 比较预期和结果 → 修正假设或理论 → 新一轮检验。"
+          "body": "理论提出 → 推导预测 → 观察与实验 → 比较预期和结果 → 修正假设或理论 → 新一轮检验。",
+          "bodyEn": "A theory generates predictions; observations and experiments test them; results are compared with expectations; hypotheses or the theory are revised and tested again."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "重复实验、独立数据、跨方法验证和对异常结果的公开讨论增强证据质量。"
+          "body": "重复实验、独立数据、跨方法验证和对异常结果的公开讨论增强证据质量。",
+          "bodyEn": "Replication, independent datasets, cross-method validation and open discussion of anomalous results strengthen the evidence base."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "单个反例未必立即推翻理论；测量误差、辅助假设和理论适用范围都需审查。"
+          "body": "单个反例未必立即推翻理论；测量误差、辅助假设和理论适用范围都需审查。",
+          "bodyEn": "One counterexample does not always overturn a theory immediately. Measurement error, auxiliary assumptions and the theory's scope must also be examined."
         }
       ],
       "enDesc": "Scientific theories are frameworks for explaining phenomena, generating predictions and facing tests. New evidence may adjust parameters, narrow a theory's scope or motivate its replacement.",
-      "enLead": "Scientific theories are frameworks for explaining phenomena, generating predictions and facing tests. New evidence may adjust parameters, narrow a theory's scope or motivate its replacement."
+      "enLead": "Scientific theories are frameworks for explaining phenomena, generating predictions and facing tests. New evidence may adjust parameters, narrow a theory's scope or motivate its replacement.",
+      "enMechanism": "A theory generates predictions; observations and experiments test them; results are compared with expectations; hypotheses or the theory are revised and tested again.",
+      "enEvidence": "Replication, independent datasets, cross-method validation and open discussion of anomalous results strengthen the evidence base.",
+      "enLimits": "One counterexample does not always overturn a theory immediately. Measurement error, auxiliary assumptions and the theory's scope must also be examined."
     },
     "history-science-q1-d1": {
       "id": "history-science-q1-d1",
@@ -1674,11 +1844,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "一个科学主张应允许存在可能的观察结果，使其面临失败风险；无法被任何证据影响的说法难以科学检验。"
+          "body": "一个科学主张应允许存在可能的观察结果，使其面临失败风险；无法被任何证据影响的说法难以科学检验。",
+          "bodyEn": "A scientific claim should allow possible observations that could count against it. A claim that no conceivable evidence could challenge is difficult to test scientifically."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1701,11 +1873,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "独立重复有助于区分稳定现象与偶然结果、分析偏差或特定实验条件造成的效应。"
+          "body": "独立重复有助于区分稳定现象与偶然结果、分析偏差或特定实验条件造成的效应。",
+          "bodyEn": "Independent replication helps distinguish robust findings from coincidence, analytical bias or effects that depend on particular experimental conditions."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1740,19 +1914,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "发现结构相似性 → 抽象出模型 → 迁移到新领域 → 检查假设是否成立 → 重新校准模型。"
+          "body": "发现结构相似性 → 抽象出模型 → 迁移到新领域 → 检查假设是否成立 → 重新校准模型。",
+          "bodyEn": "Identify a structural similarity; abstract a model; transfer it to a new field; test whether its assumptions still hold; then recalibrate it."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "比较原领域和新领域的变量定义、因果结构、测量方式与预测表现。"
+          "body": "比较原领域和新领域的变量定义、因果结构、测量方式与预测表现。",
+          "bodyEn": "Compare variable definitions, causal structure, measurement methods and predictive performance in the original and receiving fields."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "表面相似不代表机制相同；跨领域类比必须明确适用条件和失效边界。"
+          "body": "表面相似不代表机制相同；跨领域类比必须明确适用条件和失效边界。",
+          "bodyEn": "Surface resemblance does not guarantee shared mechanisms. Any cross-disciplinary analogy needs explicit conditions and limits."
         }
       ],
       "enDesc": "Concepts, methods and tools migrate across fields: statistics enters medicine, control theory informs biology, and cognitive science influences design and education.",
-      "enLead": "Concepts, methods and tools migrate across fields: statistics enters medicine, control theory informs biology, and cognitive science influences design and education."
+      "enLead": "Concepts, methods and tools migrate across fields: statistics enters medicine, control theory informs biology, and cognitive science influences design and education.",
+      "enMechanism": "Identify a structural similarity; abstract a model; transfer it to a new field; test whether its assumptions still hold; then recalibrate it.",
+      "enEvidence": "Compare variable definitions, causal structure, measurement methods and predictive performance in the original and receiving fields.",
+      "enLimits": "Surface resemblance does not guarantee shared mechanisms. Any cross-disciplinary analogy needs explicit conditions and limits."
     },
     "history-science-q2-d1": {
       "id": "history-science-q2-d1",
@@ -1767,11 +1947,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "当两个领域的关键机制、尺度或约束不同，直接套用模型会忽略决定结果的核心变量。"
+          "body": "当两个领域的关键机制、尺度或约束不同，直接套用模型会忽略决定结果的核心变量。",
+          "bodyEn": "If two fields differ in underlying mechanisms, scales or constraints, directly transferring a model can overlook the variables that determine the outcome."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1794,11 +1976,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "先抽象结构，再对照变量与假设，提出可检验预测，并用新领域证据决定保留或修改模型。"
+          "body": "先抽象结构，再对照变量与假设，提出可检验预测，并用新领域证据决定保留或修改模型。",
+          "bodyEn": "Abstract the underlying structure, compare variables and assumptions, derive testable predictions, and use evidence from the new field to decide whether the model should be revised."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1823,11 +2007,13 @@
       "sections": [
         {
           "title": "这条路径关注什么",
-          "body": "理解身体如何感知、行动、学习，并与音乐、空间和环境互动。"
+          "body": "理解身体如何感知、行动、学习，并与音乐、空间和环境互动。",
+          "bodyEn": "Understand how the body senses, acts and learns—and how it interacts with music, space and the environment."
         },
         {
           "title": "如何继续",
-          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
+          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Understand how the body senses, acts and learns—and how it interacts with music, space and the environment.",
@@ -1848,11 +2034,13 @@
       "sections": [
         {
           "title": "本主题的核心",
-          "body": "从听觉预测、节律同步和情绪加工理解音乐体验。"
+          "body": "从听觉预测、节律同步和情绪加工理解音乐体验。",
+          "bodyEn": "Explore musical experience through auditory prediction, rhythmic synchronisation and emotional processing."
         },
         {
           "title": "建议的探索顺序",
-          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Explore musical experience through auditory prediction, rhythmic synchronisation and emotional processing.",
@@ -1883,19 +2071,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "声音节律 → 听觉系统提取时间结构 → 大脑预测下一拍 → 注意与情绪调节 → 形成主观时长体验。"
+          "body": "声音节律 → 听觉系统提取时间结构 → 大脑预测下一拍 → 注意与情绪调节 → 形成主观时长体验。",
+          "bodyEn": "Musical rhythm is processed as temporal structure; the brain predicts upcoming beats; attention and emotion modulate processing; a subjective sense of duration emerges."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "节拍同步实验、时间估计任务、神经影像和生理指标可研究不同音乐条件下的时间感变化。"
+          "body": "节拍同步实验、时间估计任务、神经影像和生理指标可研究不同音乐条件下的时间感变化。",
+          "bodyEn": "Beat-synchronisation tasks, time-estimation experiments, neuroimaging and physiological measures can test how musical conditions affect time perception."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "音乐熟悉度、任务、文化背景和个体差异都会影响结果。"
+          "body": "音乐熟悉度、任务、文化背景和个体差异都会影响结果。",
+          "bodyEn": "Familiarity, task design, emotional context and individual differences all influence the results."
         }
       ],
       "enDesc": "Rhythm, attention, emotional arousal, memory and prediction shape subjective time. Music provides temporal cues while changing how densely events are perceived and how long they seem to last.",
-      "enLead": "Rhythm, attention, emotional arousal, memory and prediction shape subjective time. Music provides temporal cues while changing how densely events are perceived and how long they seem to last."
+      "enLead": "Rhythm, attention, emotional arousal, memory and prediction shape subjective time. Music provides temporal cues while changing how densely events are perceived and how long they seem to last.",
+      "enMechanism": "Musical rhythm is processed as temporal structure; the brain predicts upcoming beats; attention and emotion modulate processing; a subjective sense of duration emerges.",
+      "enEvidence": "Beat-synchronisation tasks, time-estimation experiments, neuroimaging and physiological measures can test how musical conditions affect time perception.",
+      "enLimits": "Familiarity, task design, emotional context and individual differences all influence the results."
     },
     "music-brain-q1-d1": {
       "id": "music-brain-q1-d1",
@@ -1910,11 +2104,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "当实际节拍与预测略有偏差时，可能增加注意和愉悦；偏差过大则可能破坏节奏稳定感。"
+          "body": "当实际节拍与预测略有偏差时，可能增加注意和愉悦；偏差过大则可能破坏节奏稳定感。",
+          "bodyEn": "A small difference between an expected beat and the actual beat may increase attention or pleasure. A much larger mismatch can undermine rhythmic stability."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1937,11 +2133,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "唤醒水平和注意占用会改变时间信息的加工方式，但不同任务下方向和幅度可能不同。"
+          "body": "唤醒水平和注意占用会改变时间信息的加工方式，但不同任务下方向和幅度可能不同。",
+          "bodyEn": "Arousal and attention can change how temporal information is processed, although the direction and size of the effect vary across tasks."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -1976,19 +2174,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "听觉节律输入 → 节拍预测 → 运动计划 → 动作输出 → 感觉反馈校正 → 稳定同步。"
+          "body": "听觉节律输入 → 节拍预测 → 运动计划 → 动作输出 → 感觉反馈校正 → 稳定同步。",
+          "bodyEn": "Auditory rhythm supports beat prediction; the motor system prepares and executes movement; sensory feedback helps correct timing and maintain synchronisation."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "敲击任务、步态实验、舞蹈研究和神经生理记录可观察同步精度与预测过程。"
+          "body": "敲击任务、步态实验、舞蹈研究和神经生理记录可观察同步精度与预测过程。",
+          "bodyEn": "Tapping tasks, gait experiments, dance studies and neurophysiological recordings can reveal synchronisation accuracy and predictive processes."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "节拍同步能力受年龄、训练、音乐结构和动作复杂度影响。"
+          "body": "节拍同步能力受年龄、训练、音乐结构和动作复杂度影响。",
+          "bodyEn": "Synchronisation depends on age, training, musical structure and the complexity of the movement."
         }
       ],
       "enDesc": "Rhythmic synchronisation couples auditory and motor systems. People can predict a beat and organise movement in advance rather than merely reacting to sound.",
-      "enLead": "Rhythmic synchronisation couples auditory and motor systems. People can predict a beat and organise movement in advance rather than merely reacting to sound."
+      "enLead": "Rhythmic synchronisation couples auditory and motor systems. People can predict a beat and organise movement in advance rather than merely reacting to sound.",
+      "enMechanism": "Auditory rhythm supports beat prediction; the motor system prepares and executes movement; sensory feedback helps correct timing and maintain synchronisation.",
+      "enEvidence": "Tapping tasks, gait experiments, dance studies and neurophysiological recordings can reveal synchronisation accuracy and predictive processes.",
+      "enLimits": "Synchronisation depends on age, training, musical structure and the complexity of the movement."
     },
     "music-brain-q2-d1": {
       "id": "music-brain-q2-d1",
@@ -2003,11 +2207,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "大脑利用规律性声音预测下一事件，运动系统提前准备动作，从而减少感觉输入到动作输出的延迟。"
+          "body": "大脑利用规律性声音预测下一事件，运动系统提前准备动作，从而减少感觉输入到动作输出的延迟。",
+          "bodyEn": "The brain uses regular sound patterns to predict the next event, allowing the motor system to prepare an action and reduce delays between sensation and movement."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -2030,11 +2236,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "迁移取决于训练内容与目标能力是否共享机制；不能仅凭节拍表现改善推断广泛认知能力提升。"
+          "body": "迁移取决于训练内容与目标能力是否共享机制；不能仅凭节拍表现改善推断广泛认知能力提升。",
+          "bodyEn": "Transfer depends on whether training and the target ability share relevant mechanisms. Better rhythmic performance alone does not establish broad cognitive improvement."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -2059,11 +2267,13 @@
       "sections": [
         {
           "title": "本主题的核心",
-          "body": "从感觉反馈、动作计划和适应性学习理解运动技能。"
+          "body": "从感觉反馈、动作计划和适应性学习理解运动技能。",
+          "bodyEn": "Understand motor skills through sensory feedback, action planning and adaptive learning."
         },
         {
           "title": "建议的探索顺序",
-          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Understand motor skills through sensory feedback, action planning and adaptive learning.",
@@ -2095,19 +2305,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "设定目标 → 形成动作预测 → 执行动作 → 比较预期与反馈 → 调整控制策略 → 练习与巩固。"
+          "body": "设定目标 → 形成动作预测 → 执行动作 → 比较预期与反馈 → 调整控制策略 → 练习与巩固。",
+          "bodyEn": "Set a goal; predict the sensory consequences of an action; perform it; compare prediction with feedback; adjust the control strategy; practise and consolidate."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "运动学分析、扰动适应实验、保持测试和迁移测试能区分短期表现与真正学习。"
+          "body": "运动学分析、扰动适应实验、保持测试和迁移测试能区分短期表现与真正学习。",
+          "bodyEn": "Kinematic analysis, adaptation to perturbations, retention tests and transfer tests help distinguish temporary performance from lasting learning."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "练习时表现提高不等于长期学习；疲劳、提示和即时反馈可能掩盖保持能力。"
+          "body": "练习时表现提高不等于长期学习；疲劳、提示和即时反馈可能掩盖保持能力。",
+          "bodyEn": "Improved performance during practice does not necessarily mean durable learning. Fatigue, cues and immediate feedback can conceal retention problems."
         }
       ],
       "enDesc": "Motor learning combines goal setting, sensory prediction, practice feedback, error correction and memory consolidation. Skill develops through increasingly effective control strategies, not repetition alone.",
-      "enLead": "Motor learning combines goal setting, sensory prediction, practice feedback, error correction and memory consolidation. Skill develops through increasingly effective control strategies, not repetition alone."
+      "enLead": "Motor learning combines goal setting, sensory prediction, practice feedback, error correction and memory consolidation. Skill develops through increasingly effective control strategies, not repetition alone.",
+      "enMechanism": "Set a goal; predict the sensory consequences of an action; perform it; compare prediction with feedback; adjust the control strategy; practise and consolidate.",
+      "enEvidence": "Kinematic analysis, adaptation to perturbations, retention tests and transfer tests help distinguish temporary performance from lasting learning.",
+      "enLimits": "Improved performance during practice does not necessarily mean durable learning. Fatigue, cues and immediate feedback can conceal retention problems."
     },
     "movement-q1-d1": {
       "id": "movement-q1-d1",
@@ -2122,11 +2338,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "持续外部反馈可能让学习者依赖提示；逐步减少反馈有助于检验是否形成自主控制。"
+          "body": "持续外部反馈可能让学习者依赖提示；逐步减少反馈有助于检验是否形成自主控制。",
+          "bodyEn": "Continuous external feedback can make learners dependent on prompts. Gradually reducing feedback helps test whether independent control has developed."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -2149,11 +2367,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "在可控范围内改变情境，有助于学习者适应变化并形成更灵活的动作策略。"
+          "body": "在可控范围内改变情境，有助于学习者适应变化并形成更灵活的动作策略。",
+          "bodyEn": "Changing conditions within a manageable range helps learners adapt and develop more flexible movement strategies."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -2188,19 +2408,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "多感官输入 → 估计身体与环境状态 → 预测动作后果 → 姿势和动作调整 → 新反馈更新估计。"
+          "body": "多感官输入 → 估计身体与环境状态 → 预测动作后果 → 姿势和动作调整 → 新反馈更新估计。",
+          "bodyEn": "Vision, vestibular signals, proprioception and touch are integrated to estimate body and environmental state; movement is adjusted using new feedback."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "感觉冲突实验、姿势控制测试、眼动与动作捕捉可研究多感官整合。"
+          "body": "感觉冲突实验、姿势控制测试、眼动与动作捕捉可研究多感官整合。",
+          "bodyEn": "Sensory-conflict experiments, postural-control tests, eye tracking and motion capture can investigate multisensory integration."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "不同任务对感觉通道的依赖不同；实验室表现不能直接等同复杂真实环境中的能力。"
+          "body": "不同任务对感觉通道的依赖不同；实验室表现不能直接等同复杂真实环境中的能力。",
+          "bodyEn": "Different tasks rely on different sensory channels. Laboratory performance is not identical to perception and action in complex real environments."
         }
       ],
       "enDesc": "Spatial perception integrates vision, vestibular signals, proprioception and touch. The brain estimates the body's position relative to its surroundings and adjusts posture and action.",
-      "enLead": "Spatial perception integrates vision, vestibular signals, proprioception and touch. The brain estimates the body's position relative to its surroundings and adjusts posture and action."
+      "enLead": "Spatial perception integrates vision, vestibular signals, proprioception and touch. The brain estimates the body's position relative to its surroundings and adjusts posture and action.",
+      "enMechanism": "Vision, vestibular signals, proprioception and touch are integrated to estimate body and environmental state; movement is adjusted using new feedback.",
+      "enEvidence": "Sensory-conflict experiments, postural-control tests, eye tracking and motion capture can investigate multisensory integration.",
+      "enLimits": "Different tasks rely on different sensory channels. Laboratory performance is not identical to perception and action in complex real environments."
     },
     "movement-q2-d1": {
       "id": "movement-q2-d1",
@@ -2215,11 +2441,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "大脑根据任务、可靠性和情境对感觉线索加权，可能改变身体位置判断或姿势策略。"
+          "body": "大脑根据任务、可靠性和情境对感觉线索加权，可能改变身体位置判断或姿势策略。",
+          "bodyEn": "The brain weights sensory cues according to the task, their reliability and context. This can change judgements of body position and postural strategies."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -2242,11 +2470,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "工具使用、技能训练和身体状态变化都可能改变动作规划中对身体边界与能力的估计。"
+          "body": "工具使用、技能训练和身体状态变化都可能改变动作规划中对身体边界与能力的估计。",
+          "bodyEn": "Tool use, skill practice and changes in bodily condition can alter how the motor system represents the body's boundaries and capabilities."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -2271,11 +2501,13 @@
       "sections": [
         {
           "title": "这条路径关注什么",
-          "body": "从语言、城市、历史与日常生活理解人类如何共同创造意义。"
+          "body": "从语言、城市、历史与日常生活理解人类如何共同创造意义。",
+          "bodyEn": "Understand how humans create meaning together through language, cities, history and everyday life."
         },
         {
           "title": "如何继续",
-          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
+          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Understand how humans create meaning together through language, cities, history and everyday life.",
@@ -2296,11 +2528,13 @@
       "sections": [
         {
           "title": "本主题的核心",
-          "body": "探索语言如何组织经验、传递知识并影响思考。"
+          "body": "探索语言如何组织经验、传递知识并影响思考。",
+          "bodyEn": "Explore how language organises experience, transmits knowledge and influences thought."
         },
         {
           "title": "建议的探索顺序",
-          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Explore how language organises experience, transmits knowledge and influences thought.",
@@ -2332,19 +2566,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "语言类别与表达习惯 → 注意和编码偏向 → 记忆与判断差异 → 在特定任务中表现为认知影响。"
+          "body": "语言类别与表达习惯 → 注意和编码偏向 → 记忆与判断差异 → 在特定任务中表现为认知影响。",
+          "bodyEn": "Linguistic categories and habits can shift attention and encoding, influencing memory or judgement in particular tasks."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "跨语言实验、双语者研究、训练实验和非语言任务可检验语言影响的范围。"
+          "body": "跨语言实验、双语者研究、训练实验和非语言任务可检验语言影响的范围。",
+          "bodyEn": "Cross-language experiments, bilingual studies, training experiments and non-verbal tasks can test the scope of linguistic influence."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "语言与文化经验难以完全分离；不同实验任务可能产生不同结论。"
+          "body": "语言与文化经验难以完全分离；不同实验任务可能产生不同结论。",
+          "bodyEn": "Language and cultural experience are difficult to separate completely, and results can vary across experimental tasks."
         }
       ],
       "enDesc": "Language may influence attention, categorisation, memory and expression, but it does not determine everything people can perceive. Its effects depend on tasks, experience and cultural context.",
-      "enLead": "Language may influence attention, categorisation, memory and expression, but it does not determine everything people can perceive. Its effects depend on tasks, experience and cultural context."
+      "enLead": "Language may influence attention, categorisation, memory and expression, but it does not determine everything people can perceive. Its effects depend on tasks, experience and cultural context.",
+      "enMechanism": "Linguistic categories and habits can shift attention and encoding, influencing memory or judgement in particular tasks.",
+      "enEvidence": "Cross-language experiments, bilingual studies, training experiments and non-verbal tasks can test the scope of linguistic influence.",
+      "enLimits": "Language and cultural experience are difficult to separate completely, and results can vary across experimental tasks."
     },
     "language-q1-d1": {
       "id": "language-q1-d1",
@@ -2359,11 +2599,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "某些研究发现语言边界可能影响颜色分类速度或记忆，但效应大小受任务和语言经验影响。"
+          "body": "某些研究发现语言边界可能影响颜色分类速度或记忆，但效应大小受任务和语言经验影响。",
+          "bodyEn": "Some studies suggest linguistic boundaries can influence colour-categorisation speed or memory, although effects depend on the task and language experience."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -2386,11 +2628,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "切换涉及语境线索、抑制控制和语言激活；熟练程度与使用环境会改变切换成本。"
+          "body": "切换涉及语境线索、抑制控制和语言激活；熟练程度与使用环境会改变切换成本。",
+          "bodyEn": "Switching involves contextual cues, inhibitory control and language activation. Proficiency and patterns of use can change switching costs."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -2425,19 +2669,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "共享事件与记忆 → 叙事选择和解释 → 媒介传播与仪式重复 → 群体身份和行动规范形成。"
+          "body": "共享事件与记忆 → 叙事选择和解释 → 媒介传播与仪式重复 → 群体身份和行动规范形成。",
+          "bodyEn": "Shared events and memories are selected and interpreted through narratives; media and rituals circulate them; collective identities and norms take shape."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "历史档案、口述史、媒介分析和社会心理研究可比较叙事如何变化。"
+          "body": "历史档案、口述史、媒介分析和社会心理研究可比较叙事如何变化。",
+          "bodyEn": "Historical archives, oral histories, media analysis and social-psychological research can be used to compare how narratives change."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "群体内部存在多种声音；主流叙事不等于所有成员的共同经验。"
+          "body": "群体内部存在多种声音；主流叙事不等于所有成员的共同经验。",
+          "bodyEn": "Groups contain multiple voices. A dominant public narrative should not be mistaken for the shared experience of every member."
         }
       ],
       "enDesc": "Groups use shared narratives to organise historical memory, values and visions of the future. Stories connect personal experience with collective identity, but can present selective versions of events.",
-      "enLead": "Groups use shared narratives to organise historical memory, values and visions of the future. Stories connect personal experience with collective identity, but can present selective versions of events."
+      "enLead": "Groups use shared narratives to organise historical memory, values and visions of the future. Stories connect personal experience with collective identity, but can present selective versions of events.",
+      "enMechanism": "Shared events and memories are selected and interpreted through narratives; media and rituals circulate them; collective identities and norms take shape.",
+      "enEvidence": "Historical archives, oral histories, media analysis and social-psychological research can be used to compare how narratives change.",
+      "enLimits": "Groups contain multiple voices. A dominant public narrative should not be mistaken for the shared experience of every member."
     },
     "language-q2-d1": {
       "id": "language-q2-d1",
@@ -2452,11 +2702,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "教育、媒体、制度、纪念实践和权力关系都会影响公共记忆的选择与传播。"
+          "body": "教育、媒体、制度、纪念实践和权力关系都会影响公共记忆的选择与传播。",
+          "bodyEn": "Education, media, institutions, commemorative practices and power relations influence which parts of public memory are selected and circulated."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -2479,11 +2731,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "平台推荐、短视频和网络社群改变内容传播速度、可见度与群体边界，也可能放大极化。"
+          "body": "平台推荐、短视频和网络社群改变内容传播速度、可见度与群体边界，也可能放大极化。",
+          "bodyEn": "Platform recommendations, short-form video and online communities change the speed and visibility of information and group boundaries; they can also amplify polarisation."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -2508,11 +2762,13 @@
       "sections": [
         {
           "title": "本主题的核心",
-          "body": "理解城市如何由地理、基础设施、制度和人群互动形成。"
+          "body": "理解城市如何由地理、基础设施、制度和人群互动形成。",
+          "bodyEn": "Understand how geography, infrastructure, institutions and human interaction shape cities."
         },
         {
           "title": "建议的探索顺序",
-          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
+          "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
       ],
       "enDesc": "Understand how geography, infrastructure, institutions and human interaction shape cities.",
@@ -2543,19 +2799,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "资源与交通优势 → 人口和交换聚集 → 分工与制度发展 → 基础设施增强 → 城市规模扩大。"
+          "body": "资源与交通优势 → 人口和交换聚集 → 分工与制度发展 → 基础设施增强 → 城市规模扩大。",
+          "bodyEn": "Geographical and transport advantages attract people and exchange; specialisation and institutions develop; infrastructure improves; the city grows."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "考古材料、历史地图、贸易记录、地理数据和城市形态研究可交叉验证。"
+          "body": "考古材料、历史地图、贸易记录、地理数据和城市形态研究可交叉验证。",
+          "bodyEn": "Archaeological evidence, historical maps, trade records, geographical data and studies of urban form can be used together."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "城市兴起通常多因交织，单一地理决定论难以解释不同历史路径。"
+          "body": "城市兴起通常多因交织，单一地理决定论难以解释不同历史路径。",
+          "bodyEn": "Urban origins usually have multiple interacting causes. A single-factor geographical explanation rarely accounts for different historical paths."
         }
       ],
       "enDesc": "Cities often emerge around transport, resources, trade, defence, agricultural surplus and institutions. Geography creates opportunities; social relations and technology turn them into settlements.",
-      "enLead": "Cities often emerge around transport, resources, trade, defence, agricultural surplus and institutions. Geography creates opportunities; social relations and technology turn them into settlements."
+      "enLead": "Cities often emerge around transport, resources, trade, defence, agricultural surplus and institutions. Geography creates opportunities; social relations and technology turn them into settlements.",
+      "enMechanism": "Geographical and transport advantages attract people and exchange; specialisation and institutions develop; infrastructure improves; the city grows.",
+      "enEvidence": "Archaeological evidence, historical maps, trade records, geographical data and studies of urban form can be used together.",
+      "enLimits": "Urban origins usually have multiple interacting causes. A single-factor geographical explanation rarely accounts for different historical paths."
     },
     "cities-q1-d1": {
       "id": "cities-q1-d1",
@@ -2570,11 +2832,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "港口、河流、道路和铁路降低交换成本，使节点城市获得集聚优势。"
+          "body": "港口、河流、道路和铁路降低交换成本，使节点城市获得集聚优势。",
+          "bodyEn": "Ports, rivers, roads and railways reduce the cost of exchange, helping well-connected nodes gain advantages from agglomeration."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -2597,11 +2861,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "产权、治安、税收、公共卫生和基础设施治理影响城市能否持续吸引人口与投资。"
+          "body": "产权、治安、税收、公共卫生和基础设施治理影响城市能否持续吸引人口与投资。",
+          "bodyEn": "Property rights, public safety, taxation, public health and infrastructure governance influence whether a city can continue to attract people and investment."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -2637,19 +2903,25 @@
       "sections": [
         {
           "title": "核心机制 / Core mechanism",
-          "body": "空间布局与基础设施 → 出行和接触机会 → 活动模式、暴露和社会互动 → 健康与生活体验差异。"
+          "body": "空间布局与基础设施 → 出行和接触机会 → 活动模式、暴露和社会互动 → 健康与生活体验差异。",
+          "bodyEn": "Spatial planning and infrastructure shape travel and contact; these affect activity, environmental exposure and social interaction, producing differences in health and lived experience."
         },
         {
           "title": "证据从哪里来 / Evidence",
-          "body": "地理信息系统、队列研究、自然实验和环境监测可分析城市环境与结果之间的关系。"
+          "body": "地理信息系统、队列研究、自然实验和环境监测可分析城市环境与结果之间的关系。",
+          "bodyEn": "Geographic information systems, cohort studies, natural experiments and environmental monitoring can help analyse urban environments and outcomes."
         },
         {
           "title": "目前不能轻易下什么结论 / Limits",
-          "body": "个人选择与社会经济因素会共同影响暴露；观察关联需要谨慎解释因果。"
+          "body": "个人选择与社会经济因素会共同影响暴露；观察关联需要谨慎解释因果。",
+          "bodyEn": "Personal choices and socioeconomic conditions also shape exposure. Observed associations require careful causal interpretation."
         }
       ],
       "enDesc": "Urban environments shape daily activity and health opportunities through transport, green space, noise, air quality, housing, public space and social connection.",
-      "enLead": "Urban environments shape daily activity and health opportunities through transport, green space, noise, air quality, housing, public space and social connection."
+      "enLead": "Urban environments shape daily activity and health opportunities through transport, green space, noise, air quality, housing, public space and social connection.",
+      "enMechanism": "Spatial planning and infrastructure shape travel and contact; these affect activity, environmental exposure and social interaction, producing differences in health and lived experience.",
+      "enEvidence": "Geographic information systems, cohort studies, natural experiments and environmental monitoring can help analyse urban environments and outcomes.",
+      "enLimits": "Personal choices and socioeconomic conditions also shape exposure. Observed associations require careful causal interpretation."
     },
     "cities-q2-d1": {
       "id": "cities-q2-d1",
@@ -2664,11 +2936,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "绿地可能通过活动机会、热环境、压力恢复和社会互动发挥作用，但可达性和质量决定实际收益。"
+          "body": "绿地可能通过活动机会、热环境、压力恢复和社会互动发挥作用，但可达性和质量决定实际收益。",
+          "bodyEn": "Green spaces may support health through activity, thermal comfort, stress recovery and social interaction. Accessibility and quality determine who benefits."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -2691,11 +2965,13 @@
       "sections": [
         {
           "title": "进一步解释 / Deeper explanation",
-          "body": "公共交通、住房、绿地和服务设施的空间分布，会影响不同群体获得机会和承受环境风险的程度。"
+          "body": "公共交通、住房、绿地和服务设施的空间分布，会影响不同群体获得机会和承受环境风险的程度。",
+          "bodyEn": "The distribution of public transport, housing, green space and services influences which groups gain opportunities and which bear environmental risks."
         },
         {
           "title": "把它变成可检验的问题 / Make it testable",
-          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。",
+          "bodyEn": "Define the variables and the conditions under which the claim should hold. Find primary research, data or real-world cases; compare supporting evidence with counterexamples, and record what remains unknown."
         }
       ],
       "related": [
@@ -2706,5 +2982,5 @@
       "enLead": "The distribution of public transport, housing, green space and services influences which groups gain opportunities and which bear environmental risks."
     }
   },
-  "bilingualPolicy": "All 90 nodes have English titles and English descriptions. Chinese remains paired with English in the interface."
+  "bilingualPolicy": "Every node has bilingual title, description and section copy; all core-question nodes additionally have bilingual mechanism, evidence and limitations."
 }
