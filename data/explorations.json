@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "updated": "2026-12-18",
   "principle": "从领域到主题，从主题到问题，再从问题到机制、证据与边界。每个页面都保留向上回溯、横向跳转和继续深入的入口。",
   "domains": [
@@ -32,7 +32,9 @@
           "title": "如何继续",
           "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
         }
-      ]
+      ],
+      "enDesc": "Explore how natural systems form, function and evolve, from Earth's interior to interconnected webs of life.",
+      "enLead": "Explore how natural systems form, function and evolve, from Earth's interior to interconnected webs of life."
     },
     "ocean-earth": {
       "id": "ocean-earth",
@@ -55,7 +57,9 @@
           "title": "建议的探索顺序",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
         }
-      ]
+      ],
+      "enDesc": "Trace plate tectonics, mantle convection and Earth's evolution through the landscapes of the ocean floor.",
+      "enLead": "Trace plate tectonics, mantle convection and Earth's evolution through the landscapes of the ocean floor."
     },
     "ocean-earth-q1": {
       "id": "ocean-earth-q1",
@@ -92,14 +96,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "不同洋中脊的扩张速率、岩浆供给和断层作用不同；慢速扩张洋中脊可能出现更复杂的构造地貌。"
         }
-      ]
+      ],
+      "enDesc": "Mid-ocean ridges are vast seafloor mountain systems formed mainly at divergent plate boundaries. As plates separate, mantle material rises, undergoes decompression melting and creates new oceanic crust.",
+      "enLead": "Mid-ocean ridges are vast seafloor mountain systems formed mainly at divergent plate boundaries. As plates separate, mantle material rises, undergoes decompression melting and creates new oceanic crust."
     },
     "ocean-earth-q1-d1": {
       "id": "ocean-earth-q1-d1",
       "parent": "ocean-earth-q1",
       "level": 4,
       "title": "岩浆从哪里来？",
-      "en": "A closer look",
+      "en": "Where does magma come from?",
       "desc": "地幔并非整体熔化，而是在特定温压条件下发生部分熔融；熔融程度、含水量和地幔成分会影响岩浆供给。",
       "lead": "地幔并非整体熔化，而是在特定温压条件下发生部分熔融；熔融程度、含水量和地幔成分会影响岩浆供给。",
       "children": [],
@@ -117,14 +123,16 @@
       "related": [
         "ocean-earth-q1-d2",
         "ocean-earth"
-      ]
+      ],
+      "enDesc": "The mantle does not melt all at once. It undergoes partial melting under particular pressure and temperature conditions; the degree of melting, water content and mantle composition influence magma supply.",
+      "enLead": "The mantle does not melt all at once. It undergoes partial melting under particular pressure and temperature conditions; the degree of melting, water content and mantle composition influence magma supply."
     },
     "ocean-earth-q1-d2": {
       "id": "ocean-earth-q1-d2",
       "parent": "ocean-earth-q1",
       "level": 4,
       "title": "我们如何知道海底在扩张？",
-      "en": "A closer look",
+      "en": "How do we know the seafloor is spreading?",
       "desc": "海底磁条带记录地磁场反转，结合海底岩石测年和沉积物厚度，构成海底扩张的重要证据链。",
       "lead": "海底磁条带记录地磁场反转，结合海底岩石测年和沉积物厚度，构成海底扩张的重要证据链。",
       "children": [],
@@ -142,7 +150,9 @@
       "related": [
         "ocean-earth-q1-d1",
         "ocean-earth"
-      ]
+      ],
+      "enDesc": "Magnetic stripes on the ocean floor record reversals of Earth's magnetic field. Combined with rock dating and sediment thickness, they provide key evidence for seafloor spreading.",
+      "enLead": "Magnetic stripes on the ocean floor record reversals of Earth's magnetic field. Combined with rock dating and sediment thickness, they provide key evidence for seafloor spreading."
     },
     "ocean-earth-q2": {
       "id": "ocean-earth-q2",
@@ -179,14 +189,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "并非所有汇聚边界都形成相同形态；板片年龄、速度、角度、沉积物和上覆板块性质都会影响系统结构。"
         }
-      ]
+      ],
+      "enDesc": "Deep-sea trenches usually form at convergent plate boundaries. When dense oceanic lithosphere bends and sinks beneath another plate, it creates a long, narrow depression on the seafloor.",
+      "enLead": "Deep-sea trenches usually form at convergent plate boundaries. When dense oceanic lithosphere bends and sinks beneath another plate, it creates a long, narrow depression on the seafloor."
     },
     "ocean-earth-q2-d1": {
       "id": "ocean-earth-q2-d1",
       "parent": "ocean-earth-q2",
       "level": 4,
       "title": "为什么板块会向下沉？",
-      "en": "A closer look",
+      "en": "Why does a tectonic plate sink?",
       "desc": "冷却后的海洋岩石圈整体密度增加，负浮力可驱动其下沉；板片自身重量也会对俯冲产生拉力。",
       "lead": "冷却后的海洋岩石圈整体密度增加，负浮力可驱动其下沉；板片自身重量也会对俯冲产生拉力。",
       "children": [],
@@ -204,14 +216,16 @@
       "related": [
         "ocean-earth-q2-d2",
         "ocean-earth"
-      ]
+      ],
+      "enDesc": "As oceanic lithosphere cools, its overall density increases. This negative buoyancy helps pull it down, while the weight of the descending slab can add slab-pull force.",
+      "enLead": "As oceanic lithosphere cools, its overall density increases. This negative buoyancy helps pull it down, while the weight of the descending slab can add slab-pull force."
     },
     "ocean-earth-q2-d2": {
       "id": "ocean-earth-q2-d2",
       "parent": "ocean-earth-q2",
       "level": 4,
       "title": "俯冲如何引发地震与火山？",
-      "en": "A closer look",
+      "en": "How does subduction trigger earthquakes and volcanoes?",
       "desc": "板片界面摩擦滑动可产生地震；板片释放的流体促进上覆地幔楔熔融，为火山弧提供岩浆。",
       "lead": "板片界面摩擦滑动可产生地震；板片释放的流体促进上覆地幔楔熔融，为火山弧提供岩浆。",
       "children": [],
@@ -229,7 +243,9 @@
       "related": [
         "ocean-earth-q2-d1",
         "ocean-earth"
-      ]
+      ],
+      "enDesc": "Frictional slip along the plate interface can generate earthquakes. Fluids released by the descending slab promote melting in the overlying mantle wedge, supplying magma to volcanic arcs.",
+      "enLead": "Frictional slip along the plate interface can generate earthquakes. Fluids released by the descending slab promote melting in the overlying mantle wedge, supplying magma to volcanic arcs."
     },
     "deep-life": {
       "id": "deep-life",
@@ -252,7 +268,9 @@
           "title": "建议的探索顺序",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
         }
-      ]
+      ],
+      "enDesc": "Explore how ecosystems without sunlight obtain energy and sustain complex forms of life.",
+      "enLead": "Explore how ecosystems without sunlight obtain energy and sustain complex forms of life."
     },
     "deep-life-q1": {
       "id": "deep-life-q1",
@@ -289,14 +307,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "不同喷口的化学组成差异很大；生态系统对温度、毒性、氧气和喷口活动变化十分敏感。"
         }
-      ]
+      ],
+      "enDesc": "Hydrothermal-vent ecosystems do not rely primarily on sunlight-driven photosynthesis. Microbes use chemical energy from reduced compounds to drive chemosynthesis and support complex food webs.",
+      "enLead": "Hydrothermal-vent ecosystems do not rely primarily on sunlight-driven photosynthesis. Microbes use chemical energy from reduced compounds to drive chemosynthesis and support complex food webs."
     },
     "deep-life-q1-d1": {
       "id": "deep-life-q1-d1",
       "parent": "deep-life-q1",
       "level": 4,
       "title": "化能合成与光合作用有什么区别？",
-      "en": "A closer look",
+      "en": "How do chemosynthesis and photosynthesis differ?",
       "desc": "两者都能把无机碳转化为有机物，但能量来源不同：光合作用使用光能，化能合成使用无机化学反应释放的能量。",
       "lead": "两者都能把无机碳转化为有机物，但能量来源不同：光合作用使用光能，化能合成使用无机化学反应释放的能量。",
       "children": [],
@@ -314,14 +334,16 @@
       "related": [
         "deep-life-q1-d2",
         "deep-life"
-      ]
+      ],
+      "enDesc": "Both processes can convert inorganic carbon into organic matter, but photosynthesis captures light energy while chemosynthesis uses energy released by chemical reactions.",
+      "enLead": "Both processes can convert inorganic carbon into organic matter, but photosynthesis captures light energy while chemosynthesis uses energy released by chemical reactions."
     },
     "deep-life-q1-d2": {
       "id": "deep-life-q1-d2",
       "parent": "deep-life-q1",
       "level": 4,
       "title": "动物如何与微生物共生？",
-      "en": "A closer look",
+      "en": "How do animals form partnerships with microbes?",
       "desc": "部分管虫、贝类等宿主提供稳定环境和原料，体内共生微生物提供有机营养，双方形成高度依赖的关系。",
       "lead": "部分管虫、贝类等宿主提供稳定环境和原料，体内共生微生物提供有机营养，双方形成高度依赖的关系。",
       "children": [],
@@ -339,7 +361,9 @@
       "related": [
         "deep-life-q1-d1",
         "deep-life"
-      ]
+      ],
+      "enDesc": "Some hosts, including tube worms and clams, provide symbiotic microbes with a stable habitat and raw materials. The microbes supply organic nutrients, creating a close partnership.",
+      "enLead": "Some hosts, including tube worms and clams, provide symbiotic microbes with a stable habitat and raw materials. The microbes supply organic nutrients, creating a close partnership."
     },
     "deep-life-q2": {
       "id": "deep-life-q2",
@@ -376,14 +400,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "不同深度和谱系的适应策略差异明显；实验室减压后观察可能无法完整代表原位生理状态。"
         }
-      ]
+      ],
+      "enDesc": "Deep-sea animals face intense hydrostatic pressure, cold, scarce food and little light. They have evolved adaptations in cell membranes, pressure-stable proteins, sensory systems and energy use.",
+      "enLead": "Deep-sea animals face intense hydrostatic pressure, cold, scarce food and little light. They have evolved adaptations in cell membranes, pressure-stable proteins, sensory systems and energy use."
     },
     "deep-life-q2-d1": {
       "id": "deep-life-q2-d1",
       "parent": "deep-life-q2",
       "level": 4,
       "title": "压力如何影响蛋白质？",
-      "en": "A closer look",
+      "en": "How does pressure affect proteins?",
       "desc": "高压会改变蛋白质构象与分子相互作用；深海生物可能通过相容性溶质和蛋白质序列特征维持功能。",
       "lead": "高压会改变蛋白质构象与分子相互作用；深海生物可能通过相容性溶质和蛋白质序列特征维持功能。",
       "children": [],
@@ -401,14 +427,16 @@
       "related": [
         "deep-life-q2-d2",
         "deep-life"
-      ]
+      ],
+      "enDesc": "High pressure can alter protein structure and molecular interactions. Deep-sea organisms may preserve protein function through compatible solutes and distinctive protein sequences.",
+      "enLead": "High pressure can alter protein structure and molecular interactions. Deep-sea organisms may preserve protein function through compatible solutes and distinctive protein sequences."
     },
     "deep-life-q2-d2": {
       "id": "deep-life-q2-d2",
       "parent": "deep-life-q2",
       "level": 4,
       "title": "生物发光有什么用途？",
-      "en": "A closer look",
+      "en": "What is bioluminescence used for?",
       "desc": "生物发光可用于捕食、伪装、交流和防御，其颜色、强度和控制机制随生态位而异。",
       "lead": "生物发光可用于捕食、伪装、交流和防御，其颜色、强度和控制机制随生态位而异。",
       "children": [],
@@ -426,14 +454,16 @@
       "related": [
         "deep-life-q2-d1",
         "deep-life"
-      ]
+      ],
+      "enDesc": "Bioluminescence can support predation, camouflage, communication and defence. Its colour, intensity and control mechanisms vary with an organism's ecological niche.",
+      "enLead": "Bioluminescence can support predation, camouflage, communication and defence. Its colour, intensity and control mechanisms vary with an organism's ecological niche."
     },
     "intelligence": {
       "id": "intelligence",
       "parent": null,
       "level": 1,
       "title": "技术与智能",
-      "en": "Machines & Minds",
+      "en": "Technology & Intelligence",
       "desc": "从计算基础到智能系统，理解机器如何学习、推断并影响现实世界。",
       "lead": "进入技术与智能，从一个具体问题出发，沿着机制、证据、争议和现实案例继续深入。",
       "children": [
@@ -449,14 +479,16 @@
           "title": "如何继续",
           "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
         }
-      ]
+      ],
+      "enDesc": "Understand how machines learn, reason and affect the real world, from computing foundations to intelligent systems.",
+      "enLead": "Understand how machines learn, reason and affect the real world, from computing foundations to intelligent systems."
     },
     "ai-models": {
       "id": "ai-models",
       "parent": "intelligence",
       "level": 2,
       "title": "人工智能模型如何工作",
-      "en": "How AI Models Work",
+      "en": "How Artificial Intelligence Models Work",
       "desc": "拆开数据、表示、训练、推理与工具使用，理解模型能力从何而来。",
       "lead": "拆开数据、表示、训练、推理与工具使用，理解模型能力从何而来。",
       "children": [
@@ -472,14 +504,16 @@
           "title": "建议的探索顺序",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
         }
-      ]
+      ],
+      "enDesc": "Unpack data, representations, training, inference and tool use to understand where model capabilities come from.",
+      "enLead": "Unpack data, representations, training, inference and tool use to understand where model capabilities come from."
     },
     "ai-models-q1": {
       "id": "ai-models-q1",
       "parent": "ai-models",
       "level": 3,
       "title": "大型语言模型如何生成下一个词？",
-      "en": "How does a language model generate the next token?",
+      "en": "How does a large language model predict the next token?",
       "desc": "语言模型把文本切分为token，将上下文映射为向量表示，再通过多层神经网络计算下一个token的概率分布，并逐步生成序列。",
       "lead": "语言模型把文本切分为token，将上下文映射为向量表示，再通过多层神经网络计算下一个token的概率分布，并逐步生成序列。",
       "children": [
@@ -510,14 +544,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "预测下一个token不等于显式拥有人的理解；模型行为还受数据、训练方式、上下文和解码策略影响。"
         }
-      ]
+      ],
+      "enDesc": "A language model splits text into tokens, maps context into vector representations, and uses neural-network layers to calculate the probability of the next token. It generates a sequence one step at a time.",
+      "enLead": "A language model splits text into tokens, maps context into vector representations, and uses neural-network layers to calculate the probability of the next token. It generates a sequence one step at a time."
     },
     "ai-models-q1-d1": {
       "id": "ai-models-q1-d1",
       "parent": "ai-models-q1",
       "level": 4,
       "title": "Attention究竟在计算什么？",
-      "en": "A closer look",
+      "en": "What exactly does attention compute?",
       "desc": "Attention根据查询与键的匹配程度计算权重，再对值向量加权汇总，使模型在当前位置整合上下文中不同token的信息。",
       "lead": "Attention根据查询与键的匹配程度计算权重，再对值向量加权汇总，使模型在当前位置整合上下文中不同token的信息。",
       "children": [],
@@ -535,14 +571,16 @@
       "related": [
         "ai-models-q1-d2",
         "ai-models"
-      ]
+      ],
+      "enDesc": "Attention scores how strongly a query matches different keys, then combines value vectors using those weights. This lets a model integrate information from different tokens in its context.",
+      "enLead": "Attention scores how strongly a query matches different keys, then combines value vectors using those weights. This lets a model integrate information from different tokens in its context."
     },
     "ai-models-q1-d2": {
       "id": "ai-models-q1-d2",
       "parent": "ai-models-q1",
       "level": 4,
       "title": "为什么模型会逐token生成？",
-      "en": "A closer look",
+      "en": "Why do models generate one token at a time?",
       "desc": "自回归模型把已生成内容作为后续上下文，反复预测下一个token；这使生成过程具有顺序性，也会累积早期错误。",
       "lead": "自回归模型把已生成内容作为后续上下文，反复预测下一个token；这使生成过程具有顺序性，也会累积早期错误。",
       "children": [],
@@ -560,7 +598,9 @@
       "related": [
         "ai-models-q1-d1",
         "ai-models"
-      ]
+      ],
+      "enDesc": "An autoregressive model feeds previously generated tokens back into its context and predicts the next one repeatedly. Generation is sequential, so early errors can accumulate.",
+      "enLead": "An autoregressive model feeds previously generated tokens back into its context and predicts the next one repeatedly. Generation is sequential, so early errors can accumulate."
     },
     "ai-models-q2": {
       "id": "ai-models-q2",
@@ -598,14 +638,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "幻觉不是单一原因；不同任务、模型、提示和评估定义下的发生率不可直接比较。"
         }
-      ]
+      ],
+      "enDesc": "A model generates sequences that are probable given its context and training distribution; it is not automatically connected to a reliable fact database. Missing evidence, ambiguous prompts or outdated knowledge can produce fluent but incorrect answers.",
+      "enLead": "A model generates sequences that are probable given its context and training distribution; it is not automatically connected to a reliable fact database. Missing evidence, ambiguous prompts or outdated knowledge can produce fluent but incorrect answers."
     },
     "ai-models-q2-d1": {
       "id": "ai-models-q2-d1",
       "parent": "ai-models-q2",
       "level": 4,
       "title": "为什么流畅不等于真实？",
-      "en": "A closer look",
+      "en": "Why isn't fluency the same as truth?",
       "desc": "语言模型直接优化预测目标，流畅性是统计学习结果；事实真实性需要额外证据约束与验证机制。",
       "lead": "语言模型直接优化预测目标，流畅性是统计学习结果；事实真实性需要额外证据约束与验证机制。",
       "children": [],
@@ -623,14 +665,16 @@
       "related": [
         "ai-models-q2-d2",
         "ai-models"
-      ]
+      ],
+      "enDesc": "Language models optimise prediction objectives. Fluency is a result of statistical learning; factual accuracy requires additional evidence, constraints and verification.",
+      "enLead": "Language models optimise prediction objectives. Fluency is a result of statistical learning; factual accuracy requires additional evidence, constraints and verification."
     },
     "ai-models-q2-d2": {
       "id": "ai-models-q2-d2",
       "parent": "ai-models-q2",
       "level": 4,
       "title": "检索增强如何降低风险？",
-      "en": "A closer look",
+      "en": "How can retrieval-augmented generation reduce risk?",
       "desc": "检索系统先从可信语料找证据，再将证据放入上下文；它能改善可追溯性，但仍可能检索错误、误读或编造引用。",
       "lead": "检索系统先从可信语料找证据，再将证据放入上下文；它能改善可追溯性，但仍可能检索错误、误读或编造引用。",
       "children": [],
@@ -648,7 +692,9 @@
       "related": [
         "ai-models-q2-d1",
         "ai-models"
-      ]
+      ],
+      "enDesc": "A retrieval system searches trusted material for evidence and places it in the model's context. This can improve traceability, but retrieval may still be wrong, misread or paired with fabricated citations.",
+      "enLead": "A retrieval system searches trusted material for evidence and places it in the model's context. This can improve traceability, but retrieval may still be wrong, misread or paired with fabricated citations."
     },
     "ai-explainability": {
       "id": "ai-explainability",
@@ -671,14 +717,16 @@
           "title": "建议的探索顺序",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
         }
-      ]
+      ],
+      "enDesc": "Move beyond feature importance to counterfactuals, causal mechanisms and the limits of explanations.",
+      "enLead": "Move beyond feature importance to counterfactuals, causal mechanisms and the limits of explanations."
     },
     "ai-explainability-q1": {
       "id": "ai-explainability-q1",
       "parent": "ai-explainability",
       "level": 3,
       "title": "反事实解释如何改变模型判断？",
-      "en": "How do counterfactual explanations change a model's prediction?",
+      "en": "How can a counterfactual explanation change a model's prediction?",
       "desc": "反事实解释寻找一个尽量小、合理且可实现的输入变化，使模型输出发生指定改变。它回答的是“如果哪些条件不同，结果会怎样”，而不只是列出哪些特征重要。",
       "lead": "反事实解释寻找一个尽量小、合理且可实现的输入变化，使模型输出发生指定改变。它回答的是“如果哪些条件不同，结果会怎样”，而不只是列出哪些特征重要。",
       "children": [
@@ -709,14 +757,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "能改变模型输出，不代表现实世界采取该行动就一定产生相同结果；相关性解释也不等于因果建议。"
         }
-      ]
+      ],
+      "enDesc": "A counterfactual explanation searches for a small, plausible and actionable input change that would produce a specified change in model output. It asks what would happen if certain conditions were different.",
+      "enLead": "A counterfactual explanation searches for a small, plausible and actionable input change that would produce a specified change in model output. It asks what would happen if certain conditions were different."
     },
     "ai-explainability-q1-d1": {
       "id": "ai-explainability-q1-d1",
       "parent": "ai-explainability-q1",
       "level": 4,
       "title": "最小变化与现实可行性冲突吗？",
-      "en": "A closer look",
+      "en": "Can the smallest change conflict with real-world feasibility?",
       "desc": "数学上最小的变化可能违反业务约束，例如要求年龄变小或历史记录改变。实际系统必须加入可行动性、不可改变特征和领域规则。",
       "lead": "数学上最小的变化可能违反业务约束，例如要求年龄变小或历史记录改变。实际系统必须加入可行动性、不可改变特征和领域规则。",
       "children": [],
@@ -734,14 +784,16 @@
       "related": [
         "ai-explainability-q1-d2",
         "ai-explainability"
-      ]
+      ],
+      "enDesc": "The mathematically smallest change may violate practical constraints, such as asking someone to become younger or alter an unchangeable history. Real systems must account for actionability and domain rules.",
+      "enLead": "The mathematically smallest change may violate practical constraints, such as asking someone to become younger or alter an unchangeable history. Real systems must account for actionability and domain rules."
     },
     "ai-explainability-q1-d2": {
       "id": "ai-explainability-q1-d2",
       "parent": "ai-explainability-q1",
       "level": 4,
       "title": "反事实解释与因果推断有什么区别？",
-      "en": "A closer look",
+      "en": "How do counterfactual explanations differ from causal inference?",
       "desc": "模型反事实描述模型输入变化对预测的影响；因果反事实描述干预现实变量后结果如何变化。两者只有在因果结构与假设充分时才可能对应。",
       "lead": "模型反事实描述模型输入变化对预测的影响；因果反事实描述干预现实变量后结果如何变化。两者只有在因果结构与假设充分时才可能对应。",
       "children": [],
@@ -759,14 +811,16 @@
       "related": [
         "ai-explainability-q1-d1",
         "ai-explainability"
-      ]
+      ],
+      "enDesc": "A model counterfactual describes how changing an input affects a prediction. A causal counterfactual describes what would happen if a real-world variable were intervened upon. They align only under justified causal assumptions.",
+      "enLead": "A model counterfactual describes how changing an input affects a prediction. A causal counterfactual describes what would happen if a real-world variable were intervened upon. They align only under justified causal assumptions."
     },
     "ai-explainability-q2": {
       "id": "ai-explainability-q2",
       "parent": "ai-explainability",
       "level": 3,
       "title": "模型解释为什么不等于模型透明？",
-      "en": "Why is an explanation not the same as transparency?",
+      "en": "Why is a model explanation not the same as transparency?",
       "desc": "局部解释、特征重要性或自然语言说明通常只是模型行为的某个视角，并不等于完整揭示训练数据、内部机制、部署环境和社会影响。",
       "lead": "局部解释、特征重要性或自然语言说明通常只是模型行为的某个视角，并不等于完整揭示训练数据、内部机制、部署环境和社会影响。",
       "children": [
@@ -797,14 +851,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "解释可能不稳定、过度简化或迎合使用者直觉；需要验证解释是否忠实反映模型。"
         }
-      ]
+      ],
+      "enDesc": "A local explanation, feature-importance score or natural-language rationale offers only one view of model behaviour. It does not fully reveal training data, internal mechanisms, deployment context or social effects.",
+      "enLead": "A local explanation, feature-importance score or natural-language rationale offers only one view of model behaviour. It does not fully reveal training data, internal mechanisms, deployment context or social effects."
     },
     "ai-explainability-q2-d1": {
       "id": "ai-explainability-q2-d1",
       "parent": "ai-explainability-q2",
       "level": 4,
       "title": "解释忠实性如何检验？",
-      "en": "A closer look",
+      "en": "How can we test whether an explanation is faithful?",
       "desc": "对解释指出的重要特征做删除、替换或扰动，观察模型输出是否按解释预期变化；并比较不同解释方法的一致性。",
       "lead": "对解释指出的重要特征做删除、替换或扰动，观察模型输出是否按解释预期变化；并比较不同解释方法的一致性。",
       "children": [],
@@ -822,14 +878,16 @@
       "related": [
         "ai-explainability-q2-d2",
         "ai-explainability"
-      ]
+      ],
+      "enDesc": "Remove, replace or perturb the features identified by an explanation and observe whether the model changes as predicted. Results can also be compared across explanation methods.",
+      "enLead": "Remove, replace or perturb the features identified by an explanation and observe whether the model changes as predicted. Results can also be compared across explanation methods."
     },
     "ai-explainability-q2-d2": {
       "id": "ai-explainability-q2-d2",
       "parent": "ai-explainability-q2",
       "level": 4,
       "title": "谁需要什么样的透明度？",
-      "en": "A closer look",
+      "en": "Who needs transparency, and what kind?",
       "desc": "开发者、部署者、监管者和受影响者关注不同问题；透明度应匹配风险、角色和可采取的行动。",
       "lead": "开发者、部署者、监管者和受影响者关注不同问题；透明度应匹配风险、角色和可采取的行动。",
       "children": [],
@@ -847,7 +905,9 @@
       "related": [
         "ai-explainability-q2-d1",
         "ai-explainability"
-      ]
+      ],
+      "enDesc": "Developers, deployers, regulators and affected people ask different questions. Transparency should match the level of risk, each person's role and the actions they can take.",
+      "enLead": "Developers, deployers, regulators and affected people ask different questions. Transparency should match the level of risk, each person's role and the actions they can take."
     },
     "society": {
       "id": "society",
@@ -870,7 +930,9 @@
           "title": "如何继续",
           "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
         }
-      ]
+      ],
+      "enDesc": "Understand how markets, institutions, firms, cities and technologies jointly shape social life.",
+      "enLead": "Understand how markets, institutions, firms, cities and technologies jointly shape social life."
     },
     "competition": {
       "id": "competition",
@@ -893,7 +955,9 @@
           "title": "建议的探索顺序",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
         }
-      ]
+      ],
+      "enDesc": "Explore how firms and market structures influence innovation, efficiency and consumer welfare.",
+      "enLead": "Explore how firms and market structures influence innovation, efficiency and consumer welfare."
     },
     "competition-q1": {
       "id": "competition-q1",
@@ -930,14 +994,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "行业技术周期、融资约束、监管和网络效应会改变竞争与创新之间的关系。"
         }
-      ]
+      ],
+      "enDesc": "Competition can encourage firms to improve efficiency, reduce costs and pursue differentiated innovation. Yet the relationship between competitive pressure and innovation investment is not simply linear.",
+      "enLead": "Competition can encourage firms to improve efficiency, reduce costs and pursue differentiated innovation. Yet the relationship between competitive pressure and innovation investment is not simply linear."
     },
     "competition-q1-d1": {
       "id": "competition-q1-d1",
       "parent": "competition-q1",
       "level": 4,
       "title": "竞争太激烈会抑制创新吗？",
-      "en": "A closer look",
+      "en": "Can excessive competition discourage innovation?",
       "desc": "当创新收益难以被企业保留、融资不足或利润空间过窄时，激烈竞争可能压缩长期研发资源。",
       "lead": "当创新收益难以被企业保留、融资不足或利润空间过窄时，激烈竞争可能压缩长期研发资源。",
       "children": [],
@@ -955,14 +1021,16 @@
       "related": [
         "competition-q1-d2",
         "competition"
-      ]
+      ],
+      "enDesc": "When firms cannot capture innovation returns, lack access to finance or face margins that are too thin, intense competition may reduce resources for long-term research and development.",
+      "enLead": "When firms cannot capture innovation returns, lack access to finance or face margins that are too thin, intense competition may reduce resources for long-term research and development."
     },
     "competition-q1-d2": {
       "id": "competition-q1-d2",
       "parent": "competition-q1",
       "level": 4,
       "title": "垄断企业一定缺乏创新吗？",
-      "en": "A closer look",
+      "en": "Are monopolies necessarily less innovative?",
       "desc": "市场力量可能提供研发资源，也可能削弱改进激励；关键在于潜在竞争、可进入性和创新收益分配。",
       "lead": "市场力量可能提供研发资源，也可能削弱改进激励；关键在于潜在竞争、可进入性和创新收益分配。",
       "children": [],
@@ -980,7 +1048,9 @@
       "related": [
         "competition-q1-d1",
         "competition"
-      ]
+      ],
+      "enDesc": "Market power can provide resources for research, but it may also weaken incentives to improve. Potential competition, ease of entry and the distribution of innovation gains all matter.",
+      "enLead": "Market power can provide resources for research, but it may also weaken incentives to improve. Potential competition, ease of entry and the distribution of innovation gains all matter."
     },
     "competition-q2": {
       "id": "competition-q2",
@@ -1017,14 +1087,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "网络效应并非必然导致赢家通吃；多平台使用、差异化、监管和互操作性可改变市场结果。"
         }
-      ]
+      ],
+      "enDesc": "Platforms connect multiple groups of users. Growth on one side can increase value on another, creating feedback loops and advantages of scale.",
+      "enLead": "Platforms connect multiple groups of users. Growth on one side can increase value on another, creating feedback loops and advantages of scale."
     },
     "competition-q2-d1": {
       "id": "competition-q2-d1",
       "parent": "competition-q2",
       "level": 4,
       "title": "直接与间接网络效应有什么区别？",
-      "en": "A closer look",
+      "en": "What are direct and indirect network effects?",
       "desc": "直接效应是同一侧用户增多提高彼此价值；间接效应是另一侧参与者增加改善本侧用户体验。",
       "lead": "直接效应是同一侧用户增多提高彼此价值；间接效应是另一侧参与者增加改善本侧用户体验。",
       "children": [],
@@ -1042,14 +1114,16 @@
       "related": [
         "competition-q2-d2",
         "competition"
-      ]
+      ],
+      "enDesc": "A direct network effect occurs when more users on the same side increase value for one another. An indirect effect occurs when growth on another side improves this group's experience.",
+      "enLead": "A direct network effect occurs when more users on the same side increase value for one another. An indirect effect occurs when growth on another side improves this group's experience."
     },
     "competition-q2-d2": {
       "id": "competition-q2-d2",
       "parent": "competition-q2",
       "level": 4,
       "title": "怎样判断平台锁定？",
-      "en": "A closer look",
+      "en": "How can we tell whether a platform locks users in?",
       "desc": "分析数据迁移、社交关系、默认设置、合同限制、兼容性与多归属成本，而不只看用户规模。",
       "lead": "分析数据迁移、社交关系、默认设置、合同限制、兼容性与多归属成本，而不只看用户规模。",
       "children": [],
@@ -1067,7 +1141,9 @@
       "related": [
         "competition-q2-d1",
         "competition"
-      ]
+      ],
+      "enDesc": "Examine data portability, social connections, default settings, contracts, compatibility and the cost of using multiple platforms—not just user numbers.",
+      "enLead": "Examine data portability, social connections, default settings, contracts, compatibility and the cost of using multiple platforms—not just user numbers."
     },
     "innovation": {
       "id": "innovation",
@@ -1090,14 +1166,16 @@
           "title": "建议的探索顺序",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
         }
-      ]
+      ],
+      "enDesc": "Follow knowledge as it moves from research into products, industries and large-scale applications.",
+      "enLead": "Follow knowledge as it moves from research into products, industries and large-scale applications."
     },
     "innovation-q1": {
       "id": "innovation-q1",
       "parent": "innovation",
       "level": 3,
       "title": "一项技术如何从实验室走向产业？",
-      "en": "How does a technology move from lab to industry?",
+      "en": "How does a technology move from the laboratory to industry?",
       "desc": "技术商业化通常需要科学可行性、工程可靠性、成本竞争力、供应链、客户需求、标准与资本等条件共同成熟。",
       "lead": "技术商业化通常需要科学可行性、工程可靠性、成本竞争力、供应链、客户需求、标准与资本等条件共同成熟。",
       "children": [
@@ -1128,14 +1206,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "技术成熟不等于市场成熟；监管、基础设施和用户行为可能成为决定性约束。"
         }
-      ]
+      ],
+      "enDesc": "Commercialisation usually requires scientific feasibility, engineering reliability, competitive costs, supply-chain capability, customer demand, standards and capital to mature together.",
+      "enLead": "Commercialisation usually requires scientific feasibility, engineering reliability, competitive costs, supply-chain capability, customer demand, standards and capital to mature together."
     },
     "innovation-q1-d1": {
       "id": "innovation-q1-d1",
       "parent": "innovation-q1",
       "level": 4,
       "title": "为什么原型成功不等于量产成功？",
-      "en": "A closer look",
+      "en": "Why doesn't a successful prototype guarantee mass-production success?",
       "desc": "实验室原型通常在受控条件下运行，量产还需解决公差、良率、维护、供应商一致性和成本问题。",
       "lead": "实验室原型通常在受控条件下运行，量产还需解决公差、良率、维护、供应商一致性和成本问题。",
       "children": [],
@@ -1153,14 +1233,16 @@
       "related": [
         "innovation-q1-d2",
         "innovation"
-      ]
+      ],
+      "enDesc": "Laboratory prototypes operate under controlled conditions. Mass production must also solve tolerances, yield, maintenance, supplier consistency and cost.",
+      "enLead": "Laboratory prototypes operate under controlled conditions. Mass production must also solve tolerances, yield, maintenance, supplier consistency and cost."
     },
     "innovation-q1-d2": {
       "id": "innovation-q1-d2",
       "parent": "innovation-q1",
       "level": 4,
       "title": "怎样判断真实需求？",
-      "en": "A closer look",
+      "en": "How can we identify genuine customer demand?",
       "desc": "观察客户是否愿意付费、是否重复采购、是否愿意改变现有流程，以及产品是否解决高优先级问题。",
       "lead": "观察客户是否愿意付费、是否重复采购、是否愿意改变现有流程，以及产品是否解决高优先级问题。",
       "children": [],
@@ -1178,7 +1260,9 @@
       "related": [
         "innovation-q1-d1",
         "innovation"
-      ]
+      ],
+      "enDesc": "Look for willingness to pay, repeat purchases, readiness to change existing workflows and evidence that the product solves a high-priority problem.",
+      "enLead": "Look for willingness to pay, repeat purchases, readiness to change existing workflows and evidence that the product solves a high-priority problem."
     },
     "innovation-q2": {
       "id": "innovation-q2",
@@ -1216,14 +1300,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "会计利润不等于全部价值；风险承担、无形资产和周期位置也影响价值捕获。"
         }
-      ]
+      ],
+      "enDesc": "Value distribution depends on scarce capabilities, bargaining power, substitutability, intellectual property, customer control, capital intensity and economies of scale.",
+      "enLead": "Value distribution depends on scarce capabilities, bargaining power, substitutability, intellectual property, customer control, capital intensity and economies of scale."
     },
     "innovation-q2-d1": {
       "id": "innovation-q2-d1",
       "parent": "innovation-q2",
       "level": 4,
       "title": "瓶颈环节为什么有议价权？",
-      "en": "A closer look",
+      "en": "Why do bottleneck segments have bargaining power?",
       "desc": "短期难以替代、认证周期长或掌握关键技术的环节，通常拥有更强的谈判地位。",
       "lead": "短期难以替代、认证周期长或掌握关键技术的环节，通常拥有更强的谈判地位。",
       "children": [],
@@ -1241,14 +1327,16 @@
       "related": [
         "innovation-q2-d2",
         "innovation"
-      ]
+      ],
+      "enDesc": "A segment that is difficult to replace, requires long certification cycles or controls critical technology usually has greater negotiating leverage.",
+      "enLead": "A segment that is difficult to replace, requires long certification cycles or controls critical technology usually has greater negotiating leverage."
     },
     "innovation-q2-d2": {
       "id": "innovation-q2-d2",
       "parent": "innovation-q2",
       "level": 4,
       "title": "价值链位置会改变吗？",
-      "en": "A closer look",
+      "en": "Can a firm's position in the value chain change?",
       "desc": "技术迭代、标准变化、客户自制、供应链重组和新进入者都可能重新分配价值。",
       "lead": "技术迭代、标准变化、客户自制、供应链重组和新进入者都可能重新分配价值。",
       "children": [],
@@ -1266,7 +1354,9 @@
       "related": [
         "innovation-q2-d1",
         "innovation"
-      ]
+      ],
+      "enDesc": "Technological shifts, new standards, customer insourcing, supply-chain restructuring and new entrants can all redistribute value across an industry.",
+      "enLead": "Technological shifts, new standards, customer insourcing, supply-chain restructuring and new entrants can all redistribute value across an industry."
     },
     "reasoning": {
       "id": "reasoning",
@@ -1289,7 +1379,9 @@
           "title": "如何继续",
           "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
         }
-      ]
+      ],
+      "enDesc": "Learn to ask sharper questions, build explanations, test claims and revise beliefs.",
+      "enLead": "Learn to ask sharper questions, build explanations, test claims and revise beliefs."
     },
     "causal": {
       "id": "causal",
@@ -1312,14 +1404,16 @@
           "title": "建议的探索顺序",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
         }
-      ]
+      ],
+      "enDesc": "Move from correlation to mechanisms, interventions, feedback and system behaviour.",
+      "enLead": "Move from correlation to mechanisms, interventions, feedback and system behaviour."
     },
     "causal-q1": {
       "id": "causal-q1",
       "parent": "causal",
       "level": 3,
       "title": "相关性为什么不等于因果关系？",
-      "en": "Why is correlation not causation?",
+      "en": "Why doesn't correlation imply causation?",
       "desc": "两个变量共同变化，可能来自直接因果、反向因果、共同原因、选择偏差或偶然。因果判断需要明确机制与识别策略。",
       "lead": "两个变量共同变化，可能来自直接因果、反向因果、共同原因、选择偏差或偶然。因果判断需要明确机制与识别策略。",
       "children": [
@@ -1350,14 +1444,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "每种识别策略依赖特定假设；统计显著不自动代表机制正确或外部可推广。"
         }
-      ]
+      ],
+      "enDesc": "When two variables change together, the pattern may reflect direct causation, reverse causality, a common cause, selection bias or coincidence. Causal claims require a mechanism and an identification strategy.",
+      "enLead": "When two variables change together, the pattern may reflect direct causation, reverse causality, a common cause, selection bias or coincidence. Causal claims require a mechanism and an identification strategy."
     },
     "causal-q1-d1": {
       "id": "causal-q1-d1",
       "parent": "causal-q1",
       "level": 4,
       "title": "什么是混杂变量？",
-      "en": "A closer look",
+      "en": "What is a confounding variable?",
       "desc": "混杂变量同时影响原因变量和结果变量，使观察到的关联混合了目标因果效应与其他路径。",
       "lead": "混杂变量同时影响原因变量和结果变量，使观察到的关联混合了目标因果效应与其他路径。",
       "children": [],
@@ -1375,14 +1471,16 @@
       "related": [
         "causal-q1-d2",
         "causal"
-      ]
+      ],
+      "enDesc": "A confounder influences both the proposed cause and the outcome, mixing the causal effect of interest with other pathways in the observed association.",
+      "enLead": "A confounder influences both the proposed cause and the outcome, mixing the causal effect of interest with other pathways in the observed association."
     },
     "causal-q1-d2": {
       "id": "causal-q1-d2",
       "parent": "causal-q1",
       "level": 4,
       "title": "干预与观察有什么不同？",
-      "en": "A closer look",
+      "en": "How is intervention different from observation?",
       "desc": "观察比较自然发生的差异；干预主动改变某变量，目标是识别在其他条件可比时的结果变化。",
       "lead": "观察比较自然发生的差异；干预主动改变某变量，目标是识别在其他条件可比时的结果变化。",
       "children": [],
@@ -1400,7 +1498,9 @@
       "related": [
         "causal-q1-d1",
         "causal"
-      ]
+      ],
+      "enDesc": "Observation compares naturally occurring differences. An intervention deliberately changes a variable to identify how outcomes respond under suitably comparable conditions.",
+      "enLead": "Observation compares naturally occurring differences. An intervention deliberately changes a variable to identify how outcomes respond under suitably comparable conditions."
     },
     "causal-q2": {
       "id": "causal-q2",
@@ -1438,14 +1538,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "模型出现某种模式不代表真实系统就是该机制；需要验证规则与现实证据是否吻合。"
         }
-      ]
+      ],
+      "enDesc": "When many local units interact according to relatively simple rules, the system can develop large-scale patterns and properties that are not obvious from any single unit.",
+      "enLead": "When many local units interact according to relatively simple rules, the system can develop large-scale patterns and properties that are not obvious from any single unit."
     },
     "causal-q2-d1": {
       "id": "causal-q2-d1",
       "parent": "causal-q2",
       "level": 4,
       "title": "正反馈和负反馈如何塑造系统？",
-      "en": "A closer look",
+      "en": "How do positive and negative feedback shape a system?",
       "desc": "正反馈放大变化，负反馈抵消偏离；二者组合可产生稳定、振荡或快速转变。",
       "lead": "正反馈放大变化，负反馈抵消偏离；二者组合可产生稳定、振荡或快速转变。",
       "children": [],
@@ -1463,14 +1565,16 @@
       "related": [
         "causal-q2-d2",
         "causal"
-      ]
+      ],
+      "enDesc": "Positive feedback amplifies change, while negative feedback counteracts deviations. Together, they can produce stability, oscillation or rapid transitions.",
+      "enLead": "Positive feedback amplifies change, while negative feedback counteracts deviations. Together, they can produce stability, oscillation or rapid transitions."
     },
     "causal-q2-d2": {
       "id": "causal-q2-d2",
       "parent": "causal-q2",
       "level": 4,
       "title": "涌现可以预测吗？",
-      "en": "A closer look",
+      "en": "Can emergent behaviour be predicted?",
       "desc": "部分宏观统计规律可预测，但个体路径和突发事件可能高度敏感，预测范围需明确。",
       "lead": "部分宏观统计规律可预测，但个体路径和突发事件可能高度敏感，预测范围需明确。",
       "children": [],
@@ -1488,14 +1592,16 @@
       "related": [
         "causal-q2-d1",
         "causal"
-      ]
+      ],
+      "enDesc": "Some large-scale statistical patterns may be predictable, while individual trajectories and sudden events can be highly sensitive. The scope of prediction must be explicit.",
+      "enLead": "Some large-scale statistical patterns may be predictable, while individual trajectories and sudden events can be highly sensitive. The scope of prediction must be explicit."
     },
     "history-science": {
       "id": "history-science",
       "parent": "reasoning",
       "level": 2,
       "title": "科学史与知识如何形成",
-      "en": "History of Science & Knowledge",
+      "en": "History of Science & the Formation of Knowledge",
       "desc": "观察科学共同体如何建立证据标准、改变范式并修正错误。",
       "lead": "观察科学共同体如何建立证据标准、改变范式并修正错误。",
       "children": [
@@ -1511,7 +1617,9 @@
           "title": "建议的探索顺序",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
         }
-      ]
+      ],
+      "enDesc": "Explore how scientific communities establish standards of evidence, change paradigms and correct errors.",
+      "enLead": "Explore how scientific communities establish standards of evidence, change paradigms and correct errors."
     },
     "history-science-q1": {
       "id": "history-science-q1",
@@ -1549,14 +1657,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "单个反例未必立即推翻理论；测量误差、辅助假设和理论适用范围都需审查。"
         }
-      ]
+      ],
+      "enDesc": "Scientific theories are frameworks for explaining phenomena, generating predictions and facing tests. New evidence may adjust parameters, narrow a theory's scope or motivate its replacement.",
+      "enLead": "Scientific theories are frameworks for explaining phenomena, generating predictions and facing tests. New evidence may adjust parameters, narrow a theory's scope or motivate its replacement."
     },
     "history-science-q1-d1": {
       "id": "history-science-q1-d1",
       "parent": "history-science-q1",
       "level": 4,
       "title": "可证伪意味着什么？",
-      "en": "A closer look",
+      "en": "What does falsifiability mean?",
       "desc": "一个科学主张应允许存在可能的观察结果，使其面临失败风险；无法被任何证据影响的说法难以科学检验。",
       "lead": "一个科学主张应允许存在可能的观察结果，使其面临失败风险；无法被任何证据影响的说法难以科学检验。",
       "children": [],
@@ -1574,14 +1684,16 @@
       "related": [
         "history-science-q1-d2",
         "history-science"
-      ]
+      ],
+      "enDesc": "A scientific claim should allow possible observations that could count against it. A claim that no conceivable evidence could challenge is difficult to test scientifically.",
+      "enLead": "A scientific claim should allow possible observations that could count against it. A claim that no conceivable evidence could challenge is difficult to test scientifically."
     },
     "history-science-q1-d2": {
       "id": "history-science-q1-d2",
       "parent": "history-science-q1",
       "level": 4,
       "title": "为什么重复性重要？",
-      "en": "A closer look",
+      "en": "Why does reproducibility matter?",
       "desc": "独立重复有助于区分稳定现象与偶然结果、分析偏差或特定实验条件造成的效应。",
       "lead": "独立重复有助于区分稳定现象与偶然结果、分析偏差或特定实验条件造成的效应。",
       "children": [],
@@ -1599,14 +1711,16 @@
       "related": [
         "history-science-q1-d1",
         "history-science"
-      ]
+      ],
+      "enDesc": "Independent replication helps distinguish robust findings from coincidence, analytical bias or effects that depend on particular experimental conditions.",
+      "enLead": "Independent replication helps distinguish robust findings from coincidence, analytical bias or effects that depend on particular experimental conditions."
     },
     "history-science-q2": {
       "id": "history-science-q2",
       "parent": "history-science",
       "level": 3,
       "title": "知识为什么会在学科之间迁移？",
-      "en": "How does knowledge travel across disciplines?",
+      "en": "Why does knowledge travel between disciplines?",
       "desc": "概念、方法和工具经常在不同领域迁移，例如统计学进入医学，控制理论进入生物学，认知科学影响设计与教育。",
       "lead": "概念、方法和工具经常在不同领域迁移，例如统计学进入医学，控制理论进入生物学，认知科学影响设计与教育。",
       "children": [
@@ -1636,14 +1750,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "表面相似不代表机制相同；跨领域类比必须明确适用条件和失效边界。"
         }
-      ]
+      ],
+      "enDesc": "Concepts, methods and tools migrate across fields: statistics enters medicine, control theory informs biology, and cognitive science influences design and education.",
+      "enLead": "Concepts, methods and tools migrate across fields: statistics enters medicine, control theory informs biology, and cognitive science influences design and education."
     },
     "history-science-q2-d1": {
       "id": "history-science-q2-d1",
       "parent": "history-science-q2",
       "level": 4,
       "title": "什么时候类比会误导？",
-      "en": "A closer look",
+      "en": "When can an analogy mislead us?",
       "desc": "当两个领域的关键机制、尺度或约束不同，直接套用模型会忽略决定结果的核心变量。",
       "lead": "当两个领域的关键机制、尺度或约束不同，直接套用模型会忽略决定结果的核心变量。",
       "children": [],
@@ -1661,14 +1777,16 @@
       "related": [
         "history-science-q2-d2",
         "history-science"
-      ]
+      ],
+      "enDesc": "If two fields differ in underlying mechanisms, scales or constraints, directly transferring a model can overlook the variables that determine the outcome.",
+      "enLead": "If two fields differ in underlying mechanisms, scales or constraints, directly transferring a model can overlook the variables that determine the outcome."
     },
     "history-science-q2-d2": {
       "id": "history-science-q2-d2",
       "parent": "history-science-q2",
       "level": 4,
       "title": "怎样做可靠的知识迁移？",
-      "en": "A closer look",
+      "en": "How can knowledge be transferred reliably?",
       "desc": "先抽象结构，再对照变量与假设，提出可检验预测，并用新领域证据决定保留或修改模型。",
       "lead": "先抽象结构，再对照变量与假设，提出可检验预测，并用新领域证据决定保留或修改模型。",
       "children": [],
@@ -1686,7 +1804,9 @@
       "related": [
         "history-science-q2-d1",
         "history-science"
-      ]
+      ],
+      "enDesc": "Abstract the underlying structure, compare variables and assumptions, derive testable predictions, and use evidence from the new field to decide whether the model should be revised.",
+      "enLead": "Abstract the underlying structure, compare variables and assumptions, derive testable predictions, and use evidence from the new field to decide whether the model should be revised."
     },
     "perception": {
       "id": "perception",
@@ -1709,7 +1829,9 @@
           "title": "如何继续",
           "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
         }
-      ]
+      ],
+      "enDesc": "Understand how the body senses, acts and learns—and how it interacts with music, space and the environment.",
+      "enLead": "Understand how the body senses, acts and learns—and how it interacts with music, space and the environment."
     },
     "music-brain": {
       "id": "music-brain",
@@ -1732,14 +1854,16 @@
           "title": "建议的探索顺序",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
         }
-      ]
+      ],
+      "enDesc": "Explore musical experience through auditory prediction, rhythmic synchronisation and emotional processing.",
+      "enLead": "Explore musical experience through auditory prediction, rhythmic synchronisation and emotional processing."
     },
     "music-brain-q1": {
       "id": "music-brain-q1",
       "parent": "music-brain",
       "level": 3,
       "title": "音乐为什么会改变时间感？",
-      "en": "Why does music alter our sense of time?",
+      "en": "Why does music change our sense of time?",
       "desc": "节奏、注意、情绪唤醒、记忆和预测会共同影响主观时间体验。音乐既能提供时间线索，也能改变我们对事件密度和持续时间的判断。",
       "lead": "节奏、注意、情绪唤醒、记忆和预测会共同影响主观时间体验。音乐既能提供时间线索，也能改变我们对事件密度和持续时间的判断。",
       "children": [
@@ -1769,14 +1893,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "音乐熟悉度、任务、文化背景和个体差异都会影响结果。"
         }
-      ]
+      ],
+      "enDesc": "Rhythm, attention, emotional arousal, memory and prediction shape subjective time. Music provides temporal cues while changing how densely events are perceived and how long they seem to last.",
+      "enLead": "Rhythm, attention, emotional arousal, memory and prediction shape subjective time. Music provides temporal cues while changing how densely events are perceived and how long they seem to last."
     },
     "music-brain-q1-d1": {
       "id": "music-brain-q1-d1",
       "parent": "music-brain-q1",
       "level": 4,
       "title": "预测误差如何影响节奏体验？",
-      "en": "A closer look",
+      "en": "How do prediction errors shape rhythm?",
       "desc": "当实际节拍与预测略有偏差时，可能增加注意和愉悦；偏差过大则可能破坏节奏稳定感。",
       "lead": "当实际节拍与预测略有偏差时，可能增加注意和愉悦；偏差过大则可能破坏节奏稳定感。",
       "children": [],
@@ -1794,14 +1920,16 @@
       "related": [
         "music-brain-q1-d2",
         "music-brain"
-      ]
+      ],
+      "enDesc": "A small difference between an expected beat and the actual beat may increase attention or pleasure. A much larger mismatch can undermine rhythmic stability.",
+      "enLead": "A small difference between an expected beat and the actual beat may increase attention or pleasure. A much larger mismatch can undermine rhythmic stability."
     },
     "music-brain-q1-d2": {
       "id": "music-brain-q1-d2",
       "parent": "music-brain-q1",
       "level": 4,
       "title": "情绪为什么影响时间估计？",
-      "en": "A closer look",
+      "en": "Why do emotions affect time estimation?",
       "desc": "唤醒水平和注意占用会改变时间信息的加工方式，但不同任务下方向和幅度可能不同。",
       "lead": "唤醒水平和注意占用会改变时间信息的加工方式，但不同任务下方向和幅度可能不同。",
       "children": [],
@@ -1819,14 +1947,16 @@
       "related": [
         "music-brain-q1-d1",
         "music-brain"
-      ]
+      ],
+      "enDesc": "Arousal and attention can change how temporal information is processed, although the direction and size of the effect vary across tasks.",
+      "enLead": "Arousal and attention can change how temporal information is processed, although the direction and size of the effect vary across tasks."
     },
     "music-brain-q2": {
       "id": "music-brain-q2",
       "parent": "music-brain",
       "level": 3,
       "title": "身体如何跟随音乐节拍？",
-      "en": "How does the body synchronize with rhythm?",
+      "en": "How does the body synchronise with a musical beat?",
       "desc": "节律同步涉及听觉与运动系统之间的耦合。人可以预测节拍并提前组织动作，而不只是听到声音后被动反应。",
       "lead": "节律同步涉及听觉与运动系统之间的耦合。人可以预测节拍并提前组织动作，而不只是听到声音后被动反应。",
       "children": [
@@ -1856,14 +1986,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "节拍同步能力受年龄、训练、音乐结构和动作复杂度影响。"
         }
-      ]
+      ],
+      "enDesc": "Rhythmic synchronisation couples auditory and motor systems. People can predict a beat and organise movement in advance rather than merely reacting to sound.",
+      "enLead": "Rhythmic synchronisation couples auditory and motor systems. People can predict a beat and organise movement in advance rather than merely reacting to sound."
     },
     "music-brain-q2-d1": {
       "id": "music-brain-q2-d1",
       "parent": "music-brain-q2",
       "level": 4,
       "title": "为什么人能在节拍到来前动作？",
-      "en": "A closer look",
+      "en": "Why can people move before the beat arrives?",
       "desc": "大脑利用规律性声音预测下一事件，运动系统提前准备动作，从而减少感觉输入到动作输出的延迟。",
       "lead": "大脑利用规律性声音预测下一事件，运动系统提前准备动作，从而减少感觉输入到动作输出的延迟。",
       "children": [],
@@ -1881,14 +2013,16 @@
       "related": [
         "music-brain-q2-d2",
         "music-brain"
-      ]
+      ],
+      "enDesc": "The brain uses regular sound patterns to predict the next event, allowing the motor system to prepare an action and reduce delays between sensation and movement.",
+      "enLead": "The brain uses regular sound patterns to predict the next event, allowing the motor system to prepare an action and reduce delays between sensation and movement."
     },
     "music-brain-q2-d2": {
       "id": "music-brain-q2-d2",
       "parent": "music-brain-q2",
       "level": 4,
       "title": "同步训练能迁移到其他能力吗？",
-      "en": "A closer look",
+      "en": "Can rhythm training transfer to other abilities?",
       "desc": "迁移取决于训练内容与目标能力是否共享机制；不能仅凭节拍表现改善推断广泛认知能力提升。",
       "lead": "迁移取决于训练内容与目标能力是否共享机制；不能仅凭节拍表现改善推断广泛认知能力提升。",
       "children": [],
@@ -1906,7 +2040,9 @@
       "related": [
         "music-brain-q2-d1",
         "music-brain"
-      ]
+      ],
+      "enDesc": "Transfer depends on whether training and the target ability share relevant mechanisms. Better rhythmic performance alone does not establish broad cognitive improvement.",
+      "enLead": "Transfer depends on whether training and the target ability share relevant mechanisms. Better rhythmic performance alone does not establish broad cognitive improvement."
     },
     "movement": {
       "id": "movement",
@@ -1929,14 +2065,16 @@
           "title": "建议的探索顺序",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
         }
-      ]
+      ],
+      "enDesc": "Understand motor skills through sensory feedback, action planning and adaptive learning.",
+      "enLead": "Understand motor skills through sensory feedback, action planning and adaptive learning."
     },
     "movement-q1": {
       "id": "movement-q1",
       "parent": "movement",
       "level": 3,
       "title": "人如何学会一个新的动作？",
-      "en": "How do humans learn a new movement?",
+      "en": "How do people learn a new movement?",
       "desc": "动作学习结合目标设定、感觉预测、练习反馈、误差修正与记忆巩固。技能形成不是简单重复，而是逐渐建立更有效的控制策略。",
       "lead": "动作学习结合目标设定、感觉预测、练习反馈、误差修正与记忆巩固。技能形成不是简单重复，而是逐渐建立更有效的控制策略。",
       "children": [
@@ -1967,14 +2105,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "练习时表现提高不等于长期学习；疲劳、提示和即时反馈可能掩盖保持能力。"
         }
-      ]
+      ],
+      "enDesc": "Motor learning combines goal setting, sensory prediction, practice feedback, error correction and memory consolidation. Skill develops through increasingly effective control strategies, not repetition alone.",
+      "enLead": "Motor learning combines goal setting, sensory prediction, practice feedback, error correction and memory consolidation. Skill develops through increasingly effective control strategies, not repetition alone."
     },
     "movement-q1-d1": {
       "id": "movement-q1-d1",
       "parent": "movement-q1",
       "level": 4,
       "title": "即时反馈越多越好吗？",
-      "en": "A closer look",
+      "en": "Is more immediate feedback always better?",
       "desc": "持续外部反馈可能让学习者依赖提示；逐步减少反馈有助于检验是否形成自主控制。",
       "lead": "持续外部反馈可能让学习者依赖提示；逐步减少反馈有助于检验是否形成自主控制。",
       "children": [],
@@ -1992,14 +2132,16 @@
       "related": [
         "movement-q1-d2",
         "movement"
-      ]
+      ],
+      "enDesc": "Continuous external feedback can make learners dependent on prompts. Gradually reducing feedback helps test whether independent control has developed.",
+      "enLead": "Continuous external feedback can make learners dependent on prompts. Gradually reducing feedback helps test whether independent control has developed."
     },
     "movement-q1-d2": {
       "id": "movement-q1-d2",
       "parent": "movement-q1",
       "level": 4,
       "title": "为什么变式练习有用？",
-      "en": "A closer look",
+      "en": "Why can variable practice be useful?",
       "desc": "在可控范围内改变情境，有助于学习者适应变化并形成更灵活的动作策略。",
       "lead": "在可控范围内改变情境，有助于学习者适应变化并形成更灵活的动作策略。",
       "children": [],
@@ -2017,7 +2159,9 @@
       "related": [
         "movement-q1-d1",
         "movement"
-      ]
+      ],
+      "enDesc": "Changing conditions within a manageable range helps learners adapt and develop more flexible movement strategies.",
+      "enLead": "Changing conditions within a manageable range helps learners adapt and develop more flexible movement strategies."
     },
     "movement-q2": {
       "id": "movement-q2",
@@ -2054,14 +2198,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "不同任务对感觉通道的依赖不同；实验室表现不能直接等同复杂真实环境中的能力。"
         }
-      ]
+      ],
+      "enDesc": "Spatial perception integrates vision, vestibular signals, proprioception and touch. The brain estimates the body's position relative to its surroundings and adjusts posture and action.",
+      "enLead": "Spatial perception integrates vision, vestibular signals, proprioception and touch. The brain estimates the body's position relative to its surroundings and adjusts posture and action."
     },
     "movement-q2-d1": {
       "id": "movement-q2-d1",
       "parent": "movement-q2",
       "level": 4,
       "title": "视觉和本体感觉冲突时会怎样？",
-      "en": "A closer look",
+      "en": "What happens when vision conflicts with proprioception?",
       "desc": "大脑根据任务、可靠性和情境对感觉线索加权，可能改变身体位置判断或姿势策略。",
       "lead": "大脑根据任务、可靠性和情境对感觉线索加权，可能改变身体位置判断或姿势策略。",
       "children": [],
@@ -2079,14 +2225,16 @@
       "related": [
         "movement-q2-d2",
         "movement"
-      ]
+      ],
+      "enDesc": "The brain weights sensory cues according to the task, their reliability and context. This can change judgements of body position and postural strategies.",
+      "enLead": "The brain weights sensory cues according to the task, their reliability and context. This can change judgements of body position and postural strategies."
     },
     "movement-q2-d2": {
       "id": "movement-q2-d2",
       "parent": "movement-q2",
       "level": 4,
       "title": "身体图式会随训练改变吗？",
-      "en": "A closer look",
+      "en": "Can the body schema change through training?",
       "desc": "工具使用、技能训练和身体状态变化都可能改变动作规划中对身体边界与能力的估计。",
       "lead": "工具使用、技能训练和身体状态变化都可能改变动作规划中对身体边界与能力的估计。",
       "children": [],
@@ -2104,7 +2252,9 @@
       "related": [
         "movement-q2-d1",
         "movement"
-      ]
+      ],
+      "enDesc": "Tool use, skill practice and changes in bodily condition can alter how the motor system represents the body's boundaries and capabilities.",
+      "enLead": "Tool use, skill practice and changes in bodily condition can alter how the motor system represents the body's boundaries and capabilities."
     },
     "culture": {
       "id": "culture",
@@ -2127,7 +2277,9 @@
           "title": "如何继续",
           "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
         }
-      ]
+      ],
+      "enDesc": "Understand how humans create meaning together through language, cities, history and everyday life.",
+      "enLead": "Understand how humans create meaning together through language, cities, history and everyday life."
     },
     "language": {
       "id": "language",
@@ -2150,7 +2302,9 @@
           "title": "建议的探索顺序",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
         }
-      ]
+      ],
+      "enDesc": "Explore how language organises experience, transmits knowledge and influences thought.",
+      "enLead": "Explore how language organises experience, transmits knowledge and influences thought."
     },
     "language-q1": {
       "id": "language-q1",
@@ -2188,14 +2342,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "语言与文化经验难以完全分离；不同实验任务可能产生不同结论。"
         }
-      ]
+      ],
+      "enDesc": "Language may influence attention, categorisation, memory and expression, but it does not determine everything people can perceive. Its effects depend on tasks, experience and cultural context.",
+      "enLead": "Language may influence attention, categorisation, memory and expression, but it does not determine everything people can perceive. Its effects depend on tasks, experience and cultural context."
     },
     "language-q1-d1": {
       "id": "language-q1-d1",
       "parent": "language-q1",
       "level": 4,
       "title": "语言类别会影响颜色记忆吗？",
-      "en": "A closer look",
+      "en": "Can language categories affect colour memory?",
       "desc": "某些研究发现语言边界可能影响颜色分类速度或记忆，但效应大小受任务和语言经验影响。",
       "lead": "某些研究发现语言边界可能影响颜色分类速度或记忆，但效应大小受任务和语言经验影响。",
       "children": [],
@@ -2213,14 +2369,16 @@
       "related": [
         "language-q1-d2",
         "language"
-      ]
+      ],
+      "enDesc": "Some studies suggest linguistic boundaries can influence colour-categorisation speed or memory, although effects depend on the task and language experience.",
+      "enLead": "Some studies suggest linguistic boundaries can influence colour-categorisation speed or memory, although effects depend on the task and language experience."
     },
     "language-q1-d2": {
       "id": "language-q1-d2",
       "parent": "language-q1",
       "level": 4,
       "title": "双语者如何在语言之间切换？",
-      "en": "A closer look",
+      "en": "How do bilinguals switch between languages?",
       "desc": "切换涉及语境线索、抑制控制和语言激活；熟练程度与使用环境会改变切换成本。",
       "lead": "切换涉及语境线索、抑制控制和语言激活；熟练程度与使用环境会改变切换成本。",
       "children": [],
@@ -2238,7 +2396,9 @@
       "related": [
         "language-q1-d1",
         "language"
-      ]
+      ],
+      "enDesc": "Switching involves contextual cues, inhibitory control and language activation. Proficiency and patterns of use can change switching costs.",
+      "enLead": "Switching involves contextual cues, inhibitory control and language activation. Proficiency and patterns of use can change switching costs."
     },
     "language-q2": {
       "id": "language-q2",
@@ -2275,14 +2435,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "群体内部存在多种声音；主流叙事不等于所有成员的共同经验。"
         }
-      ]
+      ],
+      "enDesc": "Groups use shared narratives to organise historical memory, values and visions of the future. Stories connect personal experience with collective identity, but can present selective versions of events.",
+      "enLead": "Groups use shared narratives to organise historical memory, values and visions of the future. Stories connect personal experience with collective identity, but can present selective versions of events."
     },
     "language-q2-d1": {
       "id": "language-q2-d1",
       "parent": "language-q2",
       "level": 4,
       "title": "谁决定哪些记忆被保留？",
-      "en": "A closer look",
+      "en": "Who decides which memories are preserved?",
       "desc": "教育、媒体、制度、纪念实践和权力关系都会影响公共记忆的选择与传播。",
       "lead": "教育、媒体、制度、纪念实践和权力关系都会影响公共记忆的选择与传播。",
       "children": [],
@@ -2300,14 +2462,16 @@
       "related": [
         "language-q2-d2",
         "language"
-      ]
+      ],
+      "enDesc": "Education, media, institutions, commemorative practices and power relations influence which parts of public memory are selected and circulated.",
+      "enLead": "Education, media, institutions, commemorative practices and power relations influence which parts of public memory are selected and circulated."
     },
     "language-q2-d2": {
       "id": "language-q2-d2",
       "parent": "language-q2",
       "level": 4,
       "title": "数字媒介如何改变共同叙事？",
-      "en": "A closer look",
+      "en": "How do digital media reshape shared narratives?",
       "desc": "平台推荐、短视频和网络社群改变内容传播速度、可见度与群体边界，也可能放大极化。",
       "lead": "平台推荐、短视频和网络社群改变内容传播速度、可见度与群体边界，也可能放大极化。",
       "children": [],
@@ -2325,7 +2489,9 @@
       "related": [
         "language-q2-d1",
         "language"
-      ]
+      ],
+      "enDesc": "Platform recommendations, short-form video and online communities change the speed and visibility of information and group boundaries; they can also amplify polarisation.",
+      "enLead": "Platform recommendations, short-form video and online communities change the speed and visibility of information and group boundaries; they can also amplify polarisation."
     },
     "cities": {
       "id": "cities",
@@ -2348,7 +2514,9 @@
           "title": "建议的探索顺序",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
         }
-      ]
+      ],
+      "enDesc": "Understand how geography, infrastructure, institutions and human interaction shape cities.",
+      "enLead": "Understand how geography, infrastructure, institutions and human interaction shape cities."
     },
     "cities-q1": {
       "id": "cities-q1",
@@ -2385,14 +2553,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "城市兴起通常多因交织，单一地理决定论难以解释不同历史路径。"
         }
-      ]
+      ],
+      "enDesc": "Cities often emerge around transport, resources, trade, defence, agricultural surplus and institutions. Geography creates opportunities; social relations and technology turn them into settlements.",
+      "enLead": "Cities often emerge around transport, resources, trade, defence, agricultural surplus and institutions. Geography creates opportunities; social relations and technology turn them into settlements."
     },
     "cities-q1-d1": {
       "id": "cities-q1-d1",
       "parent": "cities-q1",
       "level": 4,
       "title": "交通如何塑造城市网络？",
-      "en": "A closer look",
+      "en": "How does transport shape urban networks?",
       "desc": "港口、河流、道路和铁路降低交换成本，使节点城市获得集聚优势。",
       "lead": "港口、河流、道路和铁路降低交换成本，使节点城市获得集聚优势。",
       "children": [],
@@ -2410,14 +2580,16 @@
       "related": [
         "cities-q1-d2",
         "cities"
-      ]
+      ],
+      "enDesc": "Ports, rivers, roads and railways reduce the cost of exchange, helping well-connected nodes gain advantages from agglomeration.",
+      "enLead": "Ports, rivers, roads and railways reduce the cost of exchange, helping well-connected nodes gain advantages from agglomeration."
     },
     "cities-q1-d2": {
       "id": "cities-q1-d2",
       "parent": "cities-q1",
       "level": 4,
       "title": "制度为什么重要？",
-      "en": "A closer look",
+      "en": "Why do institutions matter?",
       "desc": "产权、治安、税收、公共卫生和基础设施治理影响城市能否持续吸引人口与投资。",
       "lead": "产权、治安、税收、公共卫生和基础设施治理影响城市能否持续吸引人口与投资。",
       "children": [],
@@ -2435,7 +2607,9 @@
       "related": [
         "cities-q1-d1",
         "cities"
-      ]
+      ],
+      "enDesc": "Property rights, public safety, taxation, public health and infrastructure governance influence whether a city can continue to attract people and investment.",
+      "enLead": "Property rights, public safety, taxation, public health and infrastructure governance influence whether a city can continue to attract people and investment."
     },
     "cities-q2": {
       "id": "cities-q2",
@@ -2473,14 +2647,16 @@
           "title": "目前不能轻易下什么结论 / Limits",
           "body": "个人选择与社会经济因素会共同影响暴露；观察关联需要谨慎解释因果。"
         }
-      ]
+      ],
+      "enDesc": "Urban environments shape daily activity and health opportunities through transport, green space, noise, air quality, housing, public space and social connection.",
+      "enLead": "Urban environments shape daily activity and health opportunities through transport, green space, noise, air quality, housing, public space and social connection."
     },
     "cities-q2-d1": {
       "id": "cities-q2-d1",
       "parent": "cities-q2",
       "level": 4,
       "title": "绿地如何影响健康？",
-      "en": "A closer look",
+      "en": "How can green space influence health?",
       "desc": "绿地可能通过活动机会、热环境、压力恢复和社会互动发挥作用，但可达性和质量决定实际收益。",
       "lead": "绿地可能通过活动机会、热环境、压力恢复和社会互动发挥作用，但可达性和质量决定实际收益。",
       "children": [],
@@ -2498,14 +2674,16 @@
       "related": [
         "cities-q2-d2",
         "cities"
-      ]
+      ],
+      "enDesc": "Green spaces may support health through activity, thermal comfort, stress recovery and social interaction. Accessibility and quality determine who benefits.",
+      "enLead": "Green spaces may support health through activity, thermal comfort, stress recovery and social interaction. Accessibility and quality determine who benefits."
     },
     "cities-q2-d2": {
       "id": "cities-q2-d2",
       "parent": "cities-q2",
       "level": 4,
       "title": "城市设计如何影响公平？",
-      "en": "A closer look",
+      "en": "How does urban design affect equity?",
       "desc": "公共交通、住房、绿地和服务设施的空间分布，会影响不同群体获得机会和承受环境风险的程度。",
       "lead": "公共交通、住房、绿地和服务设施的空间分布，会影响不同群体获得机会和承受环境风险的程度。",
       "children": [],
@@ -2523,7 +2701,10 @@
       "related": [
         "cities-q2-d1",
         "cities"
-      ]
+      ],
+      "enDesc": "The distribution of public transport, housing, green space and services influences which groups gain opportunities and which bear environmental risks.",
+      "enLead": "The distribution of public transport, housing, green space and services influences which groups gain opportunities and which bear environmental risks."
     }
-  }
+  },
+  "bilingualPolicy": "All 90 nodes have English titles and English descriptions. Chinese remains paired with English in the interface."
 }
