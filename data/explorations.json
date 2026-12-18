@@ -1,0 +1,2529 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-18",
+  "principle": "从领域到主题，从主题到问题，再从问题到机制、证据与边界。每个页面都保留向上回溯、横向跳转和继续深入的入口。",
+  "domains": [
+    "life",
+    "intelligence",
+    "society",
+    "reasoning",
+    "perception",
+    "culture"
+  ],
+  "nodes": {
+    "life": {
+      "id": "life",
+      "parent": null,
+      "level": 1,
+      "title": "生命与自然",
+      "en": "Living Systems",
+      "desc": "从地球深处到生命网络，理解自然系统如何形成、运行与演化。",
+      "lead": "进入生命与自然，从一个具体问题出发，沿着机制、证据、争议和现实案例继续深入。",
+      "children": [
+        "ocean-earth",
+        "deep-life"
+      ],
+      "sections": [
+        {
+          "title": "这条路径关注什么",
+          "body": "从地球深处到生命网络，理解自然系统如何形成、运行与演化。"
+        },
+        {
+          "title": "如何继续",
+          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
+        }
+      ]
+    },
+    "ocean-earth": {
+      "id": "ocean-earth",
+      "parent": "life",
+      "level": 2,
+      "title": "海洋地质与地球动力",
+      "en": "Ocean Geology & Earth Dynamics",
+      "desc": "从海底地形追踪板块构造、地幔对流与地球演化。",
+      "lead": "从海底地形追踪板块构造、地幔对流与地球演化。",
+      "children": [
+        "ocean-earth-q1",
+        "ocean-earth-q2"
+      ],
+      "sections": [
+        {
+          "title": "本主题的核心",
+          "body": "从海底地形追踪板块构造、地幔对流与地球演化。"
+        },
+        {
+          "title": "建议的探索顺序",
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+        }
+      ]
+    },
+    "ocean-earth-q1": {
+      "id": "ocean-earth-q1",
+      "parent": "ocean-earth",
+      "level": 3,
+      "title": "海底山脉如何形成？",
+      "en": "How do mid-ocean ridges form?",
+      "desc": "洋中脊是全球海底绵延的巨大山脉系统，主要形成于板块张裂边界。板块分离时，地幔物质上涌、减压熔融，形成新的海洋地壳。",
+      "lead": "洋中脊是全球海底绵延的巨大山脉系统，主要形成于板块张裂边界。板块分离时，地幔物质上涌、减压熔融，形成新的海洋地壳。",
+      "children": [
+        "ocean-earth-q1-d1",
+        "ocean-earth-q1-d2"
+      ],
+      "question": "海底山脉如何形成？",
+      "concepts": [
+        "板块发散边界",
+        "地幔减压熔融",
+        "海底扩张",
+        "洋壳年龄与磁条带"
+      ],
+      "mechanism": "板块拉开 → 热地幔上涌 → 压力下降发生部分熔融 → 岩浆补充并冷却 → 新洋壳形成 → 海底向两侧扩张。",
+      "evidence": "关键证据包括洋中脊两侧近似对称的磁异常条带、海洋地壳年龄随离脊距离增加，以及热流和地震活动分布。",
+      "limits": "不同洋中脊的扩张速率、岩浆供给和断层作用不同；慢速扩张洋中脊可能出现更复杂的构造地貌。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "板块拉开 → 热地幔上涌 → 压力下降发生部分熔融 → 岩浆补充并冷却 → 新洋壳形成 → 海底向两侧扩张。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "关键证据包括洋中脊两侧近似对称的磁异常条带、海洋地壳年龄随离脊距离增加，以及热流和地震活动分布。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "不同洋中脊的扩张速率、岩浆供给和断层作用不同；慢速扩张洋中脊可能出现更复杂的构造地貌。"
+        }
+      ]
+    },
+    "ocean-earth-q1-d1": {
+      "id": "ocean-earth-q1-d1",
+      "parent": "ocean-earth-q1",
+      "level": 4,
+      "title": "岩浆从哪里来？",
+      "en": "A closer look",
+      "desc": "地幔并非整体熔化，而是在特定温压条件下发生部分熔融；熔融程度、含水量和地幔成分会影响岩浆供给。",
+      "lead": "地幔并非整体熔化，而是在特定温压条件下发生部分熔融；熔融程度、含水量和地幔成分会影响岩浆供给。",
+      "children": [],
+      "question": "岩浆从哪里来？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "地幔并非整体熔化，而是在特定温压条件下发生部分熔融；熔融程度、含水量和地幔成分会影响岩浆供给。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "ocean-earth-q1-d2",
+        "ocean-earth"
+      ]
+    },
+    "ocean-earth-q1-d2": {
+      "id": "ocean-earth-q1-d2",
+      "parent": "ocean-earth-q1",
+      "level": 4,
+      "title": "我们如何知道海底在扩张？",
+      "en": "A closer look",
+      "desc": "海底磁条带记录地磁场反转，结合海底岩石测年和沉积物厚度，构成海底扩张的重要证据链。",
+      "lead": "海底磁条带记录地磁场反转，结合海底岩石测年和沉积物厚度，构成海底扩张的重要证据链。",
+      "children": [],
+      "question": "我们如何知道海底在扩张？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "海底磁条带记录地磁场反转，结合海底岩石测年和沉积物厚度，构成海底扩张的重要证据链。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "ocean-earth-q1-d1",
+        "ocean-earth"
+      ]
+    },
+    "ocean-earth-q2": {
+      "id": "ocean-earth-q2",
+      "parent": "ocean-earth",
+      "level": 3,
+      "title": "深海沟为什么出现？",
+      "en": "Why do deep-sea trenches form?",
+      "desc": "深海沟通常形成于汇聚板块边界。当密度较大的海洋岩石圈向另一板块之下俯冲，海底会弯曲下沉，形成狭长而深的海沟。",
+      "lead": "深海沟通常形成于汇聚板块边界。当密度较大的海洋岩石圈向另一板块之下俯冲，海底会弯曲下沉，形成狭长而深的海沟。",
+      "children": [
+        "ocean-earth-q2-d1",
+        "ocean-earth-q2-d2"
+      ],
+      "question": "深海沟为什么出现？",
+      "concepts": [
+        "板块汇聚边界",
+        "俯冲作用",
+        "海洋岩石圈",
+        "贝尼奥夫地震带"
+      ],
+      "mechanism": "板块汇聚 → 较冷较密的海洋岩石圈弯曲下沉 → 海沟形成 → 板片继续进入地幔 → 脱水、地震与弧前/火山弧过程发展。",
+      "evidence": "海沟地形、地震震源深度沿倾斜带分布、地震层析成像及火山弧地球化学特征共同支持俯冲模型。",
+      "limits": "并非所有汇聚边界都形成相同形态；板片年龄、速度、角度、沉积物和上覆板块性质都会影响系统结构。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "板块汇聚 → 较冷较密的海洋岩石圈弯曲下沉 → 海沟形成 → 板片继续进入地幔 → 脱水、地震与弧前/火山弧过程发展。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "海沟地形、地震震源深度沿倾斜带分布、地震层析成像及火山弧地球化学特征共同支持俯冲模型。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "并非所有汇聚边界都形成相同形态；板片年龄、速度、角度、沉积物和上覆板块性质都会影响系统结构。"
+        }
+      ]
+    },
+    "ocean-earth-q2-d1": {
+      "id": "ocean-earth-q2-d1",
+      "parent": "ocean-earth-q2",
+      "level": 4,
+      "title": "为什么板块会向下沉？",
+      "en": "A closer look",
+      "desc": "冷却后的海洋岩石圈整体密度增加，负浮力可驱动其下沉；板片自身重量也会对俯冲产生拉力。",
+      "lead": "冷却后的海洋岩石圈整体密度增加，负浮力可驱动其下沉；板片自身重量也会对俯冲产生拉力。",
+      "children": [],
+      "question": "为什么板块会向下沉？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "冷却后的海洋岩石圈整体密度增加，负浮力可驱动其下沉；板片自身重量也会对俯冲产生拉力。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "ocean-earth-q2-d2",
+        "ocean-earth"
+      ]
+    },
+    "ocean-earth-q2-d2": {
+      "id": "ocean-earth-q2-d2",
+      "parent": "ocean-earth-q2",
+      "level": 4,
+      "title": "俯冲如何引发地震与火山？",
+      "en": "A closer look",
+      "desc": "板片界面摩擦滑动可产生地震；板片释放的流体促进上覆地幔楔熔融，为火山弧提供岩浆。",
+      "lead": "板片界面摩擦滑动可产生地震；板片释放的流体促进上覆地幔楔熔融，为火山弧提供岩浆。",
+      "children": [],
+      "question": "俯冲如何引发地震与火山？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "板片界面摩擦滑动可产生地震；板片释放的流体促进上覆地幔楔熔融，为火山弧提供岩浆。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "ocean-earth-q2-d1",
+        "ocean-earth"
+      ]
+    },
+    "deep-life": {
+      "id": "deep-life",
+      "parent": "life",
+      "level": 2,
+      "title": "深海生命与极端生态",
+      "en": "Deep-Sea Life & Extreme Ecosystems",
+      "desc": "探索没有阳光的生态系统如何获取能量并维持生命。",
+      "lead": "探索没有阳光的生态系统如何获取能量并维持生命。",
+      "children": [
+        "deep-life-q1",
+        "deep-life-q2"
+      ],
+      "sections": [
+        {
+          "title": "本主题的核心",
+          "body": "探索没有阳光的生态系统如何获取能量并维持生命。"
+        },
+        {
+          "title": "建议的探索顺序",
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+        }
+      ]
+    },
+    "deep-life-q1": {
+      "id": "deep-life-q1",
+      "parent": "deep-life",
+      "level": 3,
+      "title": "热液喷口附近的生命靠什么维持？",
+      "en": "How does life thrive around hydrothermal vents?",
+      "desc": "深海热液生态系统不依赖阳光驱动的光合作用作为主要能量入口，而是由微生物利用还原性化学物质进行化能合成，支撑复杂食物网。",
+      "lead": "深海热液生态系统不依赖阳光驱动的光合作用作为主要能量入口，而是由微生物利用还原性化学物质进行化能合成，支撑复杂食物网。",
+      "children": [
+        "deep-life-q1-d1",
+        "deep-life-q1-d2"
+      ],
+      "question": "热液喷口附近的生命靠什么维持？",
+      "concepts": [
+        "化能合成",
+        "硫化氢氧化",
+        "共生关系",
+        "初级生产力"
+      ],
+      "mechanism": "海水渗入地壳并受热 → 与岩石反应获得化学物质 → 热液喷出 → 微生物氧化硫化物等获取能量 → 有机物合成并进入食物网。",
+      "evidence": "喷口流体化学、微生物基因组、稳定同位素、共生组织和原位生态观察构成证据链。",
+      "limits": "不同喷口的化学组成差异很大；生态系统对温度、毒性、氧气和喷口活动变化十分敏感。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "海水渗入地壳并受热 → 与岩石反应获得化学物质 → 热液喷出 → 微生物氧化硫化物等获取能量 → 有机物合成并进入食物网。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "喷口流体化学、微生物基因组、稳定同位素、共生组织和原位生态观察构成证据链。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "不同喷口的化学组成差异很大；生态系统对温度、毒性、氧气和喷口活动变化十分敏感。"
+        }
+      ]
+    },
+    "deep-life-q1-d1": {
+      "id": "deep-life-q1-d1",
+      "parent": "deep-life-q1",
+      "level": 4,
+      "title": "化能合成与光合作用有什么区别？",
+      "en": "A closer look",
+      "desc": "两者都能把无机碳转化为有机物，但能量来源不同：光合作用使用光能，化能合成使用无机化学反应释放的能量。",
+      "lead": "两者都能把无机碳转化为有机物，但能量来源不同：光合作用使用光能，化能合成使用无机化学反应释放的能量。",
+      "children": [],
+      "question": "化能合成与光合作用有什么区别？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "两者都能把无机碳转化为有机物，但能量来源不同：光合作用使用光能，化能合成使用无机化学反应释放的能量。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "deep-life-q1-d2",
+        "deep-life"
+      ]
+    },
+    "deep-life-q1-d2": {
+      "id": "deep-life-q1-d2",
+      "parent": "deep-life-q1",
+      "level": 4,
+      "title": "动物如何与微生物共生？",
+      "en": "A closer look",
+      "desc": "部分管虫、贝类等宿主提供稳定环境和原料，体内共生微生物提供有机营养，双方形成高度依赖的关系。",
+      "lead": "部分管虫、贝类等宿主提供稳定环境和原料，体内共生微生物提供有机营养，双方形成高度依赖的关系。",
+      "children": [],
+      "question": "动物如何与微生物共生？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "部分管虫、贝类等宿主提供稳定环境和原料，体内共生微生物提供有机营养，双方形成高度依赖的关系。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "deep-life-q1-d1",
+        "deep-life"
+      ]
+    },
+    "deep-life-q2": {
+      "id": "deep-life-q2",
+      "parent": "deep-life",
+      "level": 3,
+      "title": "深海动物如何适应高压与黑暗？",
+      "en": "How do deep-sea animals adapt to pressure and darkness?",
+      "desc": "深海动物面对高静水压力、低温、稀少食物与缺光环境，演化出细胞膜调节、压力稳定蛋白、特殊感官和节能策略。",
+      "lead": "深海动物面对高静水压力、低温、稀少食物与缺光环境，演化出细胞膜调节、压力稳定蛋白、特殊感官和节能策略。",
+      "children": [
+        "deep-life-q2-d1",
+        "deep-life-q2-d2"
+      ],
+      "question": "深海动物如何适应高压与黑暗？",
+      "concepts": [
+        "静水压力",
+        "蛋白质稳定性",
+        "生物发光",
+        "感官适应"
+      ],
+      "mechanism": "环境压力筛选 → 分子结构与细胞膜调整 → 感觉系统和行为改变 → 能量预算与繁殖策略适应。",
+      "evidence": "深海采样、压力舱实验、基因组比较和原位影像帮助研究适应机制。",
+      "limits": "不同深度和谱系的适应策略差异明显；实验室减压后观察可能无法完整代表原位生理状态。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "环境压力筛选 → 分子结构与细胞膜调整 → 感觉系统和行为改变 → 能量预算与繁殖策略适应。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "深海采样、压力舱实验、基因组比较和原位影像帮助研究适应机制。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "不同深度和谱系的适应策略差异明显；实验室减压后观察可能无法完整代表原位生理状态。"
+        }
+      ]
+    },
+    "deep-life-q2-d1": {
+      "id": "deep-life-q2-d1",
+      "parent": "deep-life-q2",
+      "level": 4,
+      "title": "压力如何影响蛋白质？",
+      "en": "A closer look",
+      "desc": "高压会改变蛋白质构象与分子相互作用；深海生物可能通过相容性溶质和蛋白质序列特征维持功能。",
+      "lead": "高压会改变蛋白质构象与分子相互作用；深海生物可能通过相容性溶质和蛋白质序列特征维持功能。",
+      "children": [],
+      "question": "压力如何影响蛋白质？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "高压会改变蛋白质构象与分子相互作用；深海生物可能通过相容性溶质和蛋白质序列特征维持功能。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "deep-life-q2-d2",
+        "deep-life"
+      ]
+    },
+    "deep-life-q2-d2": {
+      "id": "deep-life-q2-d2",
+      "parent": "deep-life-q2",
+      "level": 4,
+      "title": "生物发光有什么用途？",
+      "en": "A closer look",
+      "desc": "生物发光可用于捕食、伪装、交流和防御，其颜色、强度和控制机制随生态位而异。",
+      "lead": "生物发光可用于捕食、伪装、交流和防御，其颜色、强度和控制机制随生态位而异。",
+      "children": [],
+      "question": "生物发光有什么用途？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "生物发光可用于捕食、伪装、交流和防御，其颜色、强度和控制机制随生态位而异。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "deep-life-q2-d1",
+        "deep-life"
+      ]
+    },
+    "intelligence": {
+      "id": "intelligence",
+      "parent": null,
+      "level": 1,
+      "title": "技术与智能",
+      "en": "Machines & Minds",
+      "desc": "从计算基础到智能系统，理解机器如何学习、推断并影响现实世界。",
+      "lead": "进入技术与智能，从一个具体问题出发，沿着机制、证据、争议和现实案例继续深入。",
+      "children": [
+        "ai-models",
+        "ai-explainability"
+      ],
+      "sections": [
+        {
+          "title": "这条路径关注什么",
+          "body": "从计算基础到智能系统，理解机器如何学习、推断并影响现实世界。"
+        },
+        {
+          "title": "如何继续",
+          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
+        }
+      ]
+    },
+    "ai-models": {
+      "id": "ai-models",
+      "parent": "intelligence",
+      "level": 2,
+      "title": "人工智能模型如何工作",
+      "en": "How AI Models Work",
+      "desc": "拆开数据、表示、训练、推理与工具使用，理解模型能力从何而来。",
+      "lead": "拆开数据、表示、训练、推理与工具使用，理解模型能力从何而来。",
+      "children": [
+        "ai-models-q1",
+        "ai-models-q2"
+      ],
+      "sections": [
+        {
+          "title": "本主题的核心",
+          "body": "拆开数据、表示、训练、推理与工具使用，理解模型能力从何而来。"
+        },
+        {
+          "title": "建议的探索顺序",
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+        }
+      ]
+    },
+    "ai-models-q1": {
+      "id": "ai-models-q1",
+      "parent": "ai-models",
+      "level": 3,
+      "title": "大型语言模型如何生成下一个词？",
+      "en": "How does a language model generate the next token?",
+      "desc": "语言模型把文本切分为token，将上下文映射为向量表示，再通过多层神经网络计算下一个token的概率分布，并逐步生成序列。",
+      "lead": "语言模型把文本切分为token，将上下文映射为向量表示，再通过多层神经网络计算下一个token的概率分布，并逐步生成序列。",
+      "children": [
+        "ai-models-q1-d1",
+        "ai-models-q1-d2"
+      ],
+      "question": "大型语言模型如何生成下一个词？",
+      "concepts": [
+        "Tokenization",
+        "Embedding",
+        "Transformer",
+        "Attention",
+        "Next-token prediction"
+      ],
+      "mechanism": "文本 → token序列 → 向量嵌入 → 注意力与前馈网络反复变换 → 输出概率分布 → 采样/选择token → 追加上下文并继续。",
+      "evidence": "可通过模型架构论文、训练目标、消融实验、基准评测和可复现的推理观察理解各组件作用。",
+      "limits": "预测下一个token不等于显式拥有人的理解；模型行为还受数据、训练方式、上下文和解码策略影响。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "文本 → token序列 → 向量嵌入 → 注意力与前馈网络反复变换 → 输出概率分布 → 采样/选择token → 追加上下文并继续。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "可通过模型架构论文、训练目标、消融实验、基准评测和可复现的推理观察理解各组件作用。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "预测下一个token不等于显式拥有人的理解；模型行为还受数据、训练方式、上下文和解码策略影响。"
+        }
+      ]
+    },
+    "ai-models-q1-d1": {
+      "id": "ai-models-q1-d1",
+      "parent": "ai-models-q1",
+      "level": 4,
+      "title": "Attention究竟在计算什么？",
+      "en": "A closer look",
+      "desc": "Attention根据查询与键的匹配程度计算权重，再对值向量加权汇总，使模型在当前位置整合上下文中不同token的信息。",
+      "lead": "Attention根据查询与键的匹配程度计算权重，再对值向量加权汇总，使模型在当前位置整合上下文中不同token的信息。",
+      "children": [],
+      "question": "Attention究竟在计算什么？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "Attention根据查询与键的匹配程度计算权重，再对值向量加权汇总，使模型在当前位置整合上下文中不同token的信息。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "ai-models-q1-d2",
+        "ai-models"
+      ]
+    },
+    "ai-models-q1-d2": {
+      "id": "ai-models-q1-d2",
+      "parent": "ai-models-q1",
+      "level": 4,
+      "title": "为什么模型会逐token生成？",
+      "en": "A closer look",
+      "desc": "自回归模型把已生成内容作为后续上下文，反复预测下一个token；这使生成过程具有顺序性，也会累积早期错误。",
+      "lead": "自回归模型把已生成内容作为后续上下文，反复预测下一个token；这使生成过程具有顺序性，也会累积早期错误。",
+      "children": [],
+      "question": "为什么模型会逐token生成？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "自回归模型把已生成内容作为后续上下文，反复预测下一个token；这使生成过程具有顺序性，也会累积早期错误。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "ai-models-q1-d1",
+        "ai-models"
+      ]
+    },
+    "ai-models-q2": {
+      "id": "ai-models-q2",
+      "parent": "ai-models",
+      "level": 3,
+      "title": "模型为什么会产生幻觉？",
+      "en": "Why do language models hallucinate?",
+      "desc": "模型生成的是在给定上下文和训练分布下具有较高概率的序列，而不是天然连接着可靠事实数据库。证据不足、问题含糊、知识过时或评估压力都可能诱发看似流畅但不正确的回答。",
+      "lead": "模型生成的是在给定上下文和训练分布下具有较高概率的序列，而不是天然连接着可靠事实数据库。证据不足、问题含糊、知识过时或评估压力都可能诱发看似流畅但不正确的回答。",
+      "children": [
+        "ai-models-q2-d1",
+        "ai-models-q2-d2"
+      ],
+      "question": "模型为什么会产生幻觉？",
+      "concepts": [
+        "训练分布",
+        "校准",
+        "检索增强生成",
+        "不确定性",
+        "评估设计"
+      ],
+      "mechanism": "问题输入 → 模型形成条件概率分布 → 生成流畅文本；若事实约束不足或检索证据缺失，语言连贯性可能与事实准确性脱钩。",
+      "evidence": "通过事实核验集、引用可追溯性测试、校准评估、检索消融和对抗性问题测试幻觉风险。",
+      "limits": "幻觉不是单一原因；不同任务、模型、提示和评估定义下的发生率不可直接比较。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "问题输入 → 模型形成条件概率分布 → 生成流畅文本；若事实约束不足或检索证据缺失，语言连贯性可能与事实准确性脱钩。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "通过事实核验集、引用可追溯性测试、校准评估、检索消融和对抗性问题测试幻觉风险。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "幻觉不是单一原因；不同任务、模型、提示和评估定义下的发生率不可直接比较。"
+        }
+      ]
+    },
+    "ai-models-q2-d1": {
+      "id": "ai-models-q2-d1",
+      "parent": "ai-models-q2",
+      "level": 4,
+      "title": "为什么流畅不等于真实？",
+      "en": "A closer look",
+      "desc": "语言模型直接优化预测目标，流畅性是统计学习结果；事实真实性需要额外证据约束与验证机制。",
+      "lead": "语言模型直接优化预测目标，流畅性是统计学习结果；事实真实性需要额外证据约束与验证机制。",
+      "children": [],
+      "question": "为什么流畅不等于真实？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "语言模型直接优化预测目标，流畅性是统计学习结果；事实真实性需要额外证据约束与验证机制。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "ai-models-q2-d2",
+        "ai-models"
+      ]
+    },
+    "ai-models-q2-d2": {
+      "id": "ai-models-q2-d2",
+      "parent": "ai-models-q2",
+      "level": 4,
+      "title": "检索增强如何降低风险？",
+      "en": "A closer look",
+      "desc": "检索系统先从可信语料找证据，再将证据放入上下文；它能改善可追溯性，但仍可能检索错误、误读或编造引用。",
+      "lead": "检索系统先从可信语料找证据，再将证据放入上下文；它能改善可追溯性，但仍可能检索错误、误读或编造引用。",
+      "children": [],
+      "question": "检索增强如何降低风险？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "检索系统先从可信语料找证据，再将证据放入上下文；它能改善可追溯性，但仍可能检索错误、误读或编造引用。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "ai-models-q2-d1",
+        "ai-models"
+      ]
+    },
+    "ai-explainability": {
+      "id": "ai-explainability",
+      "parent": "intelligence",
+      "level": 2,
+      "title": "AI解释、因果与可信度",
+      "en": "AI Explainability, Causality & Trust",
+      "desc": "从特征重要性深入到反事实、因果机制和解释的边界。",
+      "lead": "从特征重要性深入到反事实、因果机制和解释的边界。",
+      "children": [
+        "ai-explainability-q1",
+        "ai-explainability-q2"
+      ],
+      "sections": [
+        {
+          "title": "本主题的核心",
+          "body": "从特征重要性深入到反事实、因果机制和解释的边界。"
+        },
+        {
+          "title": "建议的探索顺序",
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+        }
+      ]
+    },
+    "ai-explainability-q1": {
+      "id": "ai-explainability-q1",
+      "parent": "ai-explainability",
+      "level": 3,
+      "title": "反事实解释如何改变模型判断？",
+      "en": "How do counterfactual explanations change a model's prediction?",
+      "desc": "反事实解释寻找一个尽量小、合理且可实现的输入变化，使模型输出发生指定改变。它回答的是“如果哪些条件不同，结果会怎样”，而不只是列出哪些特征重要。",
+      "lead": "反事实解释寻找一个尽量小、合理且可实现的输入变化，使模型输出发生指定改变。它回答的是“如果哪些条件不同，结果会怎样”，而不只是列出哪些特征重要。",
+      "children": [
+        "ai-explainability-q1-d1",
+        "ai-explainability-q1-d2"
+      ],
+      "question": "反事实解释如何改变模型判断？",
+      "concepts": [
+        "Counterfactual",
+        "Actionability",
+        "Proximity",
+        "Plausibility",
+        "Causal constraints"
+      ],
+      "mechanism": "原始输入x → 模型预测y → 定义目标结果y' → 搜索满足约束的变化δ → 检查新输入x+δ是否合理且确实改变预测。",
+      "evidence": "评价时应检查目标成功率、变化幅度、现实可行性、数据分布合理性、稳定性和群体公平性。",
+      "limits": "能改变模型输出，不代表现实世界采取该行动就一定产生相同结果；相关性解释也不等于因果建议。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "原始输入x → 模型预测y → 定义目标结果y' → 搜索满足约束的变化δ → 检查新输入x+δ是否合理且确实改变预测。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "评价时应检查目标成功率、变化幅度、现实可行性、数据分布合理性、稳定性和群体公平性。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "能改变模型输出，不代表现实世界采取该行动就一定产生相同结果；相关性解释也不等于因果建议。"
+        }
+      ]
+    },
+    "ai-explainability-q1-d1": {
+      "id": "ai-explainability-q1-d1",
+      "parent": "ai-explainability-q1",
+      "level": 4,
+      "title": "最小变化与现实可行性冲突吗？",
+      "en": "A closer look",
+      "desc": "数学上最小的变化可能违反业务约束，例如要求年龄变小或历史记录改变。实际系统必须加入可行动性、不可改变特征和领域规则。",
+      "lead": "数学上最小的变化可能违反业务约束，例如要求年龄变小或历史记录改变。实际系统必须加入可行动性、不可改变特征和领域规则。",
+      "children": [],
+      "question": "最小变化与现实可行性冲突吗？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "数学上最小的变化可能违反业务约束，例如要求年龄变小或历史记录改变。实际系统必须加入可行动性、不可改变特征和领域规则。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "ai-explainability-q1-d2",
+        "ai-explainability"
+      ]
+    },
+    "ai-explainability-q1-d2": {
+      "id": "ai-explainability-q1-d2",
+      "parent": "ai-explainability-q1",
+      "level": 4,
+      "title": "反事实解释与因果推断有什么区别？",
+      "en": "A closer look",
+      "desc": "模型反事实描述模型输入变化对预测的影响；因果反事实描述干预现实变量后结果如何变化。两者只有在因果结构与假设充分时才可能对应。",
+      "lead": "模型反事实描述模型输入变化对预测的影响；因果反事实描述干预现实变量后结果如何变化。两者只有在因果结构与假设充分时才可能对应。",
+      "children": [],
+      "question": "反事实解释与因果推断有什么区别？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "模型反事实描述模型输入变化对预测的影响；因果反事实描述干预现实变量后结果如何变化。两者只有在因果结构与假设充分时才可能对应。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "ai-explainability-q1-d1",
+        "ai-explainability"
+      ]
+    },
+    "ai-explainability-q2": {
+      "id": "ai-explainability-q2",
+      "parent": "ai-explainability",
+      "level": 3,
+      "title": "模型解释为什么不等于模型透明？",
+      "en": "Why is an explanation not the same as transparency?",
+      "desc": "局部解释、特征重要性或自然语言说明通常只是模型行为的某个视角，并不等于完整揭示训练数据、内部机制、部署环境和社会影响。",
+      "lead": "局部解释、特征重要性或自然语言说明通常只是模型行为的某个视角，并不等于完整揭示训练数据、内部机制、部署环境和社会影响。",
+      "children": [
+        "ai-explainability-q2-d1",
+        "ai-explainability-q2-d2"
+      ],
+      "question": "模型解释为什么不等于模型透明？",
+      "concepts": [
+        "局部解释",
+        "全局解释",
+        "可解释性",
+        "可审计性",
+        "透明度"
+      ],
+      "mechanism": "模型系统由数据、训练、模型结构、接口、部署和人类决策组成；单一解释工具只覆盖其中部分环节。",
+      "evidence": "结合模型卡、数据说明、独立审计、行为测试、日志与真实场景监测，才能形成较完整的问责链。",
+      "limits": "解释可能不稳定、过度简化或迎合使用者直觉；需要验证解释是否忠实反映模型。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "模型系统由数据、训练、模型结构、接口、部署和人类决策组成；单一解释工具只覆盖其中部分环节。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "结合模型卡、数据说明、独立审计、行为测试、日志与真实场景监测，才能形成较完整的问责链。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "解释可能不稳定、过度简化或迎合使用者直觉；需要验证解释是否忠实反映模型。"
+        }
+      ]
+    },
+    "ai-explainability-q2-d1": {
+      "id": "ai-explainability-q2-d1",
+      "parent": "ai-explainability-q2",
+      "level": 4,
+      "title": "解释忠实性如何检验？",
+      "en": "A closer look",
+      "desc": "对解释指出的重要特征做删除、替换或扰动，观察模型输出是否按解释预期变化；并比较不同解释方法的一致性。",
+      "lead": "对解释指出的重要特征做删除、替换或扰动，观察模型输出是否按解释预期变化；并比较不同解释方法的一致性。",
+      "children": [],
+      "question": "解释忠实性如何检验？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "对解释指出的重要特征做删除、替换或扰动，观察模型输出是否按解释预期变化；并比较不同解释方法的一致性。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "ai-explainability-q2-d2",
+        "ai-explainability"
+      ]
+    },
+    "ai-explainability-q2-d2": {
+      "id": "ai-explainability-q2-d2",
+      "parent": "ai-explainability-q2",
+      "level": 4,
+      "title": "谁需要什么样的透明度？",
+      "en": "A closer look",
+      "desc": "开发者、部署者、监管者和受影响者关注不同问题；透明度应匹配风险、角色和可采取的行动。",
+      "lead": "开发者、部署者、监管者和受影响者关注不同问题；透明度应匹配风险、角色和可采取的行动。",
+      "children": [],
+      "question": "谁需要什么样的透明度？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "开发者、部署者、监管者和受影响者关注不同问题；透明度应匹配风险、角色和可采取的行动。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "ai-explainability-q2-d1",
+        "ai-explainability"
+      ]
+    },
+    "society": {
+      "id": "society",
+      "parent": null,
+      "level": 1,
+      "title": "经济与社会",
+      "en": "Markets & Society",
+      "desc": "理解市场、制度、企业、城市与技术如何共同塑造社会。",
+      "lead": "进入经济与社会，从一个具体问题出发，沿着机制、证据、争议和现实案例继续深入。",
+      "children": [
+        "competition",
+        "innovation"
+      ],
+      "sections": [
+        {
+          "title": "这条路径关注什么",
+          "body": "理解市场、制度、企业、城市与技术如何共同塑造社会。"
+        },
+        {
+          "title": "如何继续",
+          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
+        }
+      ]
+    },
+    "competition": {
+      "id": "competition",
+      "parent": "society",
+      "level": 2,
+      "title": "竞争与市场结构",
+      "en": "Competition & Market Structure",
+      "desc": "从企业行为和市场结构，追问创新、效率与消费者福利。",
+      "lead": "从企业行为和市场结构，追问创新、效率与消费者福利。",
+      "children": [
+        "competition-q1",
+        "competition-q2"
+      ],
+      "sections": [
+        {
+          "title": "本主题的核心",
+          "body": "从企业行为和市场结构，追问创新、效率与消费者福利。"
+        },
+        {
+          "title": "建议的探索顺序",
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+        }
+      ]
+    },
+    "competition-q1": {
+      "id": "competition-q1",
+      "parent": "competition",
+      "level": 3,
+      "title": "市场竞争如何影响创新？",
+      "en": "How does market competition shape innovation?",
+      "desc": "竞争可能促使企业提高效率、降低成本并寻找差异化创新，但竞争压力与创新投入之间并非简单线性关系。",
+      "lead": "竞争可能促使企业提高效率、降低成本并寻找差异化创新，但竞争压力与创新投入之间并非简单线性关系。",
+      "children": [
+        "competition-q1-d1",
+        "competition-q1-d2"
+      ],
+      "question": "市场竞争如何影响创新？",
+      "concepts": [
+        "市场结构",
+        "进入壁垒",
+        "研发投入",
+        "动态竞争"
+      ],
+      "mechanism": "市场机会与竞争压力 → 企业预期利润和创新激励 → 研发、模仿或差异化策略 → 市场结构与生产率变化。",
+      "evidence": "可结合企业层面研发数据、专利质量、市场进入退出、价格与生产率研究进行判断。",
+      "limits": "行业技术周期、融资约束、监管和网络效应会改变竞争与创新之间的关系。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "市场机会与竞争压力 → 企业预期利润和创新激励 → 研发、模仿或差异化策略 → 市场结构与生产率变化。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "可结合企业层面研发数据、专利质量、市场进入退出、价格与生产率研究进行判断。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "行业技术周期、融资约束、监管和网络效应会改变竞争与创新之间的关系。"
+        }
+      ]
+    },
+    "competition-q1-d1": {
+      "id": "competition-q1-d1",
+      "parent": "competition-q1",
+      "level": 4,
+      "title": "竞争太激烈会抑制创新吗？",
+      "en": "A closer look",
+      "desc": "当创新收益难以被企业保留、融资不足或利润空间过窄时，激烈竞争可能压缩长期研发资源。",
+      "lead": "当创新收益难以被企业保留、融资不足或利润空间过窄时，激烈竞争可能压缩长期研发资源。",
+      "children": [],
+      "question": "竞争太激烈会抑制创新吗？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "当创新收益难以被企业保留、融资不足或利润空间过窄时，激烈竞争可能压缩长期研发资源。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "competition-q1-d2",
+        "competition"
+      ]
+    },
+    "competition-q1-d2": {
+      "id": "competition-q1-d2",
+      "parent": "competition-q1",
+      "level": 4,
+      "title": "垄断企业一定缺乏创新吗？",
+      "en": "A closer look",
+      "desc": "市场力量可能提供研发资源，也可能削弱改进激励；关键在于潜在竞争、可进入性和创新收益分配。",
+      "lead": "市场力量可能提供研发资源，也可能削弱改进激励；关键在于潜在竞争、可进入性和创新收益分配。",
+      "children": [],
+      "question": "垄断企业一定缺乏创新吗？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "市场力量可能提供研发资源，也可能削弱改进激励；关键在于潜在竞争、可进入性和创新收益分配。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "competition-q1-d1",
+        "competition"
+      ]
+    },
+    "competition-q2": {
+      "id": "competition-q2",
+      "parent": "competition",
+      "level": 3,
+      "title": "平台经济为什么容易形成网络效应？",
+      "en": "Why do digital platforms develop network effects?",
+      "desc": "平台连接多边用户群体，一侧用户增加可能提高另一侧参与价值，进而形成反馈循环与规模优势。",
+      "lead": "平台连接多边用户群体，一侧用户增加可能提高另一侧参与价值，进而形成反馈循环与规模优势。",
+      "children": [
+        "competition-q2-d1",
+        "competition-q2-d2"
+      ],
+      "question": "平台经济为什么容易形成网络效应？",
+      "concepts": [
+        "双边市场",
+        "直接网络效应",
+        "间接网络效应",
+        "转换成本"
+      ],
+      "mechanism": "用户增长 → 匹配机会和互补品增加 → 平台价值提升 → 更多用户加入；数据、品牌和生态可能进一步强化反馈。",
+      "evidence": "观察用户增长、留存、跨边弹性、多归属使用和平台规则变化。",
+      "limits": "网络效应并非必然导致赢家通吃；多平台使用、差异化、监管和互操作性可改变市场结果。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "用户增长 → 匹配机会和互补品增加 → 平台价值提升 → 更多用户加入；数据、品牌和生态可能进一步强化反馈。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "观察用户增长、留存、跨边弹性、多归属使用和平台规则变化。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "网络效应并非必然导致赢家通吃；多平台使用、差异化、监管和互操作性可改变市场结果。"
+        }
+      ]
+    },
+    "competition-q2-d1": {
+      "id": "competition-q2-d1",
+      "parent": "competition-q2",
+      "level": 4,
+      "title": "直接与间接网络效应有什么区别？",
+      "en": "A closer look",
+      "desc": "直接效应是同一侧用户增多提高彼此价值；间接效应是另一侧参与者增加改善本侧用户体验。",
+      "lead": "直接效应是同一侧用户增多提高彼此价值；间接效应是另一侧参与者增加改善本侧用户体验。",
+      "children": [],
+      "question": "直接与间接网络效应有什么区别？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "直接效应是同一侧用户增多提高彼此价值；间接效应是另一侧参与者增加改善本侧用户体验。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "competition-q2-d2",
+        "competition"
+      ]
+    },
+    "competition-q2-d2": {
+      "id": "competition-q2-d2",
+      "parent": "competition-q2",
+      "level": 4,
+      "title": "怎样判断平台锁定？",
+      "en": "A closer look",
+      "desc": "分析数据迁移、社交关系、默认设置、合同限制、兼容性与多归属成本，而不只看用户规模。",
+      "lead": "分析数据迁移、社交关系、默认设置、合同限制、兼容性与多归属成本，而不只看用户规模。",
+      "children": [],
+      "question": "怎样判断平台锁定？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "分析数据迁移、社交关系、默认设置、合同限制、兼容性与多归属成本，而不只看用户规模。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "competition-q2-d1",
+        "competition"
+      ]
+    },
+    "innovation": {
+      "id": "innovation",
+      "parent": "society",
+      "level": 2,
+      "title": "创新生态与产业演化",
+      "en": "Innovation Ecosystems & Industry Evolution",
+      "desc": "追踪知识如何从研究走向产品、产业和规模化应用。",
+      "lead": "追踪知识如何从研究走向产品、产业和规模化应用。",
+      "children": [
+        "innovation-q1",
+        "innovation-q2"
+      ],
+      "sections": [
+        {
+          "title": "本主题的核心",
+          "body": "追踪知识如何从研究走向产品、产业和规模化应用。"
+        },
+        {
+          "title": "建议的探索顺序",
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+        }
+      ]
+    },
+    "innovation-q1": {
+      "id": "innovation-q1",
+      "parent": "innovation",
+      "level": 3,
+      "title": "一项技术如何从实验室走向产业？",
+      "en": "How does a technology move from lab to industry?",
+      "desc": "技术商业化通常需要科学可行性、工程可靠性、成本竞争力、供应链、客户需求、标准与资本等条件共同成熟。",
+      "lead": "技术商业化通常需要科学可行性、工程可靠性、成本竞争力、供应链、客户需求、标准与资本等条件共同成熟。",
+      "children": [
+        "innovation-q1-d1",
+        "innovation-q1-d2"
+      ],
+      "question": "一项技术如何从实验室走向产业？",
+      "concepts": [
+        "技术成熟度",
+        "工程化",
+        "制造放大",
+        "单位经济性",
+        "产业链"
+      ],
+      "mechanism": "科学发现 → 原型验证 → 工程化与可靠性测试 → 试点客户 → 规模制造 → 市场扩散与生态形成。",
+      "evidence": "跟踪技术性能、良率、成本曲线、客户复购、供应链能力和部署数据。",
+      "limits": "技术成熟不等于市场成熟；监管、基础设施和用户行为可能成为决定性约束。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "科学发现 → 原型验证 → 工程化与可靠性测试 → 试点客户 → 规模制造 → 市场扩散与生态形成。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "跟踪技术性能、良率、成本曲线、客户复购、供应链能力和部署数据。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "技术成熟不等于市场成熟；监管、基础设施和用户行为可能成为决定性约束。"
+        }
+      ]
+    },
+    "innovation-q1-d1": {
+      "id": "innovation-q1-d1",
+      "parent": "innovation-q1",
+      "level": 4,
+      "title": "为什么原型成功不等于量产成功？",
+      "en": "A closer look",
+      "desc": "实验室原型通常在受控条件下运行，量产还需解决公差、良率、维护、供应商一致性和成本问题。",
+      "lead": "实验室原型通常在受控条件下运行，量产还需解决公差、良率、维护、供应商一致性和成本问题。",
+      "children": [],
+      "question": "为什么原型成功不等于量产成功？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "实验室原型通常在受控条件下运行，量产还需解决公差、良率、维护、供应商一致性和成本问题。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "innovation-q1-d2",
+        "innovation"
+      ]
+    },
+    "innovation-q1-d2": {
+      "id": "innovation-q1-d2",
+      "parent": "innovation-q1",
+      "level": 4,
+      "title": "怎样判断真实需求？",
+      "en": "A closer look",
+      "desc": "观察客户是否愿意付费、是否重复采购、是否愿意改变现有流程，以及产品是否解决高优先级问题。",
+      "lead": "观察客户是否愿意付费、是否重复采购、是否愿意改变现有流程，以及产品是否解决高优先级问题。",
+      "children": [],
+      "question": "怎样判断真实需求？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "观察客户是否愿意付费、是否重复采购、是否愿意改变现有流程，以及产品是否解决高优先级问题。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "innovation-q1-d1",
+        "innovation"
+      ]
+    },
+    "innovation-q2": {
+      "id": "innovation-q2",
+      "parent": "innovation",
+      "level": 3,
+      "title": "产业链中的价值如何分配？",
+      "en": "How is value distributed across an industry chain?",
+      "desc": "产业链价值分配取决于稀缺能力、议价权、替代性、知识产权、客户控制、资本强度和规模经济。",
+      "lead": "产业链价值分配取决于稀缺能力、议价权、替代性、知识产权、客户控制、资本强度和规模经济。",
+      "children": [
+        "innovation-q2-d1",
+        "innovation-q2-d2"
+      ],
+      "question": "产业链中的价值如何分配？",
+      "concepts": [
+        "价值链",
+        "议价能力",
+        "关键瓶颈",
+        "垂直整合",
+        "利润池"
+      ],
+      "mechanism": "投入与能力 → 关键环节形成差异化 → 供应链依赖和议价关系 → 价值捕获与利润分配。",
+      "evidence": "结合成本结构、毛利率、供应商集中度、客户集中度、替代周期和资本回报率分析。",
+      "limits": "会计利润不等于全部价值；风险承担、无形资产和周期位置也影响价值捕获。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "投入与能力 → 关键环节形成差异化 → 供应链依赖和议价关系 → 价值捕获与利润分配。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "结合成本结构、毛利率、供应商集中度、客户集中度、替代周期和资本回报率分析。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "会计利润不等于全部价值；风险承担、无形资产和周期位置也影响价值捕获。"
+        }
+      ]
+    },
+    "innovation-q2-d1": {
+      "id": "innovation-q2-d1",
+      "parent": "innovation-q2",
+      "level": 4,
+      "title": "瓶颈环节为什么有议价权？",
+      "en": "A closer look",
+      "desc": "短期难以替代、认证周期长或掌握关键技术的环节，通常拥有更强的谈判地位。",
+      "lead": "短期难以替代、认证周期长或掌握关键技术的环节，通常拥有更强的谈判地位。",
+      "children": [],
+      "question": "瓶颈环节为什么有议价权？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "短期难以替代、认证周期长或掌握关键技术的环节，通常拥有更强的谈判地位。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "innovation-q2-d2",
+        "innovation"
+      ]
+    },
+    "innovation-q2-d2": {
+      "id": "innovation-q2-d2",
+      "parent": "innovation-q2",
+      "level": 4,
+      "title": "价值链位置会改变吗？",
+      "en": "A closer look",
+      "desc": "技术迭代、标准变化、客户自制、供应链重组和新进入者都可能重新分配价值。",
+      "lead": "技术迭代、标准变化、客户自制、供应链重组和新进入者都可能重新分配价值。",
+      "children": [],
+      "question": "价值链位置会改变吗？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "技术迭代、标准变化、客户自制、供应链重组和新进入者都可能重新分配价值。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "innovation-q2-d1",
+        "innovation"
+      ]
+    },
+    "reasoning": {
+      "id": "reasoning",
+      "parent": null,
+      "level": 1,
+      "title": "思想与科学方法",
+      "en": "Ideas & Scientific Reasoning",
+      "desc": "学习如何提出问题、构建解释、检验主张并修正判断。",
+      "lead": "进入思想与科学方法，从一个具体问题出发，沿着机制、证据、争议和现实案例继续深入。",
+      "children": [
+        "causal",
+        "history-science"
+      ],
+      "sections": [
+        {
+          "title": "这条路径关注什么",
+          "body": "学习如何提出问题、构建解释、检验主张并修正判断。"
+        },
+        {
+          "title": "如何继续",
+          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
+        }
+      ]
+    },
+    "causal": {
+      "id": "causal",
+      "parent": "reasoning",
+      "level": 2,
+      "title": "因果推理与复杂系统",
+      "en": "Causal Reasoning & Complex Systems",
+      "desc": "从相关性走向机制、干预、反馈与系统行为。",
+      "lead": "从相关性走向机制、干预、反馈与系统行为。",
+      "children": [
+        "causal-q1",
+        "causal-q2"
+      ],
+      "sections": [
+        {
+          "title": "本主题的核心",
+          "body": "从相关性走向机制、干预、反馈与系统行为。"
+        },
+        {
+          "title": "建议的探索顺序",
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+        }
+      ]
+    },
+    "causal-q1": {
+      "id": "causal-q1",
+      "parent": "causal",
+      "level": 3,
+      "title": "相关性为什么不等于因果关系？",
+      "en": "Why is correlation not causation?",
+      "desc": "两个变量共同变化，可能来自直接因果、反向因果、共同原因、选择偏差或偶然。因果判断需要明确机制与识别策略。",
+      "lead": "两个变量共同变化，可能来自直接因果、反向因果、共同原因、选择偏差或偶然。因果判断需要明确机制与识别策略。",
+      "children": [
+        "causal-q1-d1",
+        "causal-q1-d2"
+      ],
+      "question": "相关性为什么不等于因果关系？",
+      "concepts": [
+        "混杂变量",
+        "反向因果",
+        "选择偏差",
+        "干预",
+        "因果图"
+      ],
+      "mechanism": "提出因果假设 → 绘制变量关系 → 识别混杂与选择机制 → 设计干预或准实验 → 检查替代解释。",
+      "evidence": "随机试验、自然实验、工具变量、断点回归和纵向数据可在不同假设下提供因果证据。",
+      "limits": "每种识别策略依赖特定假设；统计显著不自动代表机制正确或外部可推广。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "提出因果假设 → 绘制变量关系 → 识别混杂与选择机制 → 设计干预或准实验 → 检查替代解释。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "随机试验、自然实验、工具变量、断点回归和纵向数据可在不同假设下提供因果证据。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "每种识别策略依赖特定假设；统计显著不自动代表机制正确或外部可推广。"
+        }
+      ]
+    },
+    "causal-q1-d1": {
+      "id": "causal-q1-d1",
+      "parent": "causal-q1",
+      "level": 4,
+      "title": "什么是混杂变量？",
+      "en": "A closer look",
+      "desc": "混杂变量同时影响原因变量和结果变量，使观察到的关联混合了目标因果效应与其他路径。",
+      "lead": "混杂变量同时影响原因变量和结果变量，使观察到的关联混合了目标因果效应与其他路径。",
+      "children": [],
+      "question": "什么是混杂变量？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "混杂变量同时影响原因变量和结果变量，使观察到的关联混合了目标因果效应与其他路径。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "causal-q1-d2",
+        "causal"
+      ]
+    },
+    "causal-q1-d2": {
+      "id": "causal-q1-d2",
+      "parent": "causal-q1",
+      "level": 4,
+      "title": "干预与观察有什么不同？",
+      "en": "A closer look",
+      "desc": "观察比较自然发生的差异；干预主动改变某变量，目标是识别在其他条件可比时的结果变化。",
+      "lead": "观察比较自然发生的差异；干预主动改变某变量，目标是识别在其他条件可比时的结果变化。",
+      "children": [],
+      "question": "干预与观察有什么不同？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "观察比较自然发生的差异；干预主动改变某变量，目标是识别在其他条件可比时的结果变化。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "causal-q1-d1",
+        "causal"
+      ]
+    },
+    "causal-q2": {
+      "id": "causal-q2",
+      "parent": "causal",
+      "level": 3,
+      "title": "复杂系统为什么会出现涌现？",
+      "en": "Why does emergence occur in complex systems?",
+      "desc": "当许多局部单元按照简单规则相互作用时，系统层面可能出现无法从单个单元直接看出的模式与性质。",
+      "lead": "当许多局部单元按照简单规则相互作用时，系统层面可能出现无法从单个单元直接看出的模式与性质。",
+      "children": [
+        "causal-q2-d1",
+        "causal-q2-d2"
+      ],
+      "question": "复杂系统为什么会出现涌现？",
+      "concepts": [
+        "局部规则",
+        "反馈回路",
+        "非线性",
+        "自组织",
+        "相变"
+      ],
+      "mechanism": "个体规则 + 局部互动 + 反馈 → 非线性累积 → 稳定模式或突变 → 宏观涌现性质。",
+      "evidence": "多主体模型、网络分析、实验观察和跨尺度测量可用于识别涌现机制。",
+      "limits": "模型出现某种模式不代表真实系统就是该机制；需要验证规则与现实证据是否吻合。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "个体规则 + 局部互动 + 反馈 → 非线性累积 → 稳定模式或突变 → 宏观涌现性质。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "多主体模型、网络分析、实验观察和跨尺度测量可用于识别涌现机制。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "模型出现某种模式不代表真实系统就是该机制；需要验证规则与现实证据是否吻合。"
+        }
+      ]
+    },
+    "causal-q2-d1": {
+      "id": "causal-q2-d1",
+      "parent": "causal-q2",
+      "level": 4,
+      "title": "正反馈和负反馈如何塑造系统？",
+      "en": "A closer look",
+      "desc": "正反馈放大变化，负反馈抵消偏离；二者组合可产生稳定、振荡或快速转变。",
+      "lead": "正反馈放大变化，负反馈抵消偏离；二者组合可产生稳定、振荡或快速转变。",
+      "children": [],
+      "question": "正反馈和负反馈如何塑造系统？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "正反馈放大变化，负反馈抵消偏离；二者组合可产生稳定、振荡或快速转变。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "causal-q2-d2",
+        "causal"
+      ]
+    },
+    "causal-q2-d2": {
+      "id": "causal-q2-d2",
+      "parent": "causal-q2",
+      "level": 4,
+      "title": "涌现可以预测吗？",
+      "en": "A closer look",
+      "desc": "部分宏观统计规律可预测，但个体路径和突发事件可能高度敏感，预测范围需明确。",
+      "lead": "部分宏观统计规律可预测，但个体路径和突发事件可能高度敏感，预测范围需明确。",
+      "children": [],
+      "question": "涌现可以预测吗？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "部分宏观统计规律可预测，但个体路径和突发事件可能高度敏感，预测范围需明确。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "causal-q2-d1",
+        "causal"
+      ]
+    },
+    "history-science": {
+      "id": "history-science",
+      "parent": "reasoning",
+      "level": 2,
+      "title": "科学史与知识如何形成",
+      "en": "History of Science & Knowledge",
+      "desc": "观察科学共同体如何建立证据标准、改变范式并修正错误。",
+      "lead": "观察科学共同体如何建立证据标准、改变范式并修正错误。",
+      "children": [
+        "history-science-q1",
+        "history-science-q2"
+      ],
+      "sections": [
+        {
+          "title": "本主题的核心",
+          "body": "观察科学共同体如何建立证据标准、改变范式并修正错误。"
+        },
+        {
+          "title": "建议的探索顺序",
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+        }
+      ]
+    },
+    "history-science-q1": {
+      "id": "history-science-q1",
+      "parent": "history-science",
+      "level": 3,
+      "title": "科学理论如何被证据改变？",
+      "en": "How does evidence change scientific theories?",
+      "desc": "科学理论不是永远不变的结论，而是解释现象、生成预测并接受检验的框架。新证据可能修正参数、缩小适用范围或推动理论替代。",
+      "lead": "科学理论不是永远不变的结论，而是解释现象、生成预测并接受检验的框架。新证据可能修正参数、缩小适用范围或推动理论替代。",
+      "children": [
+        "history-science-q1-d1",
+        "history-science-q1-d2"
+      ],
+      "question": "科学理论如何被证据改变？",
+      "concepts": [
+        "可证伪性",
+        "预测",
+        "重复性",
+        "异常证据",
+        "范式"
+      ],
+      "mechanism": "理论提出 → 推导预测 → 观察与实验 → 比较预期和结果 → 修正假设或理论 → 新一轮检验。",
+      "evidence": "重复实验、独立数据、跨方法验证和对异常结果的公开讨论增强证据质量。",
+      "limits": "单个反例未必立即推翻理论；测量误差、辅助假设和理论适用范围都需审查。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "理论提出 → 推导预测 → 观察与实验 → 比较预期和结果 → 修正假设或理论 → 新一轮检验。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "重复实验、独立数据、跨方法验证和对异常结果的公开讨论增强证据质量。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "单个反例未必立即推翻理论；测量误差、辅助假设和理论适用范围都需审查。"
+        }
+      ]
+    },
+    "history-science-q1-d1": {
+      "id": "history-science-q1-d1",
+      "parent": "history-science-q1",
+      "level": 4,
+      "title": "可证伪意味着什么？",
+      "en": "A closer look",
+      "desc": "一个科学主张应允许存在可能的观察结果，使其面临失败风险；无法被任何证据影响的说法难以科学检验。",
+      "lead": "一个科学主张应允许存在可能的观察结果，使其面临失败风险；无法被任何证据影响的说法难以科学检验。",
+      "children": [],
+      "question": "可证伪意味着什么？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "一个科学主张应允许存在可能的观察结果，使其面临失败风险；无法被任何证据影响的说法难以科学检验。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "history-science-q1-d2",
+        "history-science"
+      ]
+    },
+    "history-science-q1-d2": {
+      "id": "history-science-q1-d2",
+      "parent": "history-science-q1",
+      "level": 4,
+      "title": "为什么重复性重要？",
+      "en": "A closer look",
+      "desc": "独立重复有助于区分稳定现象与偶然结果、分析偏差或特定实验条件造成的效应。",
+      "lead": "独立重复有助于区分稳定现象与偶然结果、分析偏差或特定实验条件造成的效应。",
+      "children": [],
+      "question": "为什么重复性重要？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "独立重复有助于区分稳定现象与偶然结果、分析偏差或特定实验条件造成的效应。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "history-science-q1-d1",
+        "history-science"
+      ]
+    },
+    "history-science-q2": {
+      "id": "history-science-q2",
+      "parent": "history-science",
+      "level": 3,
+      "title": "知识为什么会在学科之间迁移？",
+      "en": "How does knowledge travel across disciplines?",
+      "desc": "概念、方法和工具经常在不同领域迁移，例如统计学进入医学，控制理论进入生物学，认知科学影响设计与教育。",
+      "lead": "概念、方法和工具经常在不同领域迁移，例如统计学进入医学，控制理论进入生物学，认知科学影响设计与教育。",
+      "children": [
+        "history-science-q2-d1",
+        "history-science-q2-d2"
+      ],
+      "question": "知识为什么会在学科之间迁移？",
+      "concepts": [
+        "跨学科迁移",
+        "类比推理",
+        "模型借用",
+        "边界条件"
+      ],
+      "mechanism": "发现结构相似性 → 抽象出模型 → 迁移到新领域 → 检查假设是否成立 → 重新校准模型。",
+      "evidence": "比较原领域和新领域的变量定义、因果结构、测量方式与预测表现。",
+      "limits": "表面相似不代表机制相同；跨领域类比必须明确适用条件和失效边界。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "发现结构相似性 → 抽象出模型 → 迁移到新领域 → 检查假设是否成立 → 重新校准模型。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "比较原领域和新领域的变量定义、因果结构、测量方式与预测表现。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "表面相似不代表机制相同；跨领域类比必须明确适用条件和失效边界。"
+        }
+      ]
+    },
+    "history-science-q2-d1": {
+      "id": "history-science-q2-d1",
+      "parent": "history-science-q2",
+      "level": 4,
+      "title": "什么时候类比会误导？",
+      "en": "A closer look",
+      "desc": "当两个领域的关键机制、尺度或约束不同，直接套用模型会忽略决定结果的核心变量。",
+      "lead": "当两个领域的关键机制、尺度或约束不同，直接套用模型会忽略决定结果的核心变量。",
+      "children": [],
+      "question": "什么时候类比会误导？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "当两个领域的关键机制、尺度或约束不同，直接套用模型会忽略决定结果的核心变量。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "history-science-q2-d2",
+        "history-science"
+      ]
+    },
+    "history-science-q2-d2": {
+      "id": "history-science-q2-d2",
+      "parent": "history-science-q2",
+      "level": 4,
+      "title": "怎样做可靠的知识迁移？",
+      "en": "A closer look",
+      "desc": "先抽象结构，再对照变量与假设，提出可检验预测，并用新领域证据决定保留或修改模型。",
+      "lead": "先抽象结构，再对照变量与假设，提出可检验预测，并用新领域证据决定保留或修改模型。",
+      "children": [],
+      "question": "怎样做可靠的知识迁移？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "先抽象结构，再对照变量与假设，提出可检验预测，并用新领域证据决定保留或修改模型。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "history-science-q2-d1",
+        "history-science"
+      ]
+    },
+    "perception": {
+      "id": "perception",
+      "parent": null,
+      "level": 1,
+      "title": "身体、艺术与感知",
+      "en": "Body, Art & Perception",
+      "desc": "理解身体如何感知、行动、学习，并与音乐、空间和环境互动。",
+      "lead": "进入身体、艺术与感知，从一个具体问题出发，沿着机制、证据、争议和现实案例继续深入。",
+      "children": [
+        "music-brain",
+        "movement"
+      ],
+      "sections": [
+        {
+          "title": "这条路径关注什么",
+          "body": "理解身体如何感知、行动、学习，并与音乐、空间和环境互动。"
+        },
+        {
+          "title": "如何继续",
+          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
+        }
+      ]
+    },
+    "music-brain": {
+      "id": "music-brain",
+      "parent": "perception",
+      "level": 2,
+      "title": "音乐、节奏与大脑",
+      "en": "Music, Rhythm & the Brain",
+      "desc": "从听觉预测、节律同步和情绪加工理解音乐体验。",
+      "lead": "从听觉预测、节律同步和情绪加工理解音乐体验。",
+      "children": [
+        "music-brain-q1",
+        "music-brain-q2"
+      ],
+      "sections": [
+        {
+          "title": "本主题的核心",
+          "body": "从听觉预测、节律同步和情绪加工理解音乐体验。"
+        },
+        {
+          "title": "建议的探索顺序",
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+        }
+      ]
+    },
+    "music-brain-q1": {
+      "id": "music-brain-q1",
+      "parent": "music-brain",
+      "level": 3,
+      "title": "音乐为什么会改变时间感？",
+      "en": "Why does music alter our sense of time?",
+      "desc": "节奏、注意、情绪唤醒、记忆和预测会共同影响主观时间体验。音乐既能提供时间线索，也能改变我们对事件密度和持续时间的判断。",
+      "lead": "节奏、注意、情绪唤醒、记忆和预测会共同影响主观时间体验。音乐既能提供时间线索，也能改变我们对事件密度和持续时间的判断。",
+      "children": [
+        "music-brain-q1-d1",
+        "music-brain-q1-d2"
+      ],
+      "question": "音乐为什么会改变时间感？",
+      "concepts": [
+        "节拍预测",
+        "注意分配",
+        "情绪唤醒",
+        "主观时间"
+      ],
+      "mechanism": "声音节律 → 听觉系统提取时间结构 → 大脑预测下一拍 → 注意与情绪调节 → 形成主观时长体验。",
+      "evidence": "节拍同步实验、时间估计任务、神经影像和生理指标可研究不同音乐条件下的时间感变化。",
+      "limits": "音乐熟悉度、任务、文化背景和个体差异都会影响结果。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "声音节律 → 听觉系统提取时间结构 → 大脑预测下一拍 → 注意与情绪调节 → 形成主观时长体验。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "节拍同步实验、时间估计任务、神经影像和生理指标可研究不同音乐条件下的时间感变化。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "音乐熟悉度、任务、文化背景和个体差异都会影响结果。"
+        }
+      ]
+    },
+    "music-brain-q1-d1": {
+      "id": "music-brain-q1-d1",
+      "parent": "music-brain-q1",
+      "level": 4,
+      "title": "预测误差如何影响节奏体验？",
+      "en": "A closer look",
+      "desc": "当实际节拍与预测略有偏差时，可能增加注意和愉悦；偏差过大则可能破坏节奏稳定感。",
+      "lead": "当实际节拍与预测略有偏差时，可能增加注意和愉悦；偏差过大则可能破坏节奏稳定感。",
+      "children": [],
+      "question": "预测误差如何影响节奏体验？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "当实际节拍与预测略有偏差时，可能增加注意和愉悦；偏差过大则可能破坏节奏稳定感。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "music-brain-q1-d2",
+        "music-brain"
+      ]
+    },
+    "music-brain-q1-d2": {
+      "id": "music-brain-q1-d2",
+      "parent": "music-brain-q1",
+      "level": 4,
+      "title": "情绪为什么影响时间估计？",
+      "en": "A closer look",
+      "desc": "唤醒水平和注意占用会改变时间信息的加工方式，但不同任务下方向和幅度可能不同。",
+      "lead": "唤醒水平和注意占用会改变时间信息的加工方式，但不同任务下方向和幅度可能不同。",
+      "children": [],
+      "question": "情绪为什么影响时间估计？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "唤醒水平和注意占用会改变时间信息的加工方式，但不同任务下方向和幅度可能不同。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "music-brain-q1-d1",
+        "music-brain"
+      ]
+    },
+    "music-brain-q2": {
+      "id": "music-brain-q2",
+      "parent": "music-brain",
+      "level": 3,
+      "title": "身体如何跟随音乐节拍？",
+      "en": "How does the body synchronize with rhythm?",
+      "desc": "节律同步涉及听觉与运动系统之间的耦合。人可以预测节拍并提前组织动作，而不只是听到声音后被动反应。",
+      "lead": "节律同步涉及听觉与运动系统之间的耦合。人可以预测节拍并提前组织动作，而不只是听到声音后被动反应。",
+      "children": [
+        "music-brain-q2-d1",
+        "music-brain-q2-d2"
+      ],
+      "question": "身体如何跟随音乐节拍？",
+      "concepts": [
+        "听觉运动耦合",
+        "节拍诱导",
+        "预测控制",
+        "感觉反馈"
+      ],
+      "mechanism": "听觉节律输入 → 节拍预测 → 运动计划 → 动作输出 → 感觉反馈校正 → 稳定同步。",
+      "evidence": "敲击任务、步态实验、舞蹈研究和神经生理记录可观察同步精度与预测过程。",
+      "limits": "节拍同步能力受年龄、训练、音乐结构和动作复杂度影响。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "听觉节律输入 → 节拍预测 → 运动计划 → 动作输出 → 感觉反馈校正 → 稳定同步。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "敲击任务、步态实验、舞蹈研究和神经生理记录可观察同步精度与预测过程。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "节拍同步能力受年龄、训练、音乐结构和动作复杂度影响。"
+        }
+      ]
+    },
+    "music-brain-q2-d1": {
+      "id": "music-brain-q2-d1",
+      "parent": "music-brain-q2",
+      "level": 4,
+      "title": "为什么人能在节拍到来前动作？",
+      "en": "A closer look",
+      "desc": "大脑利用规律性声音预测下一事件，运动系统提前准备动作，从而减少感觉输入到动作输出的延迟。",
+      "lead": "大脑利用规律性声音预测下一事件，运动系统提前准备动作，从而减少感觉输入到动作输出的延迟。",
+      "children": [],
+      "question": "为什么人能在节拍到来前动作？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "大脑利用规律性声音预测下一事件，运动系统提前准备动作，从而减少感觉输入到动作输出的延迟。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "music-brain-q2-d2",
+        "music-brain"
+      ]
+    },
+    "music-brain-q2-d2": {
+      "id": "music-brain-q2-d2",
+      "parent": "music-brain-q2",
+      "level": 4,
+      "title": "同步训练能迁移到其他能力吗？",
+      "en": "A closer look",
+      "desc": "迁移取决于训练内容与目标能力是否共享机制；不能仅凭节拍表现改善推断广泛认知能力提升。",
+      "lead": "迁移取决于训练内容与目标能力是否共享机制；不能仅凭节拍表现改善推断广泛认知能力提升。",
+      "children": [],
+      "question": "同步训练能迁移到其他能力吗？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "迁移取决于训练内容与目标能力是否共享机制；不能仅凭节拍表现改善推断广泛认知能力提升。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "music-brain-q2-d1",
+        "music-brain"
+      ]
+    },
+    "movement": {
+      "id": "movement",
+      "parent": "perception",
+      "level": 2,
+      "title": "动作学习与身体控制",
+      "en": "Movement Learning & Body Control",
+      "desc": "从感觉反馈、动作计划和适应性学习理解运动技能。",
+      "lead": "从感觉反馈、动作计划和适应性学习理解运动技能。",
+      "children": [
+        "movement-q1",
+        "movement-q2"
+      ],
+      "sections": [
+        {
+          "title": "本主题的核心",
+          "body": "从感觉反馈、动作计划和适应性学习理解运动技能。"
+        },
+        {
+          "title": "建议的探索顺序",
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+        }
+      ]
+    },
+    "movement-q1": {
+      "id": "movement-q1",
+      "parent": "movement",
+      "level": 3,
+      "title": "人如何学会一个新的动作？",
+      "en": "How do humans learn a new movement?",
+      "desc": "动作学习结合目标设定、感觉预测、练习反馈、误差修正与记忆巩固。技能形成不是简单重复，而是逐渐建立更有效的控制策略。",
+      "lead": "动作学习结合目标设定、感觉预测、练习反馈、误差修正与记忆巩固。技能形成不是简单重复，而是逐渐建立更有效的控制策略。",
+      "children": [
+        "movement-q1-d1",
+        "movement-q1-d2"
+      ],
+      "question": "人如何学会一个新的动作？",
+      "concepts": [
+        "运动计划",
+        "本体感觉",
+        "预测模型",
+        "误差学习",
+        "巩固"
+      ],
+      "mechanism": "设定目标 → 形成动作预测 → 执行动作 → 比较预期与反馈 → 调整控制策略 → 练习与巩固。",
+      "evidence": "运动学分析、扰动适应实验、保持测试和迁移测试能区分短期表现与真正学习。",
+      "limits": "练习时表现提高不等于长期学习；疲劳、提示和即时反馈可能掩盖保持能力。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "设定目标 → 形成动作预测 → 执行动作 → 比较预期与反馈 → 调整控制策略 → 练习与巩固。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "运动学分析、扰动适应实验、保持测试和迁移测试能区分短期表现与真正学习。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "练习时表现提高不等于长期学习；疲劳、提示和即时反馈可能掩盖保持能力。"
+        }
+      ]
+    },
+    "movement-q1-d1": {
+      "id": "movement-q1-d1",
+      "parent": "movement-q1",
+      "level": 4,
+      "title": "即时反馈越多越好吗？",
+      "en": "A closer look",
+      "desc": "持续外部反馈可能让学习者依赖提示；逐步减少反馈有助于检验是否形成自主控制。",
+      "lead": "持续外部反馈可能让学习者依赖提示；逐步减少反馈有助于检验是否形成自主控制。",
+      "children": [],
+      "question": "即时反馈越多越好吗？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "持续外部反馈可能让学习者依赖提示；逐步减少反馈有助于检验是否形成自主控制。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "movement-q1-d2",
+        "movement"
+      ]
+    },
+    "movement-q1-d2": {
+      "id": "movement-q1-d2",
+      "parent": "movement-q1",
+      "level": 4,
+      "title": "为什么变式练习有用？",
+      "en": "A closer look",
+      "desc": "在可控范围内改变情境，有助于学习者适应变化并形成更灵活的动作策略。",
+      "lead": "在可控范围内改变情境，有助于学习者适应变化并形成更灵活的动作策略。",
+      "children": [],
+      "question": "为什么变式练习有用？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "在可控范围内改变情境，有助于学习者适应变化并形成更灵活的动作策略。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "movement-q1-d1",
+        "movement"
+      ]
+    },
+    "movement-q2": {
+      "id": "movement-q2",
+      "parent": "movement",
+      "level": 3,
+      "title": "身体如何感知空间与自身位置？",
+      "en": "How does the body sense space and its own position?",
+      "desc": "空间感知整合视觉、前庭觉、本体感觉和触觉。大脑不断估计身体相对环境的位置，并据此调整姿势和行动。",
+      "lead": "空间感知整合视觉、前庭觉、本体感觉和触觉。大脑不断估计身体相对环境的位置，并据此调整姿势和行动。",
+      "children": [
+        "movement-q2-d1",
+        "movement-q2-d2"
+      ],
+      "question": "身体如何感知空间与自身位置？",
+      "concepts": [
+        "本体感觉",
+        "前庭系统",
+        "视觉参照",
+        "身体图式"
+      ],
+      "mechanism": "多感官输入 → 估计身体与环境状态 → 预测动作后果 → 姿势和动作调整 → 新反馈更新估计。",
+      "evidence": "感觉冲突实验、姿势控制测试、眼动与动作捕捉可研究多感官整合。",
+      "limits": "不同任务对感觉通道的依赖不同；实验室表现不能直接等同复杂真实环境中的能力。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "多感官输入 → 估计身体与环境状态 → 预测动作后果 → 姿势和动作调整 → 新反馈更新估计。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "感觉冲突实验、姿势控制测试、眼动与动作捕捉可研究多感官整合。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "不同任务对感觉通道的依赖不同；实验室表现不能直接等同复杂真实环境中的能力。"
+        }
+      ]
+    },
+    "movement-q2-d1": {
+      "id": "movement-q2-d1",
+      "parent": "movement-q2",
+      "level": 4,
+      "title": "视觉和本体感觉冲突时会怎样？",
+      "en": "A closer look",
+      "desc": "大脑根据任务、可靠性和情境对感觉线索加权，可能改变身体位置判断或姿势策略。",
+      "lead": "大脑根据任务、可靠性和情境对感觉线索加权，可能改变身体位置判断或姿势策略。",
+      "children": [],
+      "question": "视觉和本体感觉冲突时会怎样？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "大脑根据任务、可靠性和情境对感觉线索加权，可能改变身体位置判断或姿势策略。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "movement-q2-d2",
+        "movement"
+      ]
+    },
+    "movement-q2-d2": {
+      "id": "movement-q2-d2",
+      "parent": "movement-q2",
+      "level": 4,
+      "title": "身体图式会随训练改变吗？",
+      "en": "A closer look",
+      "desc": "工具使用、技能训练和身体状态变化都可能改变动作规划中对身体边界与能力的估计。",
+      "lead": "工具使用、技能训练和身体状态变化都可能改变动作规划中对身体边界与能力的估计。",
+      "children": [],
+      "question": "身体图式会随训练改变吗？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "工具使用、技能训练和身体状态变化都可能改变动作规划中对身体边界与能力的估计。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "movement-q2-d1",
+        "movement"
+      ]
+    },
+    "culture": {
+      "id": "culture",
+      "parent": null,
+      "level": 1,
+      "title": "文化与人类故事",
+      "en": "People & Cultures",
+      "desc": "从语言、城市、历史与日常生活理解人类如何共同创造意义。",
+      "lead": "进入文化与人类故事，从一个具体问题出发，沿着机制、证据、争议和现实案例继续深入。",
+      "children": [
+        "language",
+        "cities"
+      ],
+      "sections": [
+        {
+          "title": "这条路径关注什么",
+          "body": "从语言、城市、历史与日常生活理解人类如何共同创造意义。"
+        },
+        {
+          "title": "如何继续",
+          "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。"
+        }
+      ]
+    },
+    "language": {
+      "id": "language",
+      "parent": "culture",
+      "level": 2,
+      "title": "语言与认知",
+      "en": "Language & Cognition",
+      "desc": "探索语言如何组织经验、传递知识并影响思考。",
+      "lead": "探索语言如何组织经验、传递知识并影响思考。",
+      "children": [
+        "language-q1",
+        "language-q2"
+      ],
+      "sections": [
+        {
+          "title": "本主题的核心",
+          "body": "探索语言如何组织经验、传递知识并影响思考。"
+        },
+        {
+          "title": "建议的探索顺序",
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+        }
+      ]
+    },
+    "language-q1": {
+      "id": "language-q1",
+      "parent": "language",
+      "level": 3,
+      "title": "语言会影响我们如何感知世界吗？",
+      "en": "Does language shape how we perceive the world?",
+      "desc": "语言可能影响注意、分类、记忆和表达，但它并不简单决定人能否感知某种事物。影响往往依赖任务、经验和文化情境。",
+      "lead": "语言可能影响注意、分类、记忆和表达，但它并不简单决定人能否感知某种事物。影响往往依赖任务、经验和文化情境。",
+      "children": [
+        "language-q1-d1",
+        "language-q1-d2"
+      ],
+      "question": "语言会影响我们如何感知世界吗？",
+      "concepts": [
+        "语言相对论",
+        "分类",
+        "注意",
+        "记忆",
+        "跨语言研究"
+      ],
+      "mechanism": "语言类别与表达习惯 → 注意和编码偏向 → 记忆与判断差异 → 在特定任务中表现为认知影响。",
+      "evidence": "跨语言实验、双语者研究、训练实验和非语言任务可检验语言影响的范围。",
+      "limits": "语言与文化经验难以完全分离；不同实验任务可能产生不同结论。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "语言类别与表达习惯 → 注意和编码偏向 → 记忆与判断差异 → 在特定任务中表现为认知影响。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "跨语言实验、双语者研究、训练实验和非语言任务可检验语言影响的范围。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "语言与文化经验难以完全分离；不同实验任务可能产生不同结论。"
+        }
+      ]
+    },
+    "language-q1-d1": {
+      "id": "language-q1-d1",
+      "parent": "language-q1",
+      "level": 4,
+      "title": "语言类别会影响颜色记忆吗？",
+      "en": "A closer look",
+      "desc": "某些研究发现语言边界可能影响颜色分类速度或记忆，但效应大小受任务和语言经验影响。",
+      "lead": "某些研究发现语言边界可能影响颜色分类速度或记忆，但效应大小受任务和语言经验影响。",
+      "children": [],
+      "question": "语言类别会影响颜色记忆吗？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "某些研究发现语言边界可能影响颜色分类速度或记忆，但效应大小受任务和语言经验影响。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "language-q1-d2",
+        "language"
+      ]
+    },
+    "language-q1-d2": {
+      "id": "language-q1-d2",
+      "parent": "language-q1",
+      "level": 4,
+      "title": "双语者如何在语言之间切换？",
+      "en": "A closer look",
+      "desc": "切换涉及语境线索、抑制控制和语言激活；熟练程度与使用环境会改变切换成本。",
+      "lead": "切换涉及语境线索、抑制控制和语言激活；熟练程度与使用环境会改变切换成本。",
+      "children": [],
+      "question": "双语者如何在语言之间切换？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "切换涉及语境线索、抑制控制和语言激活；熟练程度与使用环境会改变切换成本。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "language-q1-d1",
+        "language"
+      ]
+    },
+    "language-q2": {
+      "id": "language-q2",
+      "parent": "language",
+      "level": 3,
+      "title": "故事为什么能塑造群体认同？",
+      "en": "Why do stories shape collective identity?",
+      "desc": "群体通过共同叙事组织历史记忆、价值和未来想象。故事能够连接个体经验与集体身份，但也可能选择性呈现事实。",
+      "lead": "群体通过共同叙事组织历史记忆、价值和未来想象。故事能够连接个体经验与集体身份，但也可能选择性呈现事实。",
+      "children": [
+        "language-q2-d1",
+        "language-q2-d2"
+      ],
+      "question": "故事为什么能塑造群体认同？",
+      "concepts": [
+        "集体记忆",
+        "叙事框架",
+        "身份认同",
+        "媒介传播"
+      ],
+      "mechanism": "共享事件与记忆 → 叙事选择和解释 → 媒介传播与仪式重复 → 群体身份和行动规范形成。",
+      "evidence": "历史档案、口述史、媒介分析和社会心理研究可比较叙事如何变化。",
+      "limits": "群体内部存在多种声音；主流叙事不等于所有成员的共同经验。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "共享事件与记忆 → 叙事选择和解释 → 媒介传播与仪式重复 → 群体身份和行动规范形成。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "历史档案、口述史、媒介分析和社会心理研究可比较叙事如何变化。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "群体内部存在多种声音；主流叙事不等于所有成员的共同经验。"
+        }
+      ]
+    },
+    "language-q2-d1": {
+      "id": "language-q2-d1",
+      "parent": "language-q2",
+      "level": 4,
+      "title": "谁决定哪些记忆被保留？",
+      "en": "A closer look",
+      "desc": "教育、媒体、制度、纪念实践和权力关系都会影响公共记忆的选择与传播。",
+      "lead": "教育、媒体、制度、纪念实践和权力关系都会影响公共记忆的选择与传播。",
+      "children": [],
+      "question": "谁决定哪些记忆被保留？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "教育、媒体、制度、纪念实践和权力关系都会影响公共记忆的选择与传播。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "language-q2-d2",
+        "language"
+      ]
+    },
+    "language-q2-d2": {
+      "id": "language-q2-d2",
+      "parent": "language-q2",
+      "level": 4,
+      "title": "数字媒介如何改变共同叙事？",
+      "en": "A closer look",
+      "desc": "平台推荐、短视频和网络社群改变内容传播速度、可见度与群体边界，也可能放大极化。",
+      "lead": "平台推荐、短视频和网络社群改变内容传播速度、可见度与群体边界，也可能放大极化。",
+      "children": [],
+      "question": "数字媒介如何改变共同叙事？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "平台推荐、短视频和网络社群改变内容传播速度、可见度与群体边界，也可能放大极化。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "language-q2-d1",
+        "language"
+      ]
+    },
+    "cities": {
+      "id": "cities",
+      "parent": "culture",
+      "level": 2,
+      "title": "城市与文明",
+      "en": "Cities & Civilisations",
+      "desc": "理解城市如何由地理、基础设施、制度和人群互动形成。",
+      "lead": "理解城市如何由地理、基础设施、制度和人群互动形成。",
+      "children": [
+        "cities-q1",
+        "cities-q2"
+      ],
+      "sections": [
+        {
+          "title": "本主题的核心",
+          "body": "理解城市如何由地理、基础设施、制度和人群互动形成。"
+        },
+        {
+          "title": "建议的探索顺序",
+          "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。"
+        }
+      ]
+    },
+    "cities-q1": {
+      "id": "cities-q1",
+      "parent": "cities",
+      "level": 3,
+      "title": "城市为什么会在某些地方兴起？",
+      "en": "Why do cities emerge in particular places?",
+      "desc": "城市形成常与交通、资源、贸易、防御、农业剩余和制度组织有关；地理提供机会，社会关系和技术决定机会如何转化为聚落。",
+      "lead": "城市形成常与交通、资源、贸易、防御、农业剩余和制度组织有关；地理提供机会，社会关系和技术决定机会如何转化为聚落。",
+      "children": [
+        "cities-q1-d1",
+        "cities-q1-d2"
+      ],
+      "question": "城市为什么会在某些地方兴起？",
+      "concepts": [
+        "地理优势",
+        "农业剩余",
+        "贸易网络",
+        "公共基础设施"
+      ],
+      "mechanism": "资源与交通优势 → 人口和交换聚集 → 分工与制度发展 → 基础设施增强 → 城市规模扩大。",
+      "evidence": "考古材料、历史地图、贸易记录、地理数据和城市形态研究可交叉验证。",
+      "limits": "城市兴起通常多因交织，单一地理决定论难以解释不同历史路径。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "资源与交通优势 → 人口和交换聚集 → 分工与制度发展 → 基础设施增强 → 城市规模扩大。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "考古材料、历史地图、贸易记录、地理数据和城市形态研究可交叉验证。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "城市兴起通常多因交织，单一地理决定论难以解释不同历史路径。"
+        }
+      ]
+    },
+    "cities-q1-d1": {
+      "id": "cities-q1-d1",
+      "parent": "cities-q1",
+      "level": 4,
+      "title": "交通如何塑造城市网络？",
+      "en": "A closer look",
+      "desc": "港口、河流、道路和铁路降低交换成本，使节点城市获得集聚优势。",
+      "lead": "港口、河流、道路和铁路降低交换成本，使节点城市获得集聚优势。",
+      "children": [],
+      "question": "交通如何塑造城市网络？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "港口、河流、道路和铁路降低交换成本，使节点城市获得集聚优势。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "cities-q1-d2",
+        "cities"
+      ]
+    },
+    "cities-q1-d2": {
+      "id": "cities-q1-d2",
+      "parent": "cities-q1",
+      "level": 4,
+      "title": "制度为什么重要？",
+      "en": "A closer look",
+      "desc": "产权、治安、税收、公共卫生和基础设施治理影响城市能否持续吸引人口与投资。",
+      "lead": "产权、治安、税收、公共卫生和基础设施治理影响城市能否持续吸引人口与投资。",
+      "children": [],
+      "question": "制度为什么重要？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "产权、治安、税收、公共卫生和基础设施治理影响城市能否持续吸引人口与投资。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "cities-q1-d1",
+        "cities"
+      ]
+    },
+    "cities-q2": {
+      "id": "cities-q2",
+      "parent": "cities",
+      "level": 3,
+      "title": "城市如何影响人的行为与健康？",
+      "en": "How do cities influence human behaviour and health?",
+      "desc": "城市环境通过交通方式、绿地、噪声、空气、住房、公共空间和社会连接影响日常活动与健康机会。",
+      "lead": "城市环境通过交通方式、绿地、噪声、空气、住房、公共空间和社会连接影响日常活动与健康机会。",
+      "children": [
+        "cities-q2-d1",
+        "cities-q2-d2"
+      ],
+      "question": "城市如何影响人的行为与健康？",
+      "concepts": [
+        "建成环境",
+        "可步行性",
+        "热岛效应",
+        "社会资本",
+        "环境公平"
+      ],
+      "mechanism": "空间布局与基础设施 → 出行和接触机会 → 活动模式、暴露和社会互动 → 健康与生活体验差异。",
+      "evidence": "地理信息系统、队列研究、自然实验和环境监测可分析城市环境与结果之间的关系。",
+      "limits": "个人选择与社会经济因素会共同影响暴露；观察关联需要谨慎解释因果。",
+      "sections": [
+        {
+          "title": "核心机制 / Core mechanism",
+          "body": "空间布局与基础设施 → 出行和接触机会 → 活动模式、暴露和社会互动 → 健康与生活体验差异。"
+        },
+        {
+          "title": "证据从哪里来 / Evidence",
+          "body": "地理信息系统、队列研究、自然实验和环境监测可分析城市环境与结果之间的关系。"
+        },
+        {
+          "title": "目前不能轻易下什么结论 / Limits",
+          "body": "个人选择与社会经济因素会共同影响暴露；观察关联需要谨慎解释因果。"
+        }
+      ]
+    },
+    "cities-q2-d1": {
+      "id": "cities-q2-d1",
+      "parent": "cities-q2",
+      "level": 4,
+      "title": "绿地如何影响健康？",
+      "en": "A closer look",
+      "desc": "绿地可能通过活动机会、热环境、压力恢复和社会互动发挥作用，但可达性和质量决定实际收益。",
+      "lead": "绿地可能通过活动机会、热环境、压力恢复和社会互动发挥作用，但可达性和质量决定实际收益。",
+      "children": [],
+      "question": "绿地如何影响健康？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "绿地可能通过活动机会、热环境、压力恢复和社会互动发挥作用，但可达性和质量决定实际收益。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "cities-q2-d2",
+        "cities"
+      ]
+    },
+    "cities-q2-d2": {
+      "id": "cities-q2-d2",
+      "parent": "cities-q2",
+      "level": 4,
+      "title": "城市设计如何影响公平？",
+      "en": "A closer look",
+      "desc": "公共交通、住房、绿地和服务设施的空间分布，会影响不同群体获得机会和承受环境风险的程度。",
+      "lead": "公共交通、住房、绿地和服务设施的空间分布，会影响不同群体获得机会和承受环境风险的程度。",
+      "children": [],
+      "question": "城市设计如何影响公平？",
+      "sections": [
+        {
+          "title": "进一步解释 / Deeper explanation",
+          "body": "公共交通、住房、绿地和服务设施的空间分布，会影响不同群体获得机会和承受环境风险的程度。"
+        },
+        {
+          "title": "把它变成可检验的问题 / Make it testable",
+          "body": "明确变量和适用条件，寻找原始研究、数据或真实案例；比较支持证据与反例，并记录仍然未知的部分。"
+        }
+      ],
+      "related": [
+        "cities-q2-d1",
+        "cities"
+      ]
+    }
+  }
+}
