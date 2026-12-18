@@ -6,7 +6,10 @@
 
 ## 体验入口 / Start here
 
-- `explore.html` — 多层级探索地图：领域 → 主题 → 核心问题 → 机制与证据；包含 90 个节点、面包屑、树形导航、站内搜索和跨层级跳转。 / Multi-level atlas: fields → topics → questions → mechanisms and evidence, with 90 nodes, breadcrumbs, tree navigation, search and cross-level links.
+- `world.html` — 系统课程与学科地图：六大知识领域、32条学科路径、128个课程阶段、384个双语学习单元。每条路径包含核心问题、研究问题、学习方法和教材/课程锚点。 / A bilingual curriculum with six domains, 32 pathways, 128 stages and 384 learning units.
+- `research.html` — 个人研究室：本地保存研究问题、假设、证据、反例、修订判断和原创作品；支持 JSON 备份与导入。 / A local-first research notebook with JSON export and import.
+
+- `explore.html` — 多层级探索地图：领域 → 主题 → 核心问题 → 机制与证据；包含 90 个探索节点、面包屑、树形导航、站内搜索和跨层级跳转。 / Multi-level atlas: fields → topics → questions → mechanisms and evidence, with 90 nodes, breadcrumbs, tree navigation, search and cross-level links.
 
 - `index.html` — 探索岛首页：今日奇问、随机探索、主题远征、创造工坊、静态知识收藏、站内搜索与英文朗读。 / The island homepage: daily questions, random discovery, expeditions, creative challenges, static library, local search and English listening.
 - `field-guide.html` — 探索指南：发现问题、寻找证据、绘制机制、挑战观点、创造作品。 / Field guide: notice questions, find evidence, map mechanisms, challenge ideas and create work.
