@@ -1,0 +1,42 @@
+[
+  {
+    "title": "探索指南 / Field Guide",
+    "path": "field-guide.html",
+    "keywords": "方法 探索 问题 证据 研究 科学思维 how to explore evidence questions"
+  },
+  {
+    "title": "开放公地 / The Commons",
+    "path": "commons.html",
+    "keywords": "分享 社区 同频 原创作品 community share sharing"
+  },
+  {
+    "title": "竞争与市场 / Competition",
+    "path": "reading/competition.html",
+    "keywords": "经济 市场 竞争 政策 economics markets competition policy"
+  },
+  {
+    "title": "数字经济 / Digital Economy",
+    "path": "reading/digital-economy.html",
+    "keywords": "数字 生产率 技术 digital productivity technology"
+  },
+  {
+    "title": "创新生态系统 / Innovation Systems",
+    "path": "reading/innovation.html",
+    "keywords": "创新 科研 产业 research innovation ecosystem"
+  },
+  {
+    "title": "AI反事实解释 / Counterfactual AI",
+    "path": "reading/counterfactual-ai.html",
+    "keywords": "人工智能 模型 解释 AI model explainability"
+  },
+  {
+    "title": "OECD竞争政策静态资料 / OECD Competition Source Snapshot",
+    "path": "sources/oecd-competition-snapshot.html",
+    "keywords": "OECD 竞争政策 来源 静态资料 source snapshot"
+  },
+  {
+    "title": "Day 02：知识如何转化为社会能力 / How Knowledge Becomes Social Capability",
+    "path": "issues/2026-12-17.html",
+    "keywords": "课程 历史档案 知识 innovation learning"
+  }
+]
