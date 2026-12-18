@@ -25,12 +25,12 @@
       ],
       "sections": [
         {
-          "title": "这条路径关注什么",
+          "title": "这条路径关注什么 / What this field explores",
           "body": "从地球深处到生命网络，理解自然系统如何形成、运行与演化。",
           "bodyEn": "Explore how natural systems form, function and evolve, from Earth's interior to interconnected webs of life."
         },
         {
-          "title": "如何继续",
+          "title": "如何继续 / How to continue",
           "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -52,12 +52,12 @@
       ],
       "sections": [
         {
-          "title": "本主题的核心",
+          "title": "本主题的核心 / The central idea",
           "body": "从海底地形追踪板块构造、地幔对流与地球演化。",
           "bodyEn": "Trace plate tectonics, mantle convection and Earth's evolution through the landscapes of the ocean floor."
         },
         {
-          "title": "建议的探索顺序",
+          "title": "如何继续 / How to continue",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -108,7 +108,13 @@
       "enLead": "Mid-ocean ridges are vast seafloor mountain systems formed mainly at divergent plate boundaries. As plates separate, mantle material rises, undergoes decompression melting and creates new oceanic crust.",
       "enMechanism": "Plates separate; hot mantle rises; pressure drops and partial melting occurs; magma cools to form new oceanic crust; the seafloor spreads outward.",
       "enEvidence": "Evidence includes symmetrical magnetic stripes on both sides of ridges, older oceanic crust farther from the ridge, and distinctive heat-flow and earthquake patterns.",
-      "enLimits": "Ridges differ in spreading rate, magma supply and faulting. Slow-spreading ridges can have especially complex tectonic topography."
+      "enLimits": "Ridges differ in spreading rate, magma supply and faulting. Slow-spreading ridges can have especially complex tectonic topography.",
+      "conceptsEn": [
+        "Divergent plate boundary",
+        "Mantle decompression melting",
+        "Seafloor spreading",
+        "Oceanic crust age and magnetic stripes"
+      ]
     },
     "ocean-earth-q1-d1": {
       "id": "ocean-earth-q1-d1",
@@ -211,7 +217,13 @@
       "enLead": "Deep-sea trenches usually form at convergent plate boundaries. When dense oceanic lithosphere bends and sinks beneath another plate, it creates a long, narrow depression on the seafloor.",
       "enMechanism": "Plates converge; dense oceanic lithosphere bends and sinks; a trench forms; the slab descends into the mantle, driving dehydration, earthquakes and volcanic-arc processes.",
       "enEvidence": "Trench topography, inclined earthquake zones, seismic tomography and the geochemistry of volcanic arcs jointly support the subduction model.",
-      "enLimits": "Not all convergent boundaries look alike. Slab age, speed, dip, sediment and the overriding plate all influence the system."
+      "enLimits": "Not all convergent boundaries look alike. Slab age, speed, dip, sediment and the overriding plate all influence the system.",
+      "conceptsEn": [
+        "Convergent plate boundary",
+        "Subduction",
+        "Oceanic lithosphere",
+        "Wadati–Benioff zone"
+      ]
     },
     "ocean-earth-q2-d1": {
       "id": "ocean-earth-q2-d1",
@@ -285,12 +297,12 @@
       ],
       "sections": [
         {
-          "title": "本主题的核心",
+          "title": "本主题的核心 / The central idea",
           "body": "探索没有阳光的生态系统如何获取能量并维持生命。",
           "bodyEn": "Explore how ecosystems without sunlight obtain energy and sustain complex forms of life."
         },
         {
-          "title": "建议的探索顺序",
+          "title": "如何继续 / How to continue",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -341,7 +353,13 @@
       "enLead": "Hydrothermal-vent ecosystems do not rely primarily on sunlight-driven photosynthesis. Microbes use chemical energy from reduced compounds to drive chemosynthesis and support complex food webs.",
       "enMechanism": "Seawater enters the crust and is heated; reactions with rocks change its chemistry; hydrothermal fluids rise; microbes use chemical energy to build organic matter, which enters the food web.",
       "enEvidence": "Evidence comes from vent-fluid chemistry, microbial genomes, stable isotopes, symbiotic tissues and observations made in the deep sea.",
-      "enLimits": "Vent chemistry varies greatly between sites. Ecosystems can be sensitive to temperature, toxicity, oxygen and changes in vent activity."
+      "enLimits": "Vent chemistry varies greatly between sites. Ecosystems can be sensitive to temperature, toxicity, oxygen and changes in vent activity.",
+      "conceptsEn": [
+        "Chemosynthesis",
+        "Hydrogen sulfide oxidation",
+        "Symbiosis",
+        "Primary production"
+      ]
     },
     "deep-life-q1-d1": {
       "id": "deep-life-q1-d1",
@@ -444,7 +462,13 @@
       "enLead": "Deep-sea animals face intense hydrostatic pressure, cold, scarce food and little light. They have evolved adaptations in cell membranes, pressure-stable proteins, sensory systems and energy use.",
       "enMechanism": "Environmental pressure favours molecular and physiological adaptations; proteins and membranes maintain function; sensory systems and behaviour adjust; organisms balance energy, feeding and reproduction.",
       "enEvidence": "Deep-sea sampling, pressure-chamber experiments, comparative genomics and in-situ imaging help researchers investigate these adaptations.",
-      "enLimits": "Strategies differ across depths and evolutionary lineages. Laboratory observations after decompression may not fully represent life in its natural environment."
+      "enLimits": "Strategies differ across depths and evolutionary lineages. Laboratory observations after decompression may not fully represent life in its natural environment.",
+      "conceptsEn": [
+        "Hydrostatic pressure",
+        "Protein stability",
+        "Bioluminescence",
+        "Sensory adaptation"
+      ]
     },
     "deep-life-q2-d1": {
       "id": "deep-life-q2-d1",
@@ -518,12 +542,12 @@
       ],
       "sections": [
         {
-          "title": "这条路径关注什么",
+          "title": "这条路径关注什么 / What this field explores",
           "body": "从计算基础到智能系统，理解机器如何学习、推断并影响现实世界。",
           "bodyEn": "Understand how machines learn, reason and affect the real world, from computing foundations to intelligent systems."
         },
         {
-          "title": "如何继续",
+          "title": "如何继续 / How to continue",
           "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -545,12 +569,12 @@
       ],
       "sections": [
         {
-          "title": "本主题的核心",
+          "title": "本主题的核心 / The central idea",
           "body": "拆开数据、表示、训练、推理与工具使用，理解模型能力从何而来。",
           "bodyEn": "Unpack data, representations, training, inference and tool use to understand where model capabilities come from."
         },
         {
-          "title": "建议的探索顺序",
+          "title": "如何继续 / How to continue",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -602,7 +626,14 @@
       "enLead": "A language model splits text into tokens, maps context into vector representations, and uses neural-network layers to calculate the probability of the next token. It generates a sequence one step at a time.",
       "enMechanism": "Text is tokenised and embedded; attention and feed-forward layers transform the representations; the model predicts a probability distribution for the next token; a token is selected and the process repeats.",
       "enEvidence": "Architecture papers, training objectives, ablation studies, benchmark evaluations and reproducible inference experiments help explain the role of each component.",
-      "enLimits": "Next-token prediction does not by itself establish human-like understanding. Behaviour also depends on data, training methods, context and decoding strategy."
+      "enLimits": "Next-token prediction does not by itself establish human-like understanding. Behaviour also depends on data, training methods, context and decoding strategy.",
+      "conceptsEn": [
+        "Tokenisation",
+        "Embeddings",
+        "Transformer",
+        "Attention",
+        "Next-token prediction"
+      ]
     },
     "ai-models-q1-d1": {
       "id": "ai-models-q1-d1",
@@ -706,7 +737,14 @@
       "enLead": "A model generates sequences that are probable given its context and training distribution; it is not automatically connected to a reliable fact database. Missing evidence, ambiguous prompts or outdated knowledge can produce fluent but incorrect answers.",
       "enMechanism": "The prompt conditions a probability distribution and the model generates fluent text. Without adequate evidence or factual constraints, linguistic coherence can become detached from accuracy.",
       "enEvidence": "Risks can be studied with fact-checking datasets, citation-traceability tests, calibration measures, retrieval ablations and adversarial prompts.",
-      "enLimits": "Hallucination has multiple causes. Rates cannot be compared directly across different tasks, models, prompts or evaluation definitions."
+      "enLimits": "Hallucination has multiple causes. Rates cannot be compared directly across different tasks, models, prompts or evaluation definitions.",
+      "conceptsEn": [
+        "Training distribution",
+        "Calibration",
+        "Retrieval-augmented generation",
+        "Uncertainty",
+        "Evaluation design"
+      ]
     },
     "ai-models-q2-d1": {
       "id": "ai-models-q2-d1",
@@ -780,12 +818,12 @@
       ],
       "sections": [
         {
-          "title": "本主题的核心",
+          "title": "本主题的核心 / The central idea",
           "body": "从特征重要性深入到反事实、因果机制和解释的边界。",
           "bodyEn": "Move beyond feature importance to counterfactuals, causal mechanisms and the limits of explanations."
         },
         {
-          "title": "建议的探索顺序",
+          "title": "如何继续 / How to continue",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -837,7 +875,14 @@
       "enLead": "A counterfactual explanation searches for a small, plausible and actionable input change that would produce a specified change in model output. It asks what would happen if certain conditions were different.",
       "enMechanism": "Start with input x and prediction y; define a target outcome y′; search for a constrained change δ; then test whether x + δ is plausible and changes the prediction.",
       "enEvidence": "Evaluation should consider target success, size of change, real-world feasibility, plausibility within the data distribution, stability and group fairness.",
-      "enLimits": "Changing a model's output does not prove that taking the suggested action would change the real-world outcome. A correlational explanation is not automatically a causal recommendation."
+      "enLimits": "Changing a model's output does not prove that taking the suggested action would change the real-world outcome. A correlational explanation is not automatically a causal recommendation.",
+      "conceptsEn": [
+        "Counterfactual",
+        "Actionability",
+        "Proximity",
+        "Plausibility",
+        "Causal constraints"
+      ]
     },
     "ai-explainability-q1-d1": {
       "id": "ai-explainability-q1-d1",
@@ -941,7 +986,14 @@
       "enLead": "A local explanation, feature-importance score or natural-language rationale offers only one view of model behaviour. It does not fully reveal training data, internal mechanisms, deployment context or social effects.",
       "enMechanism": "A model system includes data, training, architecture, interfaces, deployment and human decisions. A single explanation method covers only part of this wider system.",
       "enEvidence": "Model cards, dataset documentation, independent audits, behavioural tests, logs and real-world monitoring can together support a stronger accountability chain.",
-      "enLimits": "Explanations may be unstable, oversimplified or shaped to fit users' intuitions. Their faithfulness to the model's actual behaviour must be tested."
+      "enLimits": "Explanations may be unstable, oversimplified or shaped to fit users' intuitions. Their faithfulness to the model's actual behaviour must be tested.",
+      "conceptsEn": [
+        "Local explanation",
+        "Global explanation",
+        "Interpretability",
+        "Auditability",
+        "Transparency"
+      ]
     },
     "ai-explainability-q2-d1": {
       "id": "ai-explainability-q2-d1",
@@ -1015,12 +1067,12 @@
       ],
       "sections": [
         {
-          "title": "这条路径关注什么",
+          "title": "这条路径关注什么 / What this field explores",
           "body": "理解市场、制度、企业、城市与技术如何共同塑造社会。",
           "bodyEn": "Understand how markets, institutions, firms, cities and technologies jointly shape social life."
         },
         {
-          "title": "如何继续",
+          "title": "如何继续 / How to continue",
           "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -1042,12 +1094,12 @@
       ],
       "sections": [
         {
-          "title": "本主题的核心",
+          "title": "本主题的核心 / The central idea",
           "body": "从企业行为和市场结构，追问创新、效率与消费者福利。",
           "bodyEn": "Explore how firms and market structures influence innovation, efficiency and consumer welfare."
         },
         {
-          "title": "建议的探索顺序",
+          "title": "如何继续 / How to continue",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -1098,7 +1150,13 @@
       "enLead": "Competition can encourage firms to improve efficiency, reduce costs and pursue differentiated innovation. Yet the relationship between competitive pressure and innovation investment is not simply linear.",
       "enMechanism": "Market opportunities and competitive pressure shape expected returns; firms then invest in research, imitate or differentiate; market structure and productivity change in turn.",
       "enEvidence": "Firm-level R&D data, patent quality, market entry and exit, prices and productivity studies can be combined to assess the relationship.",
-      "enLimits": "Technology cycles, financing constraints, regulation and network effects can all change how competition affects innovation."
+      "enLimits": "Technology cycles, financing constraints, regulation and network effects can all change how competition affects innovation.",
+      "conceptsEn": [
+        "Market structure",
+        "Barriers to entry",
+        "R&D investment",
+        "Dynamic competition"
+      ]
     },
     "competition-q1-d1": {
       "id": "competition-q1-d1",
@@ -1201,7 +1259,13 @@
       "enLead": "Platforms connect multiple groups of users. Growth on one side can increase value on another, creating feedback loops and advantages of scale.",
       "enMechanism": "User growth creates more matching opportunities and complementary products; platform value rises; further users join. Data, brand and ecosystem advantages may reinforce the loop.",
       "enEvidence": "Examine user growth, retention, cross-side elasticities, multi-homing and changes in platform rules.",
-      "enLimits": "Network effects do not inevitably create winner-takes-all markets. Multi-homing, differentiation, regulation and interoperability can change outcomes."
+      "enLimits": "Network effects do not inevitably create winner-takes-all markets. Multi-homing, differentiation, regulation and interoperability can change outcomes.",
+      "conceptsEn": [
+        "Two-sided markets",
+        "Direct network effects",
+        "Indirect network effects",
+        "Switching costs"
+      ]
     },
     "competition-q2-d1": {
       "id": "competition-q2-d1",
@@ -1275,12 +1339,12 @@
       ],
       "sections": [
         {
-          "title": "本主题的核心",
+          "title": "本主题的核心 / The central idea",
           "body": "追踪知识如何从研究走向产品、产业和规模化应用。",
           "bodyEn": "Follow knowledge as it moves from research into products, industries and large-scale applications."
         },
         {
-          "title": "建议的探索顺序",
+          "title": "如何继续 / How to continue",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -1332,7 +1396,14 @@
       "enLead": "Commercialisation usually requires scientific feasibility, engineering reliability, competitive costs, supply-chain capability, customer demand, standards and capital to mature together.",
       "enMechanism": "Scientific discovery leads to prototype validation, engineering and reliability tests, pilot customers, scaled manufacturing, and eventually market diffusion.",
       "enEvidence": "Track technical performance, manufacturing yield, cost curves, repeat customers, supply-chain capability and deployment data.",
-      "enLimits": "Technical maturity does not guarantee market readiness. Regulation, infrastructure and user behaviour may become decisive constraints."
+      "enLimits": "Technical maturity does not guarantee market readiness. Regulation, infrastructure and user behaviour may become decisive constraints.",
+      "conceptsEn": [
+        "Technology readiness",
+        "Engineering scale-up",
+        "Manufacturing yield",
+        "Unit economics",
+        "Industry chain"
+      ]
     },
     "innovation-q1-d1": {
       "id": "innovation-q1-d1",
@@ -1436,7 +1507,14 @@
       "enLead": "Value distribution depends on scarce capabilities, bargaining power, substitutability, intellectual property, customer control, capital intensity and economies of scale.",
       "enMechanism": "Inputs and capabilities create differentiation at critical stages; supply-chain dependence shapes bargaining relationships; value is captured and distributed across the chain.",
       "enEvidence": "Analyse cost structures, gross margins, supplier and customer concentration, substitution cycles and returns on capital.",
-      "enLimits": "Accounting profit is not the whole of value. Risk-bearing, intangible assets and position in the industry cycle also matter."
+      "enLimits": "Accounting profit is not the whole of value. Risk-bearing, intangible assets and position in the industry cycle also matter.",
+      "conceptsEn": [
+        "Value chain",
+        "Bargaining power",
+        "Critical bottleneck",
+        "Vertical integration",
+        "Profit pools"
+      ]
     },
     "innovation-q2-d1": {
       "id": "innovation-q2-d1",
@@ -1510,12 +1588,12 @@
       ],
       "sections": [
         {
-          "title": "这条路径关注什么",
+          "title": "这条路径关注什么 / What this field explores",
           "body": "学习如何提出问题、构建解释、检验主张并修正判断。",
           "bodyEn": "Learn to ask sharper questions, build explanations, test claims and revise beliefs."
         },
         {
-          "title": "如何继续",
+          "title": "如何继续 / How to continue",
           "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -1537,12 +1615,12 @@
       ],
       "sections": [
         {
-          "title": "本主题的核心",
+          "title": "本主题的核心 / The central idea",
           "body": "从相关性走向机制、干预、反馈与系统行为。",
           "bodyEn": "Move from correlation to mechanisms, interventions, feedback and system behaviour."
         },
         {
-          "title": "建议的探索顺序",
+          "title": "如何继续 / How to continue",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -1594,7 +1672,14 @@
       "enLead": "When two variables change together, the pattern may reflect direct causation, reverse causality, a common cause, selection bias or coincidence. Causal claims require a mechanism and an identification strategy.",
       "enMechanism": "Propose a causal hypothesis; map variable relationships; identify confounding and selection; design an intervention or quasi-experiment; test alternative explanations.",
       "enEvidence": "Randomised trials, natural experiments, instrumental variables, regression discontinuity and longitudinal data can provide causal evidence under different assumptions.",
-      "enLimits": "Every identification strategy relies on assumptions. Statistical significance does not automatically prove a mechanism or guarantee generalisability."
+      "enLimits": "Every identification strategy relies on assumptions. Statistical significance does not automatically prove a mechanism or guarantee generalisability.",
+      "conceptsEn": [
+        "Confounding variable",
+        "Reverse causality",
+        "Selection bias",
+        "Intervention",
+        "Causal diagram"
+      ]
     },
     "causal-q1-d1": {
       "id": "causal-q1-d1",
@@ -1698,7 +1783,14 @@
       "enLead": "When many local units interact according to relatively simple rules, the system can develop large-scale patterns and properties that are not obvious from any single unit.",
       "enMechanism": "Local rules, interactions and feedback accumulate non-linearly, producing stable patterns or abrupt shifts and giving rise to system-level properties.",
       "enEvidence": "Agent-based models, network analysis, experiments and measurements across scales can help identify emergence mechanisms.",
-      "enLimits": "A pattern appearing in a model does not prove that the real system follows the same mechanism. Model rules must be checked against evidence."
+      "enLimits": "A pattern appearing in a model does not prove that the real system follows the same mechanism. Model rules must be checked against evidence.",
+      "conceptsEn": [
+        "Local rules",
+        "Feedback loops",
+        "Non-linearity",
+        "Self-organisation",
+        "Phase transition"
+      ]
     },
     "causal-q2-d1": {
       "id": "causal-q2-d1",
@@ -1772,12 +1864,12 @@
       ],
       "sections": [
         {
-          "title": "本主题的核心",
+          "title": "本主题的核心 / The central idea",
           "body": "观察科学共同体如何建立证据标准、改变范式并修正错误。",
           "bodyEn": "Explore how scientific communities establish standards of evidence, change paradigms and correct errors."
         },
         {
-          "title": "建议的探索顺序",
+          "title": "如何继续 / How to continue",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -1829,7 +1921,14 @@
       "enLead": "Scientific theories are frameworks for explaining phenomena, generating predictions and facing tests. New evidence may adjust parameters, narrow a theory's scope or motivate its replacement.",
       "enMechanism": "A theory generates predictions; observations and experiments test them; results are compared with expectations; hypotheses or the theory are revised and tested again.",
       "enEvidence": "Replication, independent datasets, cross-method validation and open discussion of anomalous results strengthen the evidence base.",
-      "enLimits": "One counterexample does not always overturn a theory immediately. Measurement error, auxiliary assumptions and the theory's scope must also be examined."
+      "enLimits": "One counterexample does not always overturn a theory immediately. Measurement error, auxiliary assumptions and the theory's scope must also be examined.",
+      "conceptsEn": [
+        "Falsifiability",
+        "Prediction",
+        "Reproducibility",
+        "Anomalous evidence",
+        "Paradigm"
+      ]
     },
     "history-science-q1-d1": {
       "id": "history-science-q1-d1",
@@ -1932,7 +2031,13 @@
       "enLead": "Concepts, methods and tools migrate across fields: statistics enters medicine, control theory informs biology, and cognitive science influences design and education.",
       "enMechanism": "Identify a structural similarity; abstract a model; transfer it to a new field; test whether its assumptions still hold; then recalibrate it.",
       "enEvidence": "Compare variable definitions, causal structure, measurement methods and predictive performance in the original and receiving fields.",
-      "enLimits": "Surface resemblance does not guarantee shared mechanisms. Any cross-disciplinary analogy needs explicit conditions and limits."
+      "enLimits": "Surface resemblance does not guarantee shared mechanisms. Any cross-disciplinary analogy needs explicit conditions and limits.",
+      "conceptsEn": [
+        "Interdisciplinary transfer",
+        "Analogical reasoning",
+        "Model borrowing",
+        "Boundary conditions"
+      ]
     },
     "history-science-q2-d1": {
       "id": "history-science-q2-d1",
@@ -2006,12 +2111,12 @@
       ],
       "sections": [
         {
-          "title": "这条路径关注什么",
+          "title": "这条路径关注什么 / What this field explores",
           "body": "理解身体如何感知、行动、学习，并与音乐、空间和环境互动。",
           "bodyEn": "Understand how the body senses, acts and learns—and how it interacts with music, space and the environment."
         },
         {
-          "title": "如何继续",
+          "title": "如何继续 / How to continue",
           "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -2033,12 +2138,12 @@
       ],
       "sections": [
         {
-          "title": "本主题的核心",
+          "title": "本主题的核心 / The central idea",
           "body": "从听觉预测、节律同步和情绪加工理解音乐体验。",
           "bodyEn": "Explore musical experience through auditory prediction, rhythmic synchronisation and emotional processing."
         },
         {
-          "title": "建议的探索顺序",
+          "title": "如何继续 / How to continue",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -2089,7 +2194,13 @@
       "enLead": "Rhythm, attention, emotional arousal, memory and prediction shape subjective time. Music provides temporal cues while changing how densely events are perceived and how long they seem to last.",
       "enMechanism": "Musical rhythm is processed as temporal structure; the brain predicts upcoming beats; attention and emotion modulate processing; a subjective sense of duration emerges.",
       "enEvidence": "Beat-synchronisation tasks, time-estimation experiments, neuroimaging and physiological measures can test how musical conditions affect time perception.",
-      "enLimits": "Familiarity, task design, emotional context and individual differences all influence the results."
+      "enLimits": "Familiarity, task design, emotional context and individual differences all influence the results.",
+      "conceptsEn": [
+        "Beat prediction",
+        "Attention allocation",
+        "Emotional arousal",
+        "Subjective time"
+      ]
     },
     "music-brain-q1-d1": {
       "id": "music-brain-q1-d1",
@@ -2192,7 +2303,13 @@
       "enLead": "Rhythmic synchronisation couples auditory and motor systems. People can predict a beat and organise movement in advance rather than merely reacting to sound.",
       "enMechanism": "Auditory rhythm supports beat prediction; the motor system prepares and executes movement; sensory feedback helps correct timing and maintain synchronisation.",
       "enEvidence": "Tapping tasks, gait experiments, dance studies and neurophysiological recordings can reveal synchronisation accuracy and predictive processes.",
-      "enLimits": "Synchronisation depends on age, training, musical structure and the complexity of the movement."
+      "enLimits": "Synchronisation depends on age, training, musical structure and the complexity of the movement.",
+      "conceptsEn": [
+        "Auditory–motor coupling",
+        "Beat induction",
+        "Predictive control",
+        "Sensory feedback"
+      ]
     },
     "music-brain-q2-d1": {
       "id": "music-brain-q2-d1",
@@ -2266,12 +2383,12 @@
       ],
       "sections": [
         {
-          "title": "本主题的核心",
+          "title": "本主题的核心 / The central idea",
           "body": "从感觉反馈、动作计划和适应性学习理解运动技能。",
           "bodyEn": "Understand motor skills through sensory feedback, action planning and adaptive learning."
         },
         {
-          "title": "建议的探索顺序",
+          "title": "如何继续 / How to continue",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -2323,7 +2440,14 @@
       "enLead": "Motor learning combines goal setting, sensory prediction, practice feedback, error correction and memory consolidation. Skill develops through increasingly effective control strategies, not repetition alone.",
       "enMechanism": "Set a goal; predict the sensory consequences of an action; perform it; compare prediction with feedback; adjust the control strategy; practise and consolidate.",
       "enEvidence": "Kinematic analysis, adaptation to perturbations, retention tests and transfer tests help distinguish temporary performance from lasting learning.",
-      "enLimits": "Improved performance during practice does not necessarily mean durable learning. Fatigue, cues and immediate feedback can conceal retention problems."
+      "enLimits": "Improved performance during practice does not necessarily mean durable learning. Fatigue, cues and immediate feedback can conceal retention problems.",
+      "conceptsEn": [
+        "Motor planning",
+        "Proprioception",
+        "Internal model",
+        "Error-based learning",
+        "Consolidation"
+      ]
     },
     "movement-q1-d1": {
       "id": "movement-q1-d1",
@@ -2426,7 +2550,13 @@
       "enLead": "Spatial perception integrates vision, vestibular signals, proprioception and touch. The brain estimates the body's position relative to its surroundings and adjusts posture and action.",
       "enMechanism": "Vision, vestibular signals, proprioception and touch are integrated to estimate body and environmental state; movement is adjusted using new feedback.",
       "enEvidence": "Sensory-conflict experiments, postural-control tests, eye tracking and motion capture can investigate multisensory integration.",
-      "enLimits": "Different tasks rely on different sensory channels. Laboratory performance is not identical to perception and action in complex real environments."
+      "enLimits": "Different tasks rely on different sensory channels. Laboratory performance is not identical to perception and action in complex real environments.",
+      "conceptsEn": [
+        "Proprioception",
+        "Vestibular system",
+        "Visual reference",
+        "Body schema"
+      ]
     },
     "movement-q2-d1": {
       "id": "movement-q2-d1",
@@ -2500,12 +2630,12 @@
       ],
       "sections": [
         {
-          "title": "这条路径关注什么",
+          "title": "这条路径关注什么 / What this field explores",
           "body": "从语言、城市、历史与日常生活理解人类如何共同创造意义。",
           "bodyEn": "Understand how humans create meaning together through language, cities, history and everyday life."
         },
         {
-          "title": "如何继续",
+          "title": "如何继续 / How to continue",
           "body": "先选择一个主题，再选择一个具体问题。每一层都会显示下一层入口，不必一次读完。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -2527,12 +2657,12 @@
       ],
       "sections": [
         {
-          "title": "本主题的核心",
+          "title": "本主题的核心 / The central idea",
           "body": "探索语言如何组织经验、传递知识并影响思考。",
           "bodyEn": "Explore how language organises experience, transmits knowledge and influences thought."
         },
         {
-          "title": "建议的探索顺序",
+          "title": "如何继续 / How to continue",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -2584,7 +2714,14 @@
       "enLead": "Language may influence attention, categorisation, memory and expression, but it does not determine everything people can perceive. Its effects depend on tasks, experience and cultural context.",
       "enMechanism": "Linguistic categories and habits can shift attention and encoding, influencing memory or judgement in particular tasks.",
       "enEvidence": "Cross-language experiments, bilingual studies, training experiments and non-verbal tasks can test the scope of linguistic influence.",
-      "enLimits": "Language and cultural experience are difficult to separate completely, and results can vary across experimental tasks."
+      "enLimits": "Language and cultural experience are difficult to separate completely, and results can vary across experimental tasks.",
+      "conceptsEn": [
+        "Linguistic relativity",
+        "Categorisation",
+        "Attention",
+        "Memory",
+        "Cross-linguistic research"
+      ]
     },
     "language-q1-d1": {
       "id": "language-q1-d1",
@@ -2687,7 +2824,13 @@
       "enLead": "Groups use shared narratives to organise historical memory, values and visions of the future. Stories connect personal experience with collective identity, but can present selective versions of events.",
       "enMechanism": "Shared events and memories are selected and interpreted through narratives; media and rituals circulate them; collective identities and norms take shape.",
       "enEvidence": "Historical archives, oral histories, media analysis and social-psychological research can be used to compare how narratives change.",
-      "enLimits": "Groups contain multiple voices. A dominant public narrative should not be mistaken for the shared experience of every member."
+      "enLimits": "Groups contain multiple voices. A dominant public narrative should not be mistaken for the shared experience of every member.",
+      "conceptsEn": [
+        "Collective memory",
+        "Narrative framing",
+        "Identity",
+        "Media circulation"
+      ]
     },
     "language-q2-d1": {
       "id": "language-q2-d1",
@@ -2761,12 +2904,12 @@
       ],
       "sections": [
         {
-          "title": "本主题的核心",
+          "title": "本主题的核心 / The central idea",
           "body": "理解城市如何由地理、基础设施、制度和人群互动形成。",
           "bodyEn": "Understand how geography, infrastructure, institutions and human interaction shape cities."
         },
         {
-          "title": "建议的探索顺序",
+          "title": "如何继续 / How to continue",
           "body": "先建立概念地图，再选择具体问题；接着拆解机制，检查证据，最后追问边界条件。",
           "bodyEn": "Choose a topic, then select a specific question. Each layer reveals a more focused path; there is no need to read everything at once."
         }
@@ -2817,7 +2960,13 @@
       "enLead": "Cities often emerge around transport, resources, trade, defence, agricultural surplus and institutions. Geography creates opportunities; social relations and technology turn them into settlements.",
       "enMechanism": "Geographical and transport advantages attract people and exchange; specialisation and institutions develop; infrastructure improves; the city grows.",
       "enEvidence": "Archaeological evidence, historical maps, trade records, geographical data and studies of urban form can be used together.",
-      "enLimits": "Urban origins usually have multiple interacting causes. A single-factor geographical explanation rarely accounts for different historical paths."
+      "enLimits": "Urban origins usually have multiple interacting causes. A single-factor geographical explanation rarely accounts for different historical paths.",
+      "conceptsEn": [
+        "Geographical advantage",
+        "Agricultural surplus",
+        "Trade networks",
+        "Public infrastructure"
+      ]
     },
     "cities-q1-d1": {
       "id": "cities-q1-d1",
@@ -2921,7 +3070,14 @@
       "enLead": "Urban environments shape daily activity and health opportunities through transport, green space, noise, air quality, housing, public space and social connection.",
       "enMechanism": "Spatial planning and infrastructure shape travel and contact; these affect activity, environmental exposure and social interaction, producing differences in health and lived experience.",
       "enEvidence": "Geographic information systems, cohort studies, natural experiments and environmental monitoring can help analyse urban environments and outcomes.",
-      "enLimits": "Personal choices and socioeconomic conditions also shape exposure. Observed associations require careful causal interpretation."
+      "enLimits": "Personal choices and socioeconomic conditions also shape exposure. Observed associations require careful causal interpretation.",
+      "conceptsEn": [
+        "Built environment",
+        "Walkability",
+        "Urban heat island",
+        "Social capital",
+        "Environmental justice"
+      ]
     },
     "cities-q2-d1": {
       "id": "cities-q2-d1",
