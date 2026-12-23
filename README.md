@@ -10,12 +10,13 @@
 
 ## 教学设计更新 / Pedagogy update
 
-- 2026-12-23：引入最近发展区导向的诊断—支架—撤架—迁移机制，并以逻辑学首课作为完整双语样板；横纵分析加入学科研究方法。其余学科按同一质量门槛逐步开发，不把课程纲要冒充完整讲义。
+- 2026-12-23：引入最近发展区导向的诊断—支架—撤架—迁移机制，并以逻辑学首课作为完整双语样板；横纵分析加入学科研究方法。本轮审查发现原课程框架存在通用描述重复、完整讲义覆盖不足和页面元数据过期；已重写第一批五门学科的阶段目标与单元说明，并增加讲义成熟度标识和公开质量审查页。其余学科仍为框架，按质量门槛逐门开发，不把课程纲要冒充完整讲义。
 
 ## 体验入口 / Start here
 
 - `world.html` — 系统课程与学科地图：五个递进批次、32条学科路径、128个课程阶段、384个双语学习单元。每条路径包含核心问题、研究问题、学习方法和教材/课程锚点。 / A bilingual curriculum with five sequential batches, 32 pathways, 128 stages and 384 learning units.
-- `lesson.html?lesson=logic-foundations` — 首个完整引导式双语讲义：以逻辑学为样板，采用维果茨基最近发展区、动态支架、三道客观诊断题、AI评价案例与横纵分析法。 / First full ZPD-guided bilingual lesson in logic, with adaptive scaffolding, three closed diagnostic questions, an AI-evaluation case and cross-axis analysis.
+- `lesson.html?lesson=logic-foundations` — 首个完整引导式双语讲义：采用最近发展区、渐进提示、三道客观题和书面推理说明；选择题得分不会自动判定掌握。 / First complete ZPD-guided bilingual lesson, with graduated hints, three objective questions and written reasoning; multiple-choice scores do not automatically establish mastery.
+- `quality.html` — 课程质量审查：公开32门学科的成熟度、验收标准、已完成优化和下一阶段建设顺序。 / Curriculum quality review: maturity, acceptance criteria, delivered improvements and next development sequence.
 - `data/learning-design.json` — 32门学科共用的教学设计协议：最近发展区、难度校准、问题阶梯、横纵研究方法与课程质量门槛。 / Shared pedagogical protocol for all 32 disciplines.
 - `research.html` — 个人研究室：本地保存研究问题、假设、证据、反例、修订判断和原创作品；支持 JSON 备份与导入。 / A local-first research notebook with JSON export and import.
 
