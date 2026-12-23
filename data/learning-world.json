@@ -1,11 +1,13 @@
 {
-  "version": "2.2",
-  "updated": "2026-12-18",
+  "version": "2.3",
+  "updated": "2026-12-23",
   "principle": "以问题驱动的终身学习世界：学科结构、连续课程、真实案例、原始证据、独立推理与原创作品彼此连接。",
   "principleEn": "A lifelong learning world driven by questions, connecting disciplinary structures, continuous courses, real cases, primary evidence, independent reasoning and original work.",
   "learningModel": {
-    "zh": "每条学科路径按四个阶段推进：基础语言 → 核心理论 → 现实应用 → 研究与创造。阶段不是考试等级，而是知识深度与独立性的递进。",
-    "en": "Each discipline follows four stages: foundations → core theories → real-world applications → research and creation. These are not exam levels, but a progression in depth and independence."
+    "zh": "每条学科路径按四个阶段推进：基础语言 → 核心理论 → 现实应用 → 研究与创造。阶段不是考试等级，而是知识深度与独立性的递进。教学采用最近发展区导向：先诊断独立能力，再提供恰好够用的提示、案例和共同推理，逐步撤除支架，最后检验能否迁移。",
+    "en": "Each discipline follows four stages: foundations → core theories → real-world applications → research and creation. These are not exam levels, but a progression in depth and independence. Teaching is guided by the zone of proximal development: diagnose independent capability, provide just-enough prompts, cases and collaborative reasoning, gradually fade support, then test transfer.",
+    "zpd": "以独立完成、提示后完成、仍无法完成三种表现校准下一步任务；正确答案还需通过解释、反例或迁移验证。ZPD不是固定能力标签。",
+    "zpdEn": "Calibrate the next task using three forms of performance: independent success, success with prompts, and not-yet-reachable tasks. Correct answers must also be checked through explanation, counterexamples or transfer. ZPD is not a fixed ability label."
   },
   "pillars": [
     {
@@ -3981,5 +3983,17 @@
       "reading": "Book: Laban, The Mastery of Movement; research: Journal of Dance Medicine & Science."
     }
   ],
-  "qualityNote": "Rebuilt all discipline topic sequences from explicit bilingual topic maps after identifying misaligned language fields. Each of 32 tracks now has four coherent stages and 12 bilingual units, plus separate guiding/research questions, method guidance and named reading anchors."
+  "qualityNote": "Version 2.3 adds a ZPD-guided teaching protocol, adaptive difficulty rules, cross-axis research method and the first complete interactive bilingual pilot lesson in logic. The remaining 383 learning units remain curriculum outlines until developed into full lessons.",
+  "pedagogy": {
+    "designFile": "data/learning-design.json",
+    "pilotLesson": "lesson.html?lesson=logic-foundations",
+    "rule": "先诊断 → 找到最近一步 → 提供可撤除支架 → 独立解释 → 迁移与重新校准。",
+    "ruleEn": "Diagnose → identify the next reachable step → provide removable support → explain independently → transfer and recalibrate.",
+    "assessment": "每个完整讲义以三个具体、可判定的问题检验核心原理。测验用于诊断概念误解，不代替解释和迁移。",
+    "assessmentEn": "Each complete lesson uses three concrete, answerable questions to test core principles. The quiz diagnoses misconceptions; it does not replace explanation and transfer."
+  },
+  "crossAxisMethod": {
+    "zh": "每门学科都加入横纵分析：纵向追踪起源、关键转折、理论演化、失败与路径依赖；横向比较同一时期或同一层级的理论、方法、模型、案例或学派；最后交叉两轴，解释今天的差异如何形成，并提出未来路径与可验证信号。",
+    "en": "Every discipline uses cross-axis analysis: vertically trace origins, turning points, theoretical evolution, failures and path dependencies; horizontally compare theories, methods, models, cases or schools at the same time or analytical level; then intersect the axes to explain how today's differences formed and identify future paths and testable signals."
+  }
 }
