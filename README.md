@@ -7,6 +7,8 @@
 ## 体验入口 / Start here
 
 - `world.html` — 系统课程与学科地图：六大知识领域、32条学科路径、128个课程阶段、384个双语学习单元。每条路径包含核心问题、研究问题、学习方法和教材/课程锚点。 / A bilingual curriculum with six domains, 32 pathways, 128 stages and 384 learning units.
+- `lesson.html?lesson=logic-foundations` — 首个完整引导式双语讲义：以逻辑学为样板，采用维果茨基最近发展区、动态支架、三道客观诊断题、AI评价案例与横纵分析法。 / First full ZPD-guided bilingual lesson in logic, with adaptive scaffolding, three closed diagnostic questions, an AI-evaluation case and cross-axis analysis.
+- `data/learning-design.json` — 32门学科共用的教学设计协议：最近发展区、难度校准、问题阶梯、横纵研究方法与课程质量门槛。 / Shared pedagogical protocol for all 32 disciplines.
 - `research.html` — 个人研究室：本地保存研究问题、假设、证据、反例、修订判断和原创作品；支持 JSON 备份与导入。 / A local-first research notebook with JSON export and import.
 
 - `explore.html` — 多层级探索地图：领域 → 主题 → 核心问题 → 机制与证据；包含 90 个探索节点、面包屑、树形导航、站内搜索和跨层级跳转。 / Multi-level atlas: fields → topics → questions → mechanisms and evidence, with 90 nodes, breadcrumbs, tree navigation, search and cross-level links.
