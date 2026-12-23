@@ -1,0 +1,285 @@
+{
+  "id": "logic-foundations",
+  "disciplineId": "logic",
+  "unitId": "concepts-definitions-propositions",
+  "version": "1.0",
+  "title": "论证的骨架：前提、结论、有效性与可靠性",
+  "titleEn": "The Skeleton of an Argument: Premises, Conclusions, Validity and Soundness",
+  "subtitle": "先学会判断一个推理是否站得住，再判断它说的事实是否真实。",
+  "subtitleEn": "First test whether an inference holds together; then test whether its premises are true.",
+  "purpose": "建立一套可迁移的判断工具：不被流畅表达、权威语气或AI生成的完整答案迷惑，能够拆出前提、结论，检查推理结构和事实依据。",
+  "purposeEn": "Build a transferable evaluation tool: do not be swayed by fluent language, authoritative tone or polished AI output. Identify premises and conclusions, then test inferential structure and factual support.",
+  "objectives": [
+    [
+      "识别论证中的前提与结论",
+      "Identify premises and conclusions in an argument"
+    ],
+    [
+      "区分有效性、可靠性与说服力",
+      "Distinguish validity, soundness and persuasiveness"
+    ],
+    [
+      "用反例检验一个推理结构",
+      "Test an inference pattern with a counterexample"
+    ],
+    [
+      "把逻辑检查迁移到AI输出和现实决策",
+      "Transfer logical evaluation to AI outputs and real decisions"
+    ]
+  ],
+  "prerequisites": {
+    "zh": [
+      "理解一句陈述可以表达一个可判断真假的主张",
+      "能识别“因为、所以、如果、那么”等连接词"
+    ],
+    "en": [
+      "Understand that a statement expresses a claim that can be true or false",
+      "Recognise connectors such as because, therefore, if and then"
+    ]
+  },
+  "zpd": {
+    "startingPoint": "你可能已经能凭直觉判断一段话是否有道理，但还不一定能指出问题究竟出在推理结构、事实前提，还是表达方式。",
+    "startingPointEn": "You may already sense whether an argument sounds reasonable, but may not yet be able to locate whether the weakness lies in its structure, factual premises or presentation.",
+    "target": "在没有提示的情况下，能把一段话拆成前提和结论，判断演绎结构是否有效，并独立核查前提是否真实。",
+    "targetEn": "Without prompts, identify premises and conclusions, judge whether a deductive structure is valid and independently check whether its premises are true.",
+    "supports": [
+      {
+        "level": "L0 · 直觉入口 / Intuitive entry",
+        "zh": "先问：说话者给了哪些理由？希望你接受什么结论？",
+        "en": "Ask first: What reasons are offered, and what conclusion are you being asked to accept?"
+      },
+      {
+        "level": "L1 · 标注结构 / Map the structure",
+        "zh": "用P1、P2标记前提，用C标记结论；暂时不判断真假。",
+        "en": "Mark premises as P1 and P2, and the conclusion as C. Do not judge truth yet."
+      },
+      {
+        "level": "L2 · 检验结构 / Test the form",
+        "zh": "假设所有前提都是真的，结论有没有可能仍然是假的？若能构造这种情形，结构就无效。",
+        "en": "Assume all premises are true. Could the conclusion still be false? If you can construct such a case, the form is invalid."
+      },
+      {
+        "level": "L3 · 检验事实 / Test the premises",
+        "zh": "只有结构有效还不够；继续核查每个前提是否有可靠证据支持。",
+        "en": "Valid structure is not enough; check whether every premise is supported by reliable evidence."
+      },
+      {
+        "level": "L4 · 独立迁移 / Independent transfer",
+        "zh": "换成AI能力评估、健康信息或商业决策，独立拆解论证并找出反例。",
+        "en": "Transfer the method to AI capability claims, health information or business decisions; reconstruct the argument and find a counterexample independently."
+      }
+    ],
+    "adaptive": {
+      "all": "3/3正确：进入L4迁移任务，下一课减少提示，加入多前提论证和隐含假设。",
+      "two": "2/3正确：保持当前难度，只针对错误概念补一个反例，再完成一次独立解释。",
+      "low": "0–1/3正确：回到L0–L2，用具体生活例子重新搭建“前提—结构—事实”三步。"
+    }
+  },
+  "lecture": [
+    {
+      "heading": "1. 论证不是一段听起来很有道理的话",
+      "headingEn": "1. An argument is not merely something that sounds reasonable",
+      "body": "在逻辑学中，论证（argument）由一个或多个前提（premises）和一个结论（conclusion）组成。前提是说话者拿来支持结论的理由；结论是希望你据此接受的主张。识别论证，第一步不是问“我同不同意”，而是问“哪些句子在提供理由，哪一句是被支持的结论”。",
+      "bodyEn": "In logic, an argument consists of one or more premises and a conclusion. Premises are offered as reasons; the conclusion is the claim those reasons are meant to support. The first question is not 'Do I agree?' but 'Which statements provide reasons, and which claim is being supported?'"
+    },
+    {
+      "heading": "2. 有效性：只检查推理结构",
+      "headingEn": "2. Validity: examine the inferential structure",
+      "body": "一个演绎论证有效，当且仅当：不可能出现“所有前提都真、结论却假”的情况。有效性不等于前提真实，也不等于结论碰巧为真。它只回答：如果前提都真，结论是否必然跟着成立？",
+      "bodyEn": "A deductive argument is valid if and only if there is no possible case in which all premises are true and the conclusion is false. Validity does not mean that the premises are true or that the conclusion merely happens to be true. It asks whether the conclusion must follow if the premises are true."
+    },
+    {
+      "heading": "3. 可靠性：有效结构 + 真实前提",
+      "headingEn": "3. Soundness: valid form plus true premises",
+      "body": "可靠（sound）的演绎论证必须同时满足两个条件：结构有效，且所有前提事实上为真。因此，可靠论证一定有效；有效论证却不一定可靠。检查顺序应当是：先看结构，再核实前提。",
+      "bodyEn": "A sound deductive argument must satisfy two conditions: its form is valid and all its premises are actually true. Therefore, every sound argument is valid, but not every valid argument is sound. Check the form first, then verify the premises."
+    },
+    {
+      "heading": "4. 说服力不是逻辑有效性的同义词",
+      "headingEn": "4. Persuasiveness is not the same as logical validity",
+      "body": "语气自信、故事生动、数据很多、专家背书，都可能让表达更有说服力，但这些特征本身不能证明推理有效或前提真实。说服力涉及受众如何被影响；逻辑有效性涉及前提与结论之间的关系。两者必须分开评价。",
+      "bodyEn": "Confidence, vivid stories, abundant numbers and expert endorsements can make a message persuasive. None of these features alone proves that its reasoning is valid or its premises true. Persuasiveness concerns how an audience is influenced; validity concerns the relation between premises and conclusion."
+    }
+  ],
+  "examples": [
+    {
+      "title": "例子A：有效且可靠",
+      "titleEn": "Example A: Valid and sound",
+      "argument": [
+        "所有正方形都有四条边。",
+        "图形甲是正方形。",
+        "因此，图形甲有四条边。"
+      ],
+      "argumentEn": [
+        "All squares have four sides.",
+        "Figure A is a square.",
+        "Therefore, Figure A has four sides."
+      ],
+      "analysis": "若前两句为真，结论不可能为假；而两个前提也都为真，所以它既有效，也可靠。",
+      "analysisEn": "If the first two statements are true, the conclusion cannot be false. Both premises are also true, so the argument is valid and sound."
+    },
+    {
+      "title": "例子B：有效但不可靠",
+      "titleEn": "Example B: Valid but unsound",
+      "argument": [
+        "所有会飞的动物都是鸟。",
+        "蝙蝠会飞。",
+        "因此，蝙蝠是鸟。"
+      ],
+      "argumentEn": [
+        "All animals that fly are birds.",
+        "Bats can fly.",
+        "Therefore, bats are birds."
+      ],
+      "analysis": "结构形式可以保证前提为真时结论为真，但第一个前提是假的，因此论证不可靠。结论也为假。",
+      "analysisEn": "The form guarantees the conclusion if the premises are true, but the first premise is false. The argument is therefore unsound; its conclusion is also false."
+    },
+    {
+      "title": "例子C：无效——肯定后件",
+      "titleEn": "Example C: Invalid — affirming the consequent",
+      "argument": [
+        "如果下雨，路面会湿。",
+        "路面湿了。",
+        "因此，下雨了。"
+      ],
+      "argumentEn": [
+        "If it rains, the pavement gets wet.",
+        "The pavement is wet.",
+        "Therefore, it rained."
+      ],
+      "analysis": "路面湿还可能因为洒水车、清洗或喷灌。前提可以同时为真，结论仍为假，所以结构无效。",
+      "analysisEn": "The pavement could also be wet because of a sprinkler, a street cleaner or irrigation. The premises could be true while the conclusion is false, so the form is invalid."
+    }
+  ],
+  "caseStudy": {
+    "title": "案例：AI给出的答案为什么“看起来完成了”，却仍然不合格？",
+    "titleEn": "Case: Why can an AI answer look finished and still be inadequate?",
+    "situation": "假设你让AI为一个陌生行业设计一份研究报告。它给出了完整目录、精美图表和流畅结论。你感觉它不够好，却说不清差距。先不要让AI重写，先建立评价标准。",
+    "situationEn": "Imagine asking AI to design a research report on an unfamiliar industry. It returns a complete outline, polished charts and fluent conclusions. You sense it is inadequate but cannot explain why. Before asking for a rewrite, establish evaluation criteria.",
+    "criteria": [
+      "研究问题是否清晰且可回答？",
+      "关键事实是否有可追溯的一手来源？",
+      "比较对象是否使用统一口径？",
+      "事实、推断和观点是否区分？",
+      "结论是否由证据支持，并交代不确定性？"
+    ],
+    "criteriaEn": [
+      "Is the research question clear and answerable?",
+      "Are key facts traceable to primary sources?",
+      "Are comparisons made on consistent dimensions?",
+      "Are facts, inferences and opinions distinguished?",
+      "Do conclusions follow from evidence and disclose uncertainty?"
+    ],
+    "insight": "你缺少的可能不是“更会提需求”，而是领域知识与评价标准。一个人能提出什么问题，受其已有概念和区分能力影响。学习一门学科，必须同时学习如何判断该领域的成果好在哪里、差在哪里。",
+    "insightEn": "What is missing may not be a better prompt, but domain knowledge and evaluation criteria. The questions one can ask depend partly on the concepts and distinctions one already possesses. Learning a discipline includes learning how to judge the quality of its work."
+  },
+  "crossAxis": {
+    "vertical": "纵向看逻辑研究如何从古典三段论，发展到命题逻辑、谓词逻辑、数学逻辑与计算逻辑；追踪每次扩展解决了什么表达或证明问题，又留下了什么边界。",
+    "verticalEn": "Vertically trace logic from classical syllogisms to propositional logic, predicate logic, mathematical logic and computational logic. Ask what expressive or proof problem each development solved and what limits remained.",
+    "horizontal": "横向比较演绎、归纳、溯因与统计推断：它们分别回答什么问题？需要什么证据？结论有多强？在哪些情境中容易出错？",
+    "horizontalEn": "Horizontally compare deduction, induction, abduction and statistical inference: What question does each answer? What evidence does it require? How strong is its conclusion? Where can it fail?",
+    "intersection": "交叉判断：为什么现代AI评估不能只靠演绎逻辑？哪些判断需要统计证据、因果识别或最佳解释推断？这说明逻辑是推理工具箱中的基础部分，而不是全部。",
+    "intersectionEn": "At the intersection: Why can modern AI evaluation not rely on deduction alone? Which judgements require statistical evidence, causal identification or inference to the best explanation? Logic is foundational to the reasoning toolkit, but it is not the whole toolkit."
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "prompt": "下面论证的结构和性质是什么？",
+      "promptEn": "What is the structure and status of this argument?",
+      "stem": [
+        "所有正方形都有四条边。",
+        "图形甲是正方形。",
+        "因此，图形甲有四条边。"
+      ],
+      "stemEn": [
+        "All squares have four sides.",
+        "Figure A is a square.",
+        "Therefore, Figure A has four sides."
+      ],
+      "options": [
+        "结构有效，且前提真实，因此可靠。",
+        "结构有效，但前提为假，因此不可靠。",
+        "结构无效，因为结论只是重复前提。"
+      ],
+      "optionsEn": [
+        "The form is valid and the premises are true, so it is sound.",
+        "The form is valid but a premise is false, so it is unsound.",
+        "The form is invalid because the conclusion repeats a premise."
+      ],
+      "answer": 0,
+      "explain": "两个前提为真时，结论不可能为假；而两个前提也为真，所以既有效又可靠。",
+      "explainEn": "If both premises are true, the conclusion cannot be false; both premises are true, so the argument is valid and sound.",
+      "target": "有效性与可靠性的关系"
+    },
+    {
+      "id": "q2",
+      "prompt": "“如果下雨，路面会湿；路面湿了；所以一定下雨了。”最准确的问题是什么？",
+      "promptEn": "'If it rains, the pavement gets wet; the pavement is wet; therefore it rained.' What is the precise flaw?",
+      "stem": [],
+      "stemEn": [],
+      "options": [
+        "前提数量不够多。",
+        "肯定后件：忽略了其他也能使路面变湿的原因。",
+        "结论一定为假。"
+      ],
+      "optionsEn": [
+        "There are not enough premises.",
+        "Affirming the consequent: other causes of a wet pavement are ignored.",
+        "The conclusion must be false."
+      ],
+      "answer": 1,
+      "explain": "路面湿可能由洒水、清洗等原因造成。关键不是结论一定假，而是前提不能保证结论。",
+      "explainEn": "The pavement may be wet because of sprinklers or cleaning. The point is not that the conclusion must be false, but that the premises do not guarantee it.",
+      "target": "反例检验与无效推理"
+    },
+    {
+      "id": "q3",
+      "prompt": "一个AI报告结论流畅、引用了三篇文章，但其中两篇无法找到原文，比较数据口径也不一致。你应首先判断什么？",
+      "promptEn": "An AI report is fluent and cites three articles, but two cannot be located and its comparison metrics are inconsistent. What should you judge first?",
+      "stem": [],
+      "stemEn": [],
+      "options": [
+        "表达流畅，所以结论可信。",
+        "报告结构完整，所以论证可靠。",
+        "证据可追溯性和比较口径不足，暂不能接受结论。"
+      ],
+      "optionsEn": [
+        "The fluent writing makes the conclusion trustworthy.",
+        "The complete structure makes the argument sound.",
+        "Traceability and comparison criteria are inadequate, so the conclusion cannot yet be accepted."
+      ],
+      "answer": 2,
+      "explain": "流畅和完整属于呈现质量，不等于证据质量。先核查来源、口径和推理链，再评价结论。",
+      "explainEn": "Fluency and completeness concern presentation, not evidence quality. Check sources, comparison criteria and reasoning before evaluating the conclusion.",
+      "target": "逻辑评价迁移到AI研究"
+    }
+  ],
+  "challenge": {
+    "zh": "进阶迁移：把“这款AI模型在公开基准上排名第一，所以它最适合我们的真实业务”拆成至少两个前提和一个结论。指出至少一个隐藏假设，并选出一项你需要的额外证据（例如任务分布、错误成本、延迟、数据安全或总成本）。",
+    "en": "Transfer challenge: Decompose 'This AI model ranks first on a public benchmark, so it is the best fit for our real business' into at least two premises and one conclusion. Identify one hidden assumption and select one additional piece of evidence you would need (e.g. task distribution, error costs, latency, data security or total cost).",
+    "success": "能区分基准成绩与真实任务表现，并指出至少一个隐藏假设和对应证据。",
+    "successEn": "Distinguish benchmark performance from real-task performance, and identify at least one hidden assumption and the evidence needed to test it."
+  },
+  "sources": [
+    {
+      "title": "Argument and Argumentation",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/argument/"
+    },
+    {
+      "title": "Validity and Soundness",
+      "author": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/val-snd/"
+    },
+    {
+      "title": "Fundamental Methods of Logic",
+      "author": "Matthew Knachel · Open Textbook Library",
+      "url": "https://open.umn.edu/opentextbooks/01/textbooks/fundamental-methods-of-logic"
+    },
+    {
+      "title": "The Zone of Proximal Development and Its Implications for Learning and Teaching",
+      "author": "Gordon Wells · Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/abs/dialogic-inquiry/zone-of-proximal-development-and-its-implications-for-learning-and-teaching/EC2BDF2CDE813870D9545362734315EB"
+    }
+  ]
+}
