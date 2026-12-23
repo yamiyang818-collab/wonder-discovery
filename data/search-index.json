@@ -1,5 +1,10 @@
 [
   {
+    "title": "首个引导式双语课程：逻辑与批判性思维 / Guided Logic Lesson",
+    "path": "lesson.html?lesson=logic-foundations",
+    "keywords": "最近发展区 ZPD 维果茨基 逻辑 有效性 可靠性 前提 结论 反例 AI评价 横纵分析 双语讲义 认知支架 critical thinking validity soundness premise conclusion counterexample"
+  },
+  {
     "title": "系统课程与学科地图 / Learning World",
     "path": "world.html",
     "keywords": "学科地图 系统课程 学习世界 终身学习 数学 物理 化学 生物 地球科学 海洋科学 AI 计算机 机器人 半导体 能源 经济学 金融 心理学 社会学 历史 哲学 逻辑 艺术 音乐 建筑 文学 舞蹈 curriculum syllabus discipline learning world lifelong learning"
