@@ -4259,23 +4259,18 @@
     "findings": [
       {
         "severity": "critical",
-        "zh": "原32门课程均显示4阶段、12单元，但多个单元说明和阶段目标使用相同通用模板，不能视为32门学科的专业讲义。",
-        "en": "All 32 pathways showed four stages and 12 units, but multiple unit descriptions and stage goals reused generic templates; they cannot be treated as specialist lectures."
+        "zh": "除首批五门认知基础学科外，其余27门的部分阶段目标和通用单元说明仍未完成专业化改写；目前仍是框架，不能作为正式讲义。",
+        "en": "Outside the first five cognitive-foundation disciplines, some stage goals and generic unit descriptions in the remaining 27 disciplines still require specialist rewriting; these remain frameworks, not publishable lessons."
       },
       {
         "severity": "critical",
-        "zh": "目前只有逻辑学存在一份完整双语讲义；其余31门仍是课程框架，不能宣传为已完成课程。",
-        "en": "Only logic currently has a complete bilingual pilot lesson; the other 31 remain curriculum frameworks and must not be presented as completed courses."
+        "zh": "目前只有逻辑学完成1份完整双语试点讲义；另外31门尚无完整讲义。即使第一批五门的纲要已优化，也不代表课程已完成。",
+        "en": "Only one complete bilingual pilot lesson in logic is available; the other 31 disciplines have no complete lessons yet. Improved outlines in the first five do not mean those courses are complete."
       },
       {
         "severity": "high",
-        "zh": "课程地图的页面描述仍遗留“六大领域”，与五批次架构不一致。",
-        "en": "The curriculum map's metadata still referred to six domains, inconsistent with the five-batch architecture."
-      },
-      {
-        "severity": "high",
-        "zh": "首批五门学科此前也使用通用阶段目标与单元说明，学习路径缺少专业针对性。",
-        "en": "The five foundational disciplines also used generic stage goals and unit descriptions, weakening disciplinary specificity."
+        "zh": "首批五门的课程框架已针对学科对象、理论、案例和研究方法改写，但仍需逐门补齐原始研究、示范推导、完整测验反馈与原创作品。",
+        "en": "The first five frameworks now reflect discipline-specific objects, theories, cases and methods, but still need primary research, worked derivations, complete assessment feedback and original projects."
       }
     ],
     "improvements": [
@@ -4299,6 +4294,21 @@
       "totalDisciplines": 32,
       "firstBatchDisciplines": 5,
       "firstBatchTailored": 5
-    }
+    },
+    "resolvedFindings": [
+      {
+        "zh": "页面元数据、筛选按钮和领域标题已从旧六领域架构统一为五批次。",
+        "en": "Page metadata, filter buttons and headings have been aligned from the former six-domain model to the five-batch architecture."
+      },
+      {
+        "zh": "课程卡片与详情页现已明确区分课程框架和完整讲义覆盖率。",
+        "en": "Pathway cards and detail pages now distinguish curriculum frameworks from complete-lesson coverage."
+      },
+      {
+        "zh": "首批五门学科的四阶段目标及七类单元说明已完成针对性重写。",
+        "en": "All four stage goals and seven unit-description types have been tailored for the first five disciplines."
+      }
+    ],
+    "remainingDisciplinesNeedingTailoring": 27
   }
 }
