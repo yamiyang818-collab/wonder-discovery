@@ -60,6 +60,19 @@
 
 网站当前支持公开阅读、页面链接分享和可复制的探索邀请卡；尚未接入用户账号、评论区或自动投稿系统。任何后续社区功能都应先明确隐私、审核、署名、授权和内容管理规则。 / The site currently supports public reading, page sharing and a copyable exploration invitation. User accounts, comments and automated submissions are not yet connected. Any future community features must first define privacy, moderation, attribution, licensing and content-management rules.
 
+## V5 工程基础 / V5 Engineering Foundation
+
+- `CLAUDE.md` — Claude Code 项目级工作规范、质量门槛与安全约束。 / Repository-level instructions for Claude Code.
+- `docs/engineering-audit-v5.md` — 当前仓库的证据化审计、已验证能力、缺口和交付顺序。 / Evidence-based engineering audit and roadmap.
+- `docs/architecture-v5.md` — 当前静态架构与目标架构，明确哪些能力尚未实现。 / Current and target architecture, with unimplemented capabilities called out.
+- `docs/product-requirements-v5.md` — 产品定位、用户旅程、范围边界与成功指标。 / Product requirements, journeys, scope and success measures.
+- `docs/curriculum-standard-v5.md` — 完整双语课程的出版标准与教学评价规范。 / Bilingual curriculum publication and assessment standard.
+- `docs/acceptance-tests-v5.md` — 自动化、浏览器、隐私和发布验收清单。 / Automated, browser, privacy and release acceptance tests.
+- `scripts/validate-site.mjs` — 无第三方依赖的静态站点与课程数据校验。 / Dependency-free static-site and curriculum validator.
+- `.github/workflows/validate-site.yml` — 在主分支、V5分支和PR上执行质量检查。 / CI quality gate for main, V5 branches and PRs.
+
+本次 V5 工程基础已合并并部署。它建立审计、规范和自动化校验，不代表32门完整课程或AI后端已经完成。 / The V5 engineering foundation is merged and deployed. It establishes audits, standards and automated validation; it does not mean all 32 full courses or an AI backend are complete.
+
 ## 本地预览与部署 / Local preview and deployment
 
 直接通过浏览器访问GitHub Pages发布地址即可使用。若在本地文件模式打开，部分浏览器可能限制JSON读取；建议通过本地静态服务器预览。 / Visit the published GitHub Pages address to use the site. When opening files directly from disk, some browsers may restrict JSON loading; a local static server is recommended for preview.
