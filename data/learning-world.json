@@ -345,7 +345,13 @@
           ]
         }
       ],
-      "reading": "Book: Halliday, Resnick & Walker, Fundamentals of Physics; MIT OCW 8.01 Classical Mechanics."
+      "reading": "Book: Halliday, Resnick & Walker, Fundamentals of Physics; MIT OCW 8.01 Classical Mechanics.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "chemistry",
@@ -466,7 +472,13 @@
           ]
         }
       ],
-      "reading": "Book: Atkins' Physical Chemistry; OpenStax Chemistry 2e."
+      "reading": "Book: Atkins' Physical Chemistry; OpenStax Chemistry 2e.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "biology",
@@ -587,7 +599,13 @@
           ]
         }
       ],
-      "reading": "Book: Campbell Biology; HHMI BioInteractive investigations."
+      "reading": "Book: Campbell Biology; HHMI BioInteractive investigations.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "earth-ocean",
@@ -708,7 +726,13 @@
           ]
         }
       ],
-      "reading": "Book: Tarbuck et al., Earth: An Introduction to Physical Geology; NOAA Ocean Exploration."
+      "reading": "Book: Tarbuck et al., Earth: An Introduction to Physical Geology; NOAA Ocean Exploration.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "ecology",
@@ -829,7 +853,13 @@
           ]
         }
       ],
-      "reading": "Book: Begon, Townsend & Harper, Ecology; IPCC assessment reports."
+      "reading": "Book: Begon, Townsend & Harper, Ecology; IPCC assessment reports.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "computer-science",
@@ -950,7 +980,13 @@
           ]
         }
       ],
-      "reading": "Book: CLRS, Introduction to Algorithms; MIT OCW 6.006."
+      "reading": "Book: CLRS, Introduction to Algorithms; MIT OCW 6.006.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "ai",
@@ -1071,7 +1107,13 @@
           ]
         }
       ],
-      "reading": "Book: Goodfellow et al., Deep Learning; Stanford CS229; OECD AI policy resources."
+      "reading": "Book: Goodfellow et al., Deep Learning; Stanford CS229; OECD AI policy resources.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "robotics",
@@ -1192,7 +1234,13 @@
           ]
         }
       ],
-      "reading": "Book: Siciliano et al., Robotics: Modelling, Planning and Control; MIT 2.12 Introduction to Robotics."
+      "reading": "Book: Siciliano et al., Robotics: Modelling, Planning and Control; MIT 2.12 Introduction to Robotics.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "semiconductors",
@@ -1313,7 +1361,13 @@
           ]
         }
       ],
-      "reading": "Book: Sze & Ng, Physics of Semiconductor Devices; online: ASML lithography explainers and imec research."
+      "reading": "Book: Sze & Ng, Physics of Semiconductor Devices; online: ASML lithography explainers and imec research.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "energy",
@@ -1434,7 +1488,13 @@
           ]
         }
       ],
-      "reading": "Book: Smil, Energy and Civilization; IEA World Energy Outlook and Energy Technology Perspectives."
+      "reading": "Book: Smil, Energy and Civilization; IEA World Energy Outlook and Energy Technology Perspectives.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "engineering",
@@ -1555,7 +1615,13 @@
           ]
         }
       ],
-      "reading": "Book: INCOSE Systems Engineering Handbook; NASA Systems Engineering Handbook."
+      "reading": "Book: INCOSE Systems Engineering Handbook; NASA Systems Engineering Handbook.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "microeconomics",
@@ -1676,7 +1742,13 @@
           ]
         }
       ],
-      "reading": "Book: Varian, Intermediate Microeconomics; CORE Econ The Economy."
+      "reading": "Book: Varian, Intermediate Microeconomics; CORE Econ The Economy.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "macroeconomics",
@@ -1797,7 +1869,13 @@
           ]
         }
       ],
-      "reading": "Book: Mankiw, Macroeconomics; IMF and OECD statistical databases."
+      "reading": "Book: Mankiw, Macroeconomics; IMF and OECD statistical databases.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "industry",
@@ -1918,7 +1996,13 @@
           ]
         }
       ],
-      "reading": "Book: Tirole, The Theory of Industrial Organization; OECD competition policy resources."
+      "reading": "Book: Tirole, The Theory of Industrial Organization; OECD competition policy resources.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "finance",
@@ -2039,7 +2123,13 @@
           ]
         }
       ],
-      "reading": "Book: Berk & DeMarzo, Corporate Finance; CFA Institute investment foundations."
+      "reading": "Book: Berk & DeMarzo, Corporate Finance; CFA Institute investment foundations.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "strategy",
@@ -2160,7 +2250,13 @@
           ]
         }
       ],
-      "reading": "Book: Rumelt, Good Strategy/Bad Strategy; Christensen, The Innovator's Dilemma."
+      "reading": "Book: Rumelt, Good Strategy/Bad Strategy; Christensen, The Innovator's Dilemma.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "cognitive-science",
@@ -2535,7 +2631,13 @@
           ]
         }
       ],
-      "reading": "Book: Giddens, Sociology; Haviland et al., Cultural Anthropology."
+      "reading": "Book: Giddens, Sociology; Haviland et al., Cultural Anthropology.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "history",
@@ -2656,7 +2758,13 @@
           ]
         }
       ],
-      "reading": "Book: McNeill & McNeill, The Human Web; E.H. Carr, What Is History?."
+      "reading": "Book: McNeill & McNeill, The Human Web; E.H. Carr, What Is History?.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "politics",
@@ -2777,7 +2885,13 @@
           ]
         }
       ],
-      "reading": "Book: Acemoglu & Robinson, Why Nations Fail; OECD policy evaluation resources."
+      "reading": "Book: Acemoglu & Robinson, Why Nations Fail; OECD policy evaluation resources.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "logic",
@@ -3025,7 +3139,13 @@
           ]
         }
       ],
-      "reading": "Book: Audi, Epistemology; Stanford Encyclopedia of Philosophy: Epistemology."
+      "reading": "Book: Audi, Epistemology; Stanford Encyclopedia of Philosophy: Epistemology.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "ethics",
@@ -3146,7 +3266,13 @@
           ]
         }
       ],
-      "reading": "Book: Sandel, Justice; Stanford Encyclopedia of Philosophy: Ethics of AI."
+      "reading": "Book: Sandel, Justice; Stanford Encyclopedia of Philosophy: Ethics of AI.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "science-philosophy",
@@ -3394,7 +3520,13 @@
           ]
         }
       ],
-      "reading": "Book: Wolff, An Introduction to Political Philosophy; Stanford Encyclopedia of Philosophy."
+      "reading": "Book: Wolff, An Introduction to Political Philosophy; Stanford Encyclopedia of Philosophy.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "music",
@@ -3515,7 +3647,13 @@
           ]
         }
       ],
-      "reading": "Book: Cook, Music: A Very Short Introduction; Open Yale Courses Listening to Music."
+      "reading": "Book: Cook, Music: A Very Short Introduction; Open Yale Courses Listening to Music.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "visual-arts",
@@ -3636,7 +3774,13 @@
           ]
         }
       ],
-      "reading": "Book: Gombrich, The Story of Art; Smarthistory open art history."
+      "reading": "Book: Gombrich, The Story of Art; Smarthistory open art history.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "architecture",
@@ -3757,7 +3901,13 @@
           ]
         }
       ],
-      "reading": "Book: Ching, Architecture: Form, Space, and Order; MIT OpenCourseWare architecture lectures."
+      "reading": "Book: Ching, Architecture: Form, Space, and Order; MIT OpenCourseWare architecture lectures.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "literature",
@@ -3878,7 +4028,13 @@
           ]
         }
       ],
-      "reading": "Book: Culler, Literary Theory: A Very Short Introduction; Project Gutenberg public-domain texts."
+      "reading": "Book: Culler, Literary Theory: A Very Short Introduction; Project Gutenberg public-domain texts.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     },
     {
       "id": "movement",
@@ -3999,7 +4155,13 @@
           ]
         }
       ],
-      "reading": "Book: Laban, The Mastery of Movement; research: Journal of Dance Medicine & Science."
+      "reading": "Book: Laban, The Mastery of Movement; research: Journal of Dance Medicine & Science.",
+      "contentMaturity": {
+        "status": "framework",
+        "completeLessons": 0,
+        "totalUnits": 12,
+        "reviewedOn": "2026-12-23"
+      }
     }
   ],
   "qualityNote": "Version 2.3 adds a ZPD-guided teaching protocol, adaptive difficulty rules, cross-axis research method and the first complete interactive bilingual pilot lesson in logic. The remaining 383 learning units remain curriculum outlines until developed into full lessons.",
