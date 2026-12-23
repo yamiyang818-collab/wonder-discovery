@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "title": "最近发展区驱动的课程设计 / ZPD-Guided Learning Design",
   "principle": "课程不以堆积信息为目标，而以把学习者当前独立能力推进到下一个可独立完成的水平为目标。先诊断，再搭桥，再撤架，最后迁移。",
   "principleEn": "The goal is not to accumulate information, but to move the learner from current independent capability to the next capability they can perform independently. Diagnose, bridge, fade support, then transfer.",
@@ -144,7 +144,11 @@
       "测验题有明确答案和解释，不用开放题冒充理解检验",
       "答案正确不等于内化；要求解释、反例或迁移",
       "中英文概念一一对应，不机械逐字翻译"
-    ]
+    ],
+    "assessmentRule": {
+      "zh": "客观题用于检查概念识别，不单独作为掌握或升级依据。学习者还需写出推理过程、至少一个反例或边界条件；教练检查解释质量、提示依赖与新情境迁移后，才决定是否撤除支架。",
+      "en": "Objective questions check concept recognition and must not independently determine mastery or progression. Learners must also explain their reasoning and provide at least one counterexample or boundary condition. Coaches review explanation quality, hint dependence and transfer to a novel context before fading support."
+    }
   },
   "evidenceBase": [
     {
