@@ -27,20 +27,18 @@
       "Use a function to analyse a real problem and state its assumptions and limits."
     ]
   ],
-  "prerequisites": [
-    [
+  "prerequisites": {
+    "zh": [
       "会进行整数、分数与简单代数运算。",
-      "Perform integer, fraction and elementary algebraic operations."
-    ],
-    [
       "理解有序数对 (x,y) 与坐标平面的基本含义。",
-      "Understand ordered pairs (x,y) and the basic coordinate plane."
+      "能区分测量值、单位与变量。"
     ],
-    [
-      "能区分测量值、单位与变量。",
+    "en": [
+      "Perform integer, fraction and elementary algebraic operations.",
+      "Understand ordered pairs (x,y) and the basic coordinate plane.",
       "Distinguish measured values, units and variables."
     ]
-  ],
+  },
   "zpd": {
     "startingPoint": "你可能已经见过 y=2x+3 这样的公式，但还不一定能解释：什么是输入？为什么一个输入不能对应两个输出？公式、图像和现实系统之间是什么关系？",
     "startingPointEn": "You may have seen formulas such as y=2x+3 without yet being able to explain what counts as an input, why one input cannot have two outputs, or how formulas, graphs and real systems relate.",
@@ -237,25 +235,32 @@
     "comparison": [
       {
         "dimension": "输入与输出 / Input and output",
-        "tables": "有限列出的观测值 / Listed finite observations",
-        "formulas": "符号变量与运算规则 / Symbolic variables and rules",
-        "graphs": "连续或离散的视觉关系 / Visual relation, continuous or discrete",
-        "algorithms": "按步骤执行的映射程序 / Procedural mapping"
+        "table": "有限列出的观测值 / Listed finite observations",
+        "formula": "符号变量与运算规则 / Symbolic variables and rules",
+        "graph": "连续或离散的视觉关系 / Visual relation, continuous or discrete",
+        "algorithm": "按步骤执行的映射程序 / Procedural mapping"
       },
       {
         "dimension": "优势 / Strength",
-        "tables": "透明、可核对 / Transparent and auditable",
-        "formulas": "可推导、便于分析 / Supports derivation and analysis",
-        "graphs": "揭示趋势、极值与异常 / Reveals trends, extrema and anomalies",
-        "algorithms": "可处理复杂条件与流程 / Handles complex conditions and procedures"
+        "table": "透明、可核对 / Transparent and auditable",
+        "formula": "可推导、便于分析 / Supports derivation and analysis",
+        "graph": "揭示趋势、极值与异常 / Reveals trends, extrema and anomalies",
+        "algorithm": "可处理复杂条件与流程 / Handles complex conditions and procedures"
       },
       {
         "dimension": "局限 / Limitation",
-        "tables": "不易外推 / Weak for extrapolation",
-        "formulas": "可能隐藏假设 / May hide assumptions",
-        "graphs": "受尺度与采样影响 / Sensitive to scale and sampling",
-        "algorithms": "实现正确不等于模型真实 / Correct implementation does not prove a true model"
+        "table": "不易外推 / Weak for extrapolation",
+        "formula": "可能隐藏假设 / May hide assumptions",
+        "graph": "受尺度与采样影响 / Sensitive to scale and sampling",
+        "algorithm": "实现正确不等于模型真实 / Correct implementation does not prove a true model"
       }
+    ],
+    "comparisonHeaders": [
+      "比较维度 / Dimension",
+      "表格 / Tables",
+      "公式 / Formulas",
+      "图像 / Graphs",
+      "算法 / Algorithms"
     ]
   },
   "quiz": [
