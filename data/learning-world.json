@@ -1,5 +1,5 @@
 {
-  "version": "2.6",
+  "version": "2.7",
   "updated": "2026-12-23",
   "principle": "以问题驱动的终身学习世界：学科结构、连续课程、真实案例、原始证据、独立推理与原创作品彼此连接。",
   "principleEn": "A lifelong learning world driven by questions, connecting disciplinary structures, continuous courses, real cases, primary evidence, independent reasoning and original work.",
@@ -4285,6 +4285,14 @@
       {
         "zh": "修正页面元数据与首页课程说明，避免把384个纲要节点误称为384份完整讲义。",
         "en": "Correct page metadata and curriculum descriptions so 384 outline nodes are not mistaken for 384 complete lessons."
+      },
+      {
+        "zh": "逻辑学试点讲义新增双语渐进提示与书面推理说明；客观题得分不再自动触发掌握或升级判断。",
+        "en": "The logic pilot now includes bilingual graduated hints and written reasoning; objective quiz scores no longer trigger automatic mastery or progression."
+      },
+      {
+        "zh": "教学协议增加高校教学中心与教育研究机构的证据来源，并明确最近发展区不能被三道选择题量化。",
+        "en": "The learning protocol now cites university teaching centres and education research bodies, and clarifies that the ZPD cannot be quantified by three multiple-choice questions."
       }
     ],
     "releaseGate": {
