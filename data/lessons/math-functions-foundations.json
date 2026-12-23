@@ -1,0 +1,382 @@
+{
+  "id": "math-functions-foundations",
+  "disciplineId": "mathematics",
+  "unitId": "functions-relations-and-models",
+  "version": "1.0-draft",
+  "title": "函数：如何用数学描述变量之间的关系？",
+  "titleEn": "Functions: How Do We Describe Relationships Between Variables?",
+  "subtitle": "从输入、输出与定义域出发，理解函数为何是科学建模的基本语言。",
+  "subtitleEn": "Understand why functions are a foundational language of scientific modelling through inputs, outputs and domains.",
+  "purpose": "函数不是一条公式，而是一种明确的对应规则。掌握它，才能判断一个模型描述了什么、忽略了什么，以及能否用于预测。",
+  "purposeEn": "A function is not merely a formula; it is a precise rule of correspondence. Understanding it helps us judge what a model describes, what it omits and whether it can support prediction.",
+  "objectives": [
+    [
+      "区分关系与函数，理解每个合法输入必须对应唯一输出。",
+      "Distinguish a relation from a function and explain why each valid input must have exactly one output."
+    ],
+    [
+      "识别定义域、陪域与值域，并能说明限制来自何处。",
+      "Identify domain, codomain and range, and explain where restrictions come from."
+    ],
+    [
+      "在文字、表格、映射、公式与图像之间转换表示。",
+      "Translate among verbal, tabular, mapping, algebraic and graphical representations."
+    ],
+    [
+      "用函数模型分析真实问题，并说明模型假设与适用边界。",
+      "Use a function to analyse a real problem and state its assumptions and limits."
+    ]
+  ],
+  "prerequisites": [
+    [
+      "会进行整数、分数与简单代数运算。",
+      "Perform integer, fraction and elementary algebraic operations."
+    ],
+    [
+      "理解有序数对 (x,y) 与坐标平面的基本含义。",
+      "Understand ordered pairs (x,y) and the basic coordinate plane."
+    ],
+    [
+      "能区分测量值、单位与变量。",
+      "Distinguish measured values, units and variables."
+    ]
+  ],
+  "zpd": {
+    "startingPoint": "你可能已经见过 y=2x+3 这样的公式，但还不一定能解释：什么是输入？为什么一个输入不能对应两个输出？公式、图像和现实系统之间是什么关系？",
+    "startingPointEn": "You may have seen formulas such as y=2x+3 without yet being able to explain what counts as an input, why one input cannot have two outputs, or how formulas, graphs and real systems relate.",
+    "target": "能够独立判断一个关系是否为函数，确定简单表达式的定义域和值域，并把现实情境转写成带单位、假设和边界的函数模型。",
+    "targetEn": "Independently decide whether a relation is a function, determine domains and ranges for simple expressions, and translate a real situation into a function model with units, assumptions and limits.",
+    "supports": [
+      {
+        "level": "L0 · 直觉入口 / Intuitive entry",
+        "zh": "先问：给定一个输入，规则是否能明确给出一个且仅一个输出？",
+        "en": "Ask first: For a given input, does the rule specify one and only one output?"
+      },
+      {
+        "level": "L1 · 表示 / Represent",
+        "zh": "用有序数对、表格或箭头图列出输入与输出，暂时不急着写公式。",
+        "en": "List inputs and outputs as ordered pairs, a table or a mapping diagram before writing a formula."
+      },
+      {
+        "level": "L2 · 定义域 / Domain",
+        "zh": "检查哪些输入在数学上允许，哪些输入在现实情境中有意义。两者可能不同。",
+        "en": "Check which inputs are mathematically allowed and which are meaningful in the real context. These may differ."
+      },
+      {
+        "level": "L3 · 模型检验 / Model test",
+        "zh": "将公式预测与观测数据比较，检查残差、单位、测量范围和遗漏变量。",
+        "en": "Compare predictions with observations; inspect residuals, units, measurement range and omitted variables."
+      },
+      {
+        "level": "L4 · 独立迁移 / Independent transfer",
+        "zh": "换一个系统，独立定义变量、单位、函数规则和边界条件，并解释何时模型失效。",
+        "en": "For a new system, independently define variables, units, the function rule and boundary conditions, and explain when the model fails."
+      }
+    ],
+    "adaptive": {
+      "all": "3/3正确且能解释唯一性、定义域和模型边界：减少提示，进入函数变换与复合。",
+      "two": "2/3正确：针对函数唯一性或定义域错误补一个反例，再做一次独立判断。",
+      "low": "0–1/3正确：回到有序数对和映射图，用有限集合重建输入—输出概念。"
+    }
+  },
+  "lecture": [
+    {
+      "heading": "1. 关系是配对，函数是受约束的配对",
+      "headingEn": "1. A relation pairs values; a function is a constrained relation",
+      "body": "关系（relation）可以理解为输入集合与输出集合之间的一组对应配对。函数（function）是特殊的关系：定义域中的每一个输入，都必须对应且只对应一个输出。关键词是“每一个”和“唯一”。两个不同输入可以得到同一个输出；这仍然是函数。一个输入若对应两个不同输出，就不是函数。",
+      "bodyEn": "A relation is a set of pairings between elements of an input set and an output set. A function is a special relation: every input in its domain is assigned exactly one output. The key words are “every” and “exactly one”. Different inputs may share the same output and the relation can still be a function. But one input paired with two different outputs is not a function.",
+      "formula": "f: X → Y,   x ↦ f(x)",
+      "formulaNote": "X 是定义域，Y 是陪域；f(x) 是输入 x 对应的输出。 / X is the domain, Y the codomain, and f(x) the output assigned to x."
+    },
+    {
+      "heading": "2. 定义域、陪域与值域不能混为一谈",
+      "headingEn": "2. Domain, codomain and range are not interchangeable",
+      "body": "定义域（domain）是规则允许输入的集合。陪域（codomain）是定义时指定的目标集合。值域（range/image）是实际能够得到的输出集合，因此值域是陪域的子集。比如 f(x)=x²，若定义为 f: R→R，则定义域和值域分别是 R 与 [0,∞)，而陪域是 R。若将陪域改为 [0,∞)，函数规则并未改变，但函数作为带陪域的映射，其目标集合信息改变了。",
+      "bodyEn": "The domain is the set of permitted inputs. The codomain is the declared target set. The range (or image) is the set of outputs actually attained, so it is a subset of the codomain. For f(x)=x² defined as f: R→R, the domain is R, the range is [0,∞), and the codomain is R. If the codomain is instead [0,∞), the rule is unchanged but the mapping's declared target set is different.",
+      "formula": "Range(f) = { f(x) | x ∈ Domain(f) } ⊆ Codomain(f)",
+      "formulaNote": "值域由规则和定义域共同决定，不是单看公式外观。 / The range depends jointly on the rule and the domain, not merely on the appearance of the formula."
+    },
+    {
+      "heading": "3. 公式只是函数的一种表示",
+      "headingEn": "3. A formula is only one representation of a function",
+      "body": "同一个函数可以用文字规则、映射图、表格、代数式或图像表示。离散系统常适合用表格；连续变化常用图像与公式；复杂程序也可以定义函数，只要每个允许输入都产生唯一输出。竖线检验（vertical line test）是针对平面曲线图像的判别方法：任何竖直直线与图像至多相交一次，图像才表示 y 关于 x 的函数。它不是所有函数定义的替代品。",
+      "bodyEn": "A function can be represented verbally, by a mapping diagram, a table, an algebraic expression or a graph. Tables often suit discrete systems; graphs and formulas often suit continuous variation. A computer procedure can also define a function if every permitted input produces a unique output. The vertical line test applies to graphs in the plane: a curve represents y as a function of x only if every vertical line intersects it at most once. This test is not a replacement for the general definition.",
+      "formula": "f(x)=2x+3  ⇒  f(4)=2·4+3=11",
+      "formulaNote": "f(4) 表示把输入 4 代入函数，不是 f 与 4 相乘。 / f(4) means evaluating the function at input 4, not multiplying f by 4."
+    },
+    {
+      "heading": "4. 定义域由数学规则与现实问题共同限定",
+      "headingEn": "4. Domains are constrained by mathematics and by context",
+      "body": "对代数表达式，先检查除数不能为零、偶次根号内不能为负数等数学限制。对现实模型，还要检查变量是否处于有意义的范围。例如人数不能为负，生产数量通常是非负整数，某条经验公式可能只在已观测的温度区间内可靠。数学上可代入，不代表现实中可以外推。",
+      "bodyEn": "For an algebraic expression, check mathematical restrictions such as non-zero denominators and non-negative radicands under an even root. For a real-world model, also check meaningful ranges: people cannot be negative, production counts are usually non-negative integers, and an empirical formula may be reliable only within the observed temperature interval. Mathematical evaluability does not justify real-world extrapolation.",
+      "formula": "g(x)=1/(x−2):  Domain = R \\ {2}",
+      "formulaNote": "x=2 会造成除以零，因此必须排除。 / x=2 causes division by zero and must be excluded."
+    },
+    {
+      "heading": "5. 函数模型不是现实本身",
+      "headingEn": "5. A function model is not reality itself",
+      "body": "模型把复杂系统抽象为变量之间的规则。建立模型至少要说明：输入是什么、输出是什么、单位是什么、规则从何而来、参数如何估计、数据覆盖什么范围，以及哪些因素被忽略。线性关系可能适合局部近似，却未必能无限外推；相关关系也不自动证明因果关系。模型的价值不在于公式漂亮，而在于它在明确边界内解释和预测的能力。",
+      "bodyEn": "A model abstracts a complex system into rules relating variables. At minimum, specify the input, output, units, origin of the rule, how parameters were estimated, the range covered by the data and which factors are omitted. A linear relation may be a useful local approximation without being valid indefinitely; correlation alone does not establish causation. A model is valuable not because its formula looks elegant, but because it explains and predicts within stated limits.",
+      "formula": "y = f(x; θ) + ε",
+      "formulaNote": "θ 表示模型参数，ε 表示误差或未解释部分。 / θ denotes model parameters; ε represents error or unexplained variation."
+    }
+  ],
+  "examples": [
+    {
+      "title": "例题A：判断是否为函数",
+      "titleEn": "Worked Example A: Is this relation a function?",
+      "argument": [
+        "R₁={(1,2),(2,4),(3,6),(4,8)}",
+        "R₂={(1,2),(1,3),(2,4)}"
+      ],
+      "argumentEn": [
+        "R₁={(1,2),(2,4),(3,6),(4,8)}",
+        "R₂={(1,2),(1,3),(2,4)}"
+      ],
+      "analysis": "R₁ 是函数：每个第一分量只出现一个对应的第二分量。R₂ 不是函数：输入1同时对应2和3。注意，如果出现(1,2)和(2,2)，仍然是函数，因为不同输入共享输出是允许的。",
+      "analysisEn": "R₁ is a function because each first component has exactly one paired second component. R₂ is not: input 1 is paired with both 2 and 3. By contrast, (1,2) and (2,2) would still define a function because different inputs may share an output."
+    },
+    {
+      "title": "例题B：求定义域与值域",
+      "titleEn": "Worked Example B: Find the domain and range",
+      "argument": [
+        "f(x)=√(x−3)"
+      ],
+      "argumentEn": [
+        "f(x)=√(x−3)"
+      ],
+      "analysis": "实数范围内，根号内必须满足 x−3≥0，因此定义域为[3,∞)。平方根的输出非负；当x=3时输出0，随着x增大输出可任意增大，所以值域为[0,∞)。若现实场景规定x只能取整数，定义域还要进一步按场景调整。",
+      "analysisEn": "Over the real numbers, the radicand must satisfy x−3≥0, so the domain is [3,∞). A square root is non-negative; at x=3 the output is 0, and outputs grow without an upper bound as x increases. Thus the range is [0,∞). If a real context restricts x to integers, the domain must be narrowed accordingly."
+    },
+    {
+      "title": "例题C：从业务情境建立函数",
+      "titleEn": "Worked Example C: Build a function from a business context",
+      "argument": [
+        "某设备服务费由固定上门费120元和每小时80元组成。",
+        "设服务时长为 h 小时，总费用为 C(h)。"
+      ],
+      "argumentEn": [
+        "A service visit charges a fixed call-out fee of 120 yuan plus 80 yuan per hour.",
+        "Let h be service duration in hours and C(h) the total charge."
+      ],
+      "analysis": "在按小时连续计费且不考虑税费、最低收费和封顶规则的假设下，C(h)=120+80h，h≥0。若按整小时向上取整，则应改为 C(h)=120+80⌈h⌉，h≥0。两种规则在相同的固定费与小时单价下，给出的实际报价可能不同；必须先确认计费制度。",
+      "analysisEn": "Assuming continuous hourly billing and ignoring tax, minimum charges and caps, C(h)=120+80h for h≥0. If every started hour is rounded up, the rule becomes C(h)=120+80⌈h⌉. The same call-out fee and hourly rate can produce different prices; the billing rule must be verified first."
+    }
+  ],
+  "caseStudy": {
+    "title": "案例：用函数看懂电池续航估算的边界",
+    "titleEn": "Case Study: Understanding the limits of a battery-runtime estimate",
+    "situation": "假设一台设备有 600 Wh 可用电量，稳定负载为 120 W。最简单的估算是运行时间 T(P)=E/P，因此 T(120)=5 小时。这个计算有用，但它隐含了电量可全部使用、功率恒定、没有转换损耗、温度不影响性能等假设。",
+    "situationEn": "Suppose a device has 600 Wh of usable energy and draws a steady 120 W. A simple estimate is runtime T(P)=E/P, giving T(120)=5 hours. This is useful but assumes all stated energy is usable, power is constant, conversion losses are absent and temperature has no effect.",
+    "criteria": [
+      "E 的单位是 Wh，P 的单位是 W，因此 E/P 的单位是小时。",
+      "若负载功率增加，估算续航按反比例下降。",
+      "真实电池的可用容量会受温度、放电倍率、老化和截止电压影响。",
+      "设备负载随时间变化时，不能简单用某一瞬间功率代表全程。",
+      "要验证模型，需要记录实际功率曲线、温度、荷电状态与截止条件。"
+    ],
+    "criteriaEn": [
+      "E is measured in Wh and P in W, so E/P has units of hours.",
+      "As load power rises, estimated runtime falls inversely.",
+      "Usable battery capacity depends on temperature, discharge rate, ageing and cutoff voltage.",
+      "If device load varies over time, one instantaneous power value cannot represent the whole run.",
+      "Validation requires power traces, temperature, state of charge and cutoff conditions."
+    ],
+    "insight": "函数帮助我们把估算关系说清楚，也迫使我们说明输入、单位和假设。T(P)=600/P 不是电池的完整物理模型，而是在限定条件下的近似。若 P 随时间变化，更合理的描述要考虑能量消耗积分：累计消耗能量为 ∫P(t)dt。",
+    "insightEn": "A function makes an estimate explicit and forces us to state inputs, units and assumptions. T(P)=600/P is not a complete physical battery model; it is an approximation under stated conditions. If P varies with time, a better description considers cumulative energy use, ∫P(t)dt."
+  },
+  "crossAxis": {
+    "vertical": "纵向看函数概念与数学建模：从古典比例关系、笛卡尔坐标几何、牛顿与莱布尼茨的微积分，到现代分析、概率模型和计算科学。每一步都扩展了可描述的变化类型，也带来新的严谨性要求。",
+    "verticalEn": "Vertically trace functions and mathematical modelling from classical proportional relations and Cartesian analytic geometry through the calculus of Newton and Leibniz to modern analysis, probability and computational science. Each step expands the kinds of change that can be described and introduces new demands for rigour.",
+    "horizontal": "横向比较表格、映射图、公式、图像与算法表示：表格适合有限观测，公式便于推导，图像显示整体变化，算法可表达复杂规则。比较时看可读性、精确性、可计算性、对缺失数据的敏感性和适用范围。",
+    "horizontalEn": "Horizontally compare tables, mapping diagrams, formulas, graphs and algorithms. Tables suit finite observations, formulas support derivation, graphs reveal global behaviour and algorithms express complex rules. Compare readability, precision, computability, sensitivity to missing data and scope.",
+    "intersection": "交叉思考：同一现象的不同表示会突出不同信息。若图像看起来线性，是否意味着机制线性？若算法输出唯一，是否意味着模型正确？数学结构的确定性不能替代现实数据与因果机制的检验。",
+    "intersectionEn": "At the intersection, different representations foreground different information. If a graph looks linear, is the underlying mechanism linear? If an algorithm returns a unique output, is its model correct? Mathematical determinacy cannot replace empirical and causal validation.",
+    "timeline": [
+      {
+        "period": "古典时期",
+        "periodEn": "Classical period",
+        "figure": "比例与几何关系",
+        "figureEn": "Proportions and geometric relations",
+        "development": "以比例、几何构造和数表描述数量关系，但尚未形成今天统一的函数概念。",
+        "developmentEn": "Proportions, geometric constructions and tables described quantitative relations, before the modern unified concept of function."
+      },
+      {
+        "period": "17世纪",
+        "periodEn": "17th century",
+        "figure": "笛卡尔与解析几何",
+        "figureEn": "Descartes and analytic geometry",
+        "development": "坐标方法把代数表达与几何曲线连接起来，使变量关系可被统一研究。",
+        "developmentEn": "Coordinates connected algebraic expressions with geometric curves, enabling unified study of variable relations."
+      },
+      {
+        "period": "17—18世纪",
+        "periodEn": "17th–18th centuries",
+        "figure": "牛顿与莱布尼茨",
+        "figureEn": "Newton and Leibniz",
+        "development": "微积分把函数变化、瞬时速率和累积量纳入数学分析。",
+        "developmentEn": "Calculus brought function change, instantaneous rates and accumulation into mathematical analysis."
+      },
+      {
+        "period": "19世纪",
+        "periodEn": "19th century",
+        "figure": "狄利克雷等分析学传统",
+        "figureEn": "Dirichlet and the analytic tradition",
+        "development": "函数定义逐渐摆脱必须由单一解析公式给出的限制，强调对应规则本身。",
+        "developmentEn": "The definition of function became less tied to a single analytic formula and focused increasingly on the correspondence rule itself."
+      },
+      {
+        "period": "20—21世纪",
+        "periodEn": "20th–21st centuries",
+        "figure": "集合论、计算与数据科学",
+        "figureEn": "Set theory, computation and data science",
+        "development": "函数成为数学、计算机科学、统计学习和系统建模中的共同语言。",
+        "developmentEn": "Functions became a shared language across mathematics, computer science, statistical learning and systems modelling."
+      }
+    ],
+    "comparison": [
+      {
+        "dimension": "输入与输出 / Input and output",
+        "tables": "有限列出的观测值 / Listed finite observations",
+        "formulas": "符号变量与运算规则 / Symbolic variables and rules",
+        "graphs": "连续或离散的视觉关系 / Visual relation, continuous or discrete",
+        "algorithms": "按步骤执行的映射程序 / Procedural mapping"
+      },
+      {
+        "dimension": "优势 / Strength",
+        "tables": "透明、可核对 / Transparent and auditable",
+        "formulas": "可推导、便于分析 / Supports derivation and analysis",
+        "graphs": "揭示趋势、极值与异常 / Reveals trends, extrema and anomalies",
+        "algorithms": "可处理复杂条件与流程 / Handles complex conditions and procedures"
+      },
+      {
+        "dimension": "局限 / Limitation",
+        "tables": "不易外推 / Weak for extrapolation",
+        "formulas": "可能隐藏假设 / May hide assumptions",
+        "graphs": "受尺度与采样影响 / Sensitive to scale and sampling",
+        "algorithms": "实现正确不等于模型真实 / Correct implementation does not prove a true model"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "prompt": "下列哪一种关系不是函数？",
+      "promptEn": "Which relation is not a function?",
+      "stem": [
+        "A: {(1,2),(2,2),(3,4)}",
+        "B: {(1,2),(1,3),(2,4)}",
+        "C: {(0,0),(1,1),(2,4)}"
+      ],
+      "stemEn": [
+        "A: {(1,2),(2,2),(3,4)}",
+        "B: {(1,2),(1,3),(2,4)}",
+        "C: {(0,0),(1,1),(2,4)}"
+      ],
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "optionsEn": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answer": 1,
+      "explain": "B 中输入1对应两个不同输出2和3，违反函数的唯一输出条件。A 中两个输入可以共享同一个输出，因此A仍是函数。",
+      "explainEn": "In B, input 1 is paired with two different outputs, 2 and 3, violating the unique-output condition. In A, two inputs share one output, which is allowed.",
+      "target": "函数的唯一输出条件"
+    },
+    {
+      "id": "q2",
+      "prompt": "函数 f(x)=1/(x−4) 的实数定义域是什么？",
+      "promptEn": "What is the real domain of f(x)=1/(x−4)?",
+      "stem": [],
+      "stemEn": [],
+      "options": [
+        "所有实数",
+        "所有实数，但不包括4",
+        "所有非负实数"
+      ],
+      "optionsEn": [
+        "All real numbers",
+        "All real numbers except 4",
+        "All non-negative real numbers"
+      ],
+      "answer": 1,
+      "explain": "分母不能为0，因此 x−4≠0，即 x≠4。没有其他限制。",
+      "explainEn": "The denominator cannot be zero, so x−4≠0 and x≠4. There are no other restrictions.",
+      "target": "代数定义域"
+    },
+    {
+      "id": "q3",
+      "prompt": "用 T=E/P 估算电池续航时，哪项是最重要的模型边界？",
+      "promptEn": "When estimating battery runtime with T=E/P, which is an important model limitation?",
+      "stem": [],
+      "stemEn": [],
+      "options": [
+        "只要公式有字母就不能用于现实",
+        "模型默认功率稳定且可用电量定义明确，现实中还可能有损耗和温度影响",
+        "只要计算结果是整数，模型就准确"
+      ],
+      "optionsEn": [
+        "A formula containing variables cannot be used in reality",
+        "The model assumes stable power and a well-defined usable energy; real systems may include losses and temperature effects",
+        "If the result is an integer, the model is accurate"
+      ],
+      "answer": 1,
+      "explain": "T=E/P 是有用的理想化估算，但只有在能量与功率口径一致、功率近似恒定、可用能量明确等条件下才合理。",
+      "explainEn": "T=E/P is a useful idealised estimate, but it requires consistent energy and power units, approximately constant power and a clearly defined usable energy.",
+      "target": "函数模型的假设与边界"
+    }
+  ],
+  "challenge": {
+    "zh": "迁移任务：选择一个你每天都能观察到的系统（通勤时间与距离、手机电量与时间、室温与空调功率、运动速度与心率等）。定义输入x和输出y，写出单位、数据来源、函数表示（表格或公式均可），说明定义域、至少两个影响因素，并指出一个会使模型失效的情境。先独立完成，再用AI检查遗漏。",
+    "en": "Transfer task: Choose a system you can observe daily (commute time versus distance, phone battery versus time, room temperature versus air-conditioner power, or exercise speed versus heart rate). Define input x and output y, specify units and data sources, represent the function in a table or formula, state its domain, identify at least two influencing factors and describe one situation in which the model would fail. Complete it independently before using AI to check for omissions.",
+    "success": "作品包含明确问题、变量、单位、至少5组观测或可追溯参数、函数表示、定义域、假设、边界和一次模型修订。不得只交一条无数据支持的公式。",
+    "successEn": "The artefact includes a clear question, variables, units, at least five observations or traceable parameters, a function representation, domain, assumptions, limits and one model revision. A formula without supporting data is insufficient."
+  },
+  "sources": [
+    {
+      "title": "1.1 Functions and Function Notation",
+      "author": "OpenStax, Precalculus 2e",
+      "url": "https://openstax.org/books/precalculus-2e/pages/1-1-functions-and-function-notation",
+      "role": "函数定义、表示与唯一输出 / Definition, representations and unique output"
+    },
+    {
+      "title": "1.2 Domain and Range",
+      "author": "OpenStax, Precalculus 2e",
+      "url": "https://openstax.org/books/precalculus-2e/pages/1-2-domain-and-range",
+      "role": "定义域、值域及代数限制 / Domain, range and algebraic restrictions"
+    },
+    {
+      "title": "Precalculus 2e",
+      "author": "OpenStax",
+      "url": "https://openstax.org/details/books/precalculus-2e",
+      "role": "开放教材与章节学习路径 / Open textbook and chapter pathway"
+    },
+    {
+      "title": "Single Variable Calculus — Lecture Notes",
+      "author": "MIT OpenCourseWare, 18.01 Fall 2006",
+      "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/pages/lecture-notes/",
+      "role": "从函数变化到导数与应用的后续学习路径 / Further study from functions to derivatives and applications"
+    }
+  ],
+  "hints": [
+    {
+      "zh": "把输入想成你可以选择的条件，把输出想成规则给出的结果。先检查同一个输入是否出现了两个不同结果。",
+      "en": "Think of the input as a condition you choose and the output as the result assigned by the rule. First check whether the same input appears with two different outputs."
+    },
+    {
+      "zh": "对根号函数，问：实数范围内，根号里的表达式必须满足什么条件？对分式，问：分母能否等于零？",
+      "en": "For a square-root function, ask what condition the radicand must satisfy over the reals. For a fraction, ask whether the denominator can equal zero."
+    },
+    {
+      "zh": "区分数学上允许的输入和现实中有意义的输入。模型还需要单位、测量范围和假设。",
+      "en": "Separate mathematically permitted inputs from contextually meaningful inputs. A model also needs units, measurement ranges and assumptions."
+    }
+  ],
+  "publicationStatus": "draft",
+  "reviewNote": "完整教学结构已形成，尚未完成独立学科专家复核与学习者试教验收；不得计入已审核完整讲义数量。"
+}
