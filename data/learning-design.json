@@ -1,0 +1,149 @@
+{
+  "version": "1.0",
+  "title": "最近发展区驱动的课程设计 / ZPD-Guided Learning Design",
+  "principle": "课程不以堆积信息为目标，而以把学习者当前独立能力推进到下一个可独立完成的水平为目标。先诊断，再搭桥，再撤架，最后迁移。",
+  "principleEn": "The goal is not to accumulate information, but to move the learner from current independent capability to the next capability they can perform independently. Diagnose, bridge, fade support, then transfer.",
+  "theoreticalNote": {
+    "zh": "维果茨基的最近发展区，关注学习者独立解决问题的实际发展水平，与在适当引导或更有能力的伙伴协作下能够达到的潜在发展水平之间的距离。它不是固定智力标签，也不是简单把题目调难。支架式教学是后来研究者发展出的相关教学隐喻，不应与ZPD完全等同。",
+    "en": "Vygotsky's zone of proximal development concerns the distance between what a learner can solve independently and what they can achieve with appropriate guidance or collaboration. It is not a fixed intelligence label or a simple difficulty slider. Instructional scaffolding is a related metaphor developed in later research and should not be treated as identical to the ZPD.",
+    "sources": [
+      {
+        "title": "The Zone of Proximal Development and Its Implications for Learning and Teaching",
+        "publisher": "Cambridge University Press",
+        "url": "https://www.cambridge.org/core/books/abs/dialogic-inquiry/zone-of-proximal-development-and-its-implications-for-learning-and-teaching/EC2BDF2CDE813870D9545362734315EB"
+      },
+      {
+        "title": "The early history of the scaffolding metaphor",
+        "publisher": "Mind, Culture, and Activity (2019)",
+        "url": "https://doi.org/10.1080/10749039.2019.1574306"
+      },
+      {
+        "title": "How People Learn: Brain, Mind, Experience, and School",
+        "publisher": "National Academies Press",
+        "url": "https://www.nationalacademies.org/read/9853/chapter/7"
+      }
+    ]
+  },
+  "learningCycle": [
+    {
+      "id": "diagnose",
+      "zh": "1. 诊断真实起点",
+      "en": "1. Diagnose the actual starting point",
+      "detail": "用一个短小、独立完成的任务，观察概念理解、推理过程和错误类型；不先假设学习者已经掌握前置知识。",
+      "detailEn": "Use a short independent task to observe conceptual understanding, reasoning and error patterns; do not assume prerequisites are already mastered."
+    },
+    {
+      "id": "bridge",
+      "zh": "2. 找到最近一步",
+      "en": "2. Identify the next reachable step",
+      "detail": "把目标拆成略高于当前独立水平、但经提示、例子或共同推理可以完成的子任务。",
+      "detailEn": "Break the target into sub-tasks slightly above current independent performance but reachable with prompts, examples or joint reasoning."
+    },
+    {
+      "id": "scaffold",
+      "zh": "3. 提供可撤除的支架",
+      "en": "3. Offer removable support",
+      "detail": "依次使用生活案例、概念图、关键提示、半成品推导和完整示范；根据实际需要给帮助，不把所有答案一次性端出。",
+      "detailEn": "Use concrete cases, concept maps, hints, partial derivations and worked examples in sequence; provide only the support needed rather than revealing everything."
+    },
+    {
+      "id": "fade",
+      "zh": "4. 撤除支架并独立解释",
+      "en": "4. Fade support and explain independently",
+      "detail": "让学习者用自己的语言复述机制，完成新情境题，并说明为什么相近的错误解释不成立。",
+      "detailEn": "Ask the learner to explain the mechanism in their own words, solve a novel case and show why a tempting alternative fails."
+    },
+    {
+      "id": "transfer",
+      "zh": "5. 迁移与重新校准",
+      "en": "5. Transfer and recalibrate",
+      "detail": "将原理迁移到不同领域或真实问题；根据答题表现、提示需求和解释质量调整下一课难度。",
+      "detailEn": "Transfer the principle to another domain or real problem; adjust the next lesson using accuracy, hint-dependence and explanation quality."
+    }
+  ],
+  "adaptiveRules": {
+    "zh": [
+      "独立完成且解释准确：减少提示，进入机制比较、边界条件或跨学科迁移。",
+      "答案正确但解释薄弱：不直接升级，要求补充因果链、反例或适用条件。",
+      "需要提示后才完成：保持当前难度，换一个案例练习，再逐步撤除提示。",
+      "连续出现同类错误：回退到前置概念，用更具体的例子重建理解，不把错误简单归因于粗心。"
+    ],
+    "en": [
+      "Correct independently with a sound explanation: reduce hints and move to mechanism comparison, boundary conditions or interdisciplinary transfer.",
+      "Correct answer but weak explanation: do not advance automatically; require a causal chain, counterexample or scope condition.",
+      "Solved only after hints: keep the level, use a different case and gradually fade support.",
+      "Repeated errors of the same type: revisit the prerequisite with a more concrete example; do not dismiss the pattern as carelessness."
+    ],
+    "scoring": "3/3 correct is evidence for progression only when the learner can also explain the reasoning. 2/3 triggers targeted repair. 0–1/3 triggers a simpler worked example and a fresh diagnostic. These are practical course rules, not a validated psychometric test."
+  },
+  "questionLadder": [
+    {
+      "zh": "观察：发生了什么？",
+      "en": "Notice: What happened?"
+    },
+    {
+      "zh": "解释：什么机制导致它？",
+      "en": "Explain: What mechanism produced it?"
+    },
+    {
+      "zh": "区分：它与相似概念有何不同？",
+      "en": "Distinguish: How does it differ from a nearby concept?"
+    },
+    {
+      "zh": "迁移：换一个领域，原理是否仍成立？",
+      "en": "Transfer: Does the principle still hold in another domain?"
+    },
+    {
+      "zh": "评估：什么证据会推翻或限制这个解释？",
+      "en": "Evaluate: What evidence would falsify or limit the explanation?"
+    }
+  ],
+  "crossAxis": {
+    "zh": "横纵分析法作为每门学科的研究方法：纵向追踪对象的起源、关键转折、理论更替、失败与路径依赖；横向在同一时期或同一分析层级比较相邻理论、方法、模型、案例或学派，使用统一维度；最后把两轴交叉，解释今天的差异如何由历史形成，并提出未来路径与可验证信号。不是所有学科都找“竞品”：自然科学比较模型和机制，人文社科比较理论与案例，艺术比较媒介、流派和表达策略。",
+    "en": "Use cross-axis analysis in every discipline. Vertically trace origins, turning points, theory changes, failures and path dependencies. Horizontally compare neighbouring theories, methods, models, cases or schools at the same time or analytical level using common dimensions. Then intersect the axes: explain how history produced today's differences and identify future paths and testable signals. Not every discipline has 'competitors': sciences compare models and mechanisms, social sciences compare theories and cases, and the arts compare media, movements and expressive strategies.",
+    "vertical": [
+      "起源与问题背景",
+      "关键人物、实验、事件与转折",
+      "理论/技术/制度如何演变",
+      "失败、争议与路径依赖",
+      "当前前沿与未解决问题"
+    ],
+    "horizontal": [
+      "选择可比对象并说明选择理由",
+      "统一比较维度：假设、方法、证据、成本/收益、适用边界",
+      "比较相似处、差异处与各自盲点",
+      "区分事实、解释和价值判断"
+    ],
+    "intersection": [
+      "哪些历史选择塑造了今天的结构？",
+      "今天的差异中，哪些来自原理，哪些来自资源、制度或测量口径？",
+      "未来可能出现哪几条路径？各自需要什么前提和预警信号？"
+    ]
+  },
+  "aiCoach": {
+    "zh": "AI不是替学习者完成陌生任务的黑箱代工，而是共同建立质量判断力的教练。每次协作先明确目标与约束，再建立评价标准和反例；输出后逐项对照标准，指出差距来自概念、数据、方法、表达还是执行，并要求学习者先作判断，再给解释和下一步提示。",
+    "en": "AI is not a black-box contractor that completes unfamiliar tasks. It is a coach for building evaluative judgement. Each collaboration begins by clarifying goals and constraints, then establishing criteria and counterexamples. After producing an output, compare it against the criteria and identify whether the gap lies in concepts, data, method, communication or execution. Ask the learner to judge first; then provide explanation and the next hint."
+  },
+  "courseTemplate": {
+    "required": [
+      "真实问题与学习目标",
+      "前置知识诊断",
+      "双语核心讲义（定义、机制、推导、边界）",
+      "至少一个生活/行业案例",
+      "横向比较与纵向演化",
+      "逐级提示与撤架",
+      "三个具体、可判定的问题及解析",
+      "迁移任务或原创作品",
+      "原始研究/一手来源与阅读路径",
+      "学习者错误模式与下一步建议"
+    ],
+    "qualityGate": [
+      "每个关键事实可追溯来源；事实、推断、观点分开",
+      "不能只给术语，要解释机制和因果链",
+      "比较必须使用同一维度，避免表面罗列",
+      "测验题有明确答案和解释，不用开放题冒充理解检验",
+      "答案正确不等于内化；要求解释、反例或迁移",
+      "中英文概念一一对应，不机械逐字翻译"
+    ]
+  }
+}
