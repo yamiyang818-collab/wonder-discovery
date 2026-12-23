@@ -4,6 +4,10 @@
 
 这里不是一门需要按时完成的课程，也不是追逐热点的资讯流。它从真实问题出发，穿过科学、技术、自然、社会、哲学、艺术与文化，让好奇心成为理解世界、独立思考、创造作品和建立连接的起点。 / This is neither a course to rush through nor a feed chasing trends. It begins with real questions and wanders across science, technology, nature, society, philosophy, art and culture, turning curiosity into understanding, independent thought, original work and human connection.
 
+## 教学设计更新 / Pedagogy update
+
+- 2026-12-23：引入最近发展区导向的诊断—支架—撤架—迁移机制，并以逻辑学首课作为完整双语样板；横纵分析加入学科研究方法。其余学科按同一质量门槛逐步开发，不把课程纲要冒充完整讲义。
+
 ## 体验入口 / Start here
 
 - `world.html` — 系统课程与学科地图：六大知识领域、32条学科路径、128个课程阶段、384个双语学习单元。每条路径包含核心问题、研究问题、学习方法和教材/课程锚点。 / A bilingual curriculum with six domains, 32 pathways, 128 stages and 384 learning units.
