@@ -22,7 +22,7 @@ body[data-lang="zh"] .en{display:none!important}body[data-lang="en"] .zh{display
 <script>
 const $=id=>document.getElementById(id);let lang="bi";$("lang").onclick=()=>{lang=lang==="bi"?"zh":lang==="zh"?"en":"bi";document.body.dataset.lang=lang;$("lang").textContent=lang==="bi"?"双语 / Bilingual":lang==="zh"?"仅中文 / Chinese only":"English only"};document.documentElement.dataset.theme=localStorage.getItem("wd-theme")||"light";$("theme").onclick=()=>{document.documentElement.dataset.theme=document.documentElement.dataset.theme==="dark"?"light":"dark";localStorage.setItem("wd-theme",document.documentElement.dataset.theme)};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-fetch("data/learning-world.json?v=2.5").then(r=>{if(!r.ok)throw Error("Curriculum data unavailable");return r.json()}).then(d=>{
+fetch("data/learning-world.json?v=2.6").then(r=>{if(!r.ok)throw Error("Curriculum data unavailable");return r.json()}).then(d=>{
 const complete=d.tracks.reduce((n,t)=>n+(t.contentMaturity?.completeLessons||0),0),outlines=d.tracks.length*12;
 $("metrics").innerHTML=[["32","学科路径 / Disciplines"],["128","课程阶段 / Stages"],[String(outlines),"双语纲要节点 / Outline units"],[complete+"/384","完整讲义单元 / Complete lessons"]].map(x=>'<div class="metric"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join("");
 $("findings").innerHTML=d.qualityAudit.findings.map(x=>'<div class="finding"><div class="level">'+esc(x.severity.toUpperCase())+'</div><div class="zh">'+esc(x.zh)+'</div><div class="en">'+esc(x.en)+'</div></div>').join("");
