@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "title": "最近发展区驱动的课程设计 / ZPD-Guided Learning Design",
   "principle": "课程不以堆积信息为目标，而以把学习者当前独立能力推进到下一个可独立完成的水平为目标。先诊断，再搭桥，再撤架，最后迁移。",
   "principleEn": "The goal is not to accumulate information, but to move the learner from current independent capability to the next capability they can perform independently. Diagnose, bridge, fade support, then transfer.",
@@ -145,5 +145,39 @@
       "答案正确不等于内化；要求解释、反例或迁移",
       "中英文概念一一对应，不机械逐字翻译"
     ]
+  },
+  "evidenceBase": [
+    {
+      "title": "Scaffold learning",
+      "publisher": "Monash University Teach HQ",
+      "url": "https://www.monash.edu/learning-teaching/TeachHQ/Teaching-practices/inclusive-teaching-practices/educator-toolkit/factsheets/scaffold-learning",
+      "relevanceZh": "说明示范、共同练习到独立练习的渐进责任转移，以及根据学习证据调整支架。",
+      "relevanceEn": "Explains gradual release from modelling through guided practice to independent practice, with scaffolds adjusted to evidence of learning."
+    },
+    {
+      "title": "Retrieval Practice for Improved Learning",
+      "publisher": "Carnegie Mellon University Eberly Center",
+      "url": "https://www.cmu.edu/teaching/resources/instructionalstrategies/activelearningstrategies/retrievalpractice/",
+      "relevanceZh": "支持低风险提取练习与解释性测验；测验本身也是学习活动，而不只是打分。",
+      "relevanceEn": "Supports low-stakes retrieval and explanatory quizzes; assessment can be a learning activity, not merely grading."
+    },
+    {
+      "title": "Help Students Retain, Organize and Integrate Knowledge",
+      "publisher": "MIT Teaching + Learning Lab",
+      "url": "https://tll.mit.edu/teaching-resources/how-to-teach/help-students-retain-organize-and-integrate-knowledge/",
+      "relevanceZh": "强调提取练习、间隔复习、先备知识诊断与知识迁移。",
+      "relevanceEn": "Emphasises retrieval practice, spacing, prior-knowledge diagnosis and transfer."
+    },
+    {
+      "title": "Evidence-based teaching practices",
+      "publisher": "Australian Education Research Organisation",
+      "url": "https://www.education.gov.au/download/17488/aero-evidence-based-teaching-practices/35503/document/pdf",
+      "relevanceZh": "支持明确目标、示范例题、分块练习、形成性评价与逐步撤除支架。",
+      "relevanceEn": "Supports explicit goals, worked examples, chunked practice, formative assessment and gradual fading of scaffolds."
+    }
+  ],
+  "limitations": {
+    "zh": "最近发展区不是可由三道选择题精确测量的固定数值，也不是自动推荐难度的算法。选择题只能提供有限证据；必须结合学习者解释、提示依赖、反例构造和新情境迁移，由学习者与教练共同校准。",
+    "en": "The zone of proximal development is not a fixed quantity measurable by three multiple-choice items, nor an automatic difficulty-selection algorithm. Multiple-choice answers provide limited evidence; calibration must also consider explanations, hint dependence, counterexamples and transfer to novel contexts, reviewed by learner and coach."
   }
 }
