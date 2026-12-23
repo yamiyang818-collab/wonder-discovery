@@ -2,7 +2,7 @@
   "id": "logic-foundations",
   "disciplineId": "logic",
   "unitId": "concepts-definitions-propositions",
-  "version": "1.0",
+  "version": "1.1",
   "title": "论证的骨架：前提、结论、有效性与可靠性",
   "titleEn": "The Skeleton of an Argument: Premises, Conclusions, Validity and Soundness",
   "subtitle": "先学会判断一个推理是否站得住，再判断它说的事实是否真实。",
@@ -376,6 +376,20 @@
       "title": "The Development of Proof Theory",
       "author": "Stanford Encyclopedia of Philosophy",
       "url": "https://plato.stanford.edu/entries/proof-theory-development/"
+    }
+  ],
+  "hints": [
+    {
+      "zh": "先暂时假设两个前提都是真的。问自己：是否存在一个可能情形，让结论仍然为假？",
+      "en": "Temporarily assume both premises are true. Could there still be a possible case in which the conclusion is false?"
+    },
+    {
+      "zh": "试着想一个不是下雨、却能让路面变湿的具体原因。这个原因说明了什么？",
+      "en": "Think of a concrete cause other than rain that could wet the pavement. What does that alternative show?"
+    },
+    {
+      "zh": "不要先评价文风。分别检查引用能否追溯、数据能否按同一口径比较，以及结论是否超出证据。",
+      "en": "Do not judge the writing style first. Check whether sources are traceable, metrics comparable and conclusions proportionate to the evidence."
     }
   ]
 }
