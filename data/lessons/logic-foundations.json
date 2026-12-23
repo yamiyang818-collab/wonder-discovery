@@ -179,7 +179,88 @@
     "horizontal": "横向比较演绎、归纳、溯因与统计推断：它们分别回答什么问题？需要什么证据？结论有多强？在哪些情境中容易出错？",
     "horizontalEn": "Horizontally compare deduction, induction, abduction and statistical inference: What question does each answer? What evidence does it require? How strong is its conclusion? Where can it fail?",
     "intersection": "交叉判断：为什么现代AI评估不能只靠演绎逻辑？哪些判断需要统计证据、因果识别或最佳解释推断？这说明逻辑是推理工具箱中的基础部分，而不是全部。",
-    "intersectionEn": "At the intersection: Why can modern AI evaluation not rely on deduction alone? Which judgements require statistical evidence, causal identification or inference to the best explanation? Logic is foundational to the reasoning toolkit, but it is not the whole toolkit."
+    "intersectionEn": "At the intersection: Why can modern AI evaluation not rely on deduction alone? Which judgements require statistical evidence, causal identification or inference to the best explanation? Logic is foundational to the reasoning toolkit, but it is not the whole toolkit.",
+    "timeline": [
+      {
+        "period": "公元前4世纪",
+        "periodEn": "4th century BCE",
+        "figure": "亚里士多德",
+        "figureEn": "Aristotle",
+        "development": "系统整理范畴命题与三段论，建立早期形式演绎体系。",
+        "developmentEn": "Systematised categorical propositions and syllogisms, establishing an early formal deductive system."
+      },
+      {
+        "period": "公元前3世纪",
+        "periodEn": "3rd century BCE",
+        "figure": "斯多亚学派，尤其是克律西波",
+        "figureEn": "The Stoics, especially Chrysippus",
+        "development": "发展以完整命题为基本单位的命题逻辑，研究条件句与推理形式。",
+        "developmentEn": "Developed propositional logic with complete propositions as basic units, examining conditionals and inference forms."
+      },
+      {
+        "period": "中世纪",
+        "periodEn": "Medieval period",
+        "figure": "阿拉伯语与拉丁语逻辑传统",
+        "figureEn": "Arabic and Latin logical traditions",
+        "development": "保存、翻译、评论并扩展古代逻辑，使逻辑成为哲学与科学训练的重要工具。",
+        "developmentEn": "Preserved, translated, interpreted and extended ancient logic, making it a key tool in philosophical and scientific education."
+      },
+      {
+        "period": "1847",
+        "periodEn": "1847",
+        "figure": "乔治·布尔",
+        "figureEn": "George Boole",
+        "development": "将逻辑关系代数化，推动逻辑从规则目录走向可计算的符号系统。",
+        "developmentEn": "Algebraised logical relations and helped move logic from catalogues of rules toward calculable symbolic systems."
+      },
+      {
+        "period": "1879",
+        "periodEn": "1879",
+        "figure": "戈特洛布·弗雷格",
+        "figureEn": "Gottlob Frege",
+        "development": "《概念文字》建立强有力的形式语言与量化表达，深刻影响现代谓词逻辑。",
+        "developmentEn": "Begriffsschrift introduced a powerful formal language and quantification, profoundly shaping modern predicate logic."
+      },
+      {
+        "period": "1910–1913",
+        "periodEn": "1910–1913",
+        "figure": "怀特海与罗素",
+        "figureEn": "Whitehead and Russell",
+        "development": "《数学原理》尝试在形式系统中重建数学推导，推进逻辑主义计划。",
+        "developmentEn": "Principia Mathematica sought to reconstruct mathematical derivations in a formal system and advanced the logicist programme."
+      },
+      {
+        "period": "20世纪中期至今",
+        "periodEn": "Mid-20th century to present",
+        "figure": "证明论、计算理论与自动推理",
+        "figureEn": "Proof theory, computation and automated reasoning",
+        "development": "逻辑与计算机科学连接，进入程序验证、SAT求解、知识表示和AI推理。",
+        "developmentEn": "Logic connected with computer science through program verification, SAT solving, knowledge representation and AI reasoning."
+      }
+    ],
+    "comparison": [
+      {
+        "dimension": "核心问题 / Core question",
+        "deduction": "前提是否必然保证结论？ / Must the premises guarantee the conclusion?",
+        "induction": "观察证据使一般结论有多大可能？ / How strongly do observations support a generalisation?",
+        "abduction": "哪个解释最能说明现有线索？ / Which explanation best accounts for the clues?",
+        "statistics": "样本数据对总体或假设提供多强支持？ / How strongly does sample data support a population claim or hypothesis?"
+      },
+      {
+        "dimension": "结论强度 / Force of conclusion",
+        "deduction": "若有效且前提真，则必然成立。 / Necessitated if valid and premises are true.",
+        "induction": "可增强或削弱信念，不保证必然真。 / Raises or lowers confidence; no guarantee.",
+        "abduction": "提出最佳候选解释，仍需检验。 / Proposes a best candidate explanation; further testing is needed.",
+        "statistics": "依赖模型、抽样、测量和不确定性。 / Depends on models, sampling, measurement and uncertainty."
+      },
+      {
+        "dimension": "典型风险 / Typical failure",
+        "deduction": "结构无效或前提不真。 / Invalid form or false premises.",
+        "induction": "样本偏差、样本不足、过度概括。 / Sampling bias, insufficient data, overgeneralisation.",
+        "abduction": "把最顺眼的解释误当唯一解释。 / Mistaking the most attractive explanation for the only one.",
+        "statistics": "混淆相关与因果、p值误读、口径不一致。 / Confusing correlation with causation, misreading p-values, inconsistent metrics."
+      }
+    ]
   },
   "quiz": [
     {
@@ -280,6 +361,21 @@
       "title": "The Zone of Proximal Development and Its Implications for Learning and Teaching",
       "author": "Gordon Wells · Cambridge University Press",
       "url": "https://www.cambridge.org/core/books/abs/dialogic-inquiry/zone-of-proximal-development-and-its-implications-for-learning-and-teaching/EC2BDF2CDE813870D9545362734315EB"
+    },
+    {
+      "title": "Ancient Logic",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/logic-ancient/"
+    },
+    {
+      "title": "The Algebra of Logic Tradition",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/algebra-logic-tradition/"
+    },
+    {
+      "title": "The Development of Proof Theory",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/proof-theory-development/"
     }
   ]
 }
