@@ -1,0 +1,28 @@
+name: Validate Wonder & Discovery
+
+on:
+  push:
+    branches: [main, "v5-*"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate JSON, curriculum, links and inline scripts
+        run: node scripts/validate-site.mjs

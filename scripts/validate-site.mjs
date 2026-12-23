@@ -1,0 +1,163 @@
+import fs from "node:fs";
+import path from "node:path";
+import vm from "node:vm";
+
+const root = process.cwd();
+const errors = [];
+const warnings = [];
+const read = (p) => {
+  const full = path.join(root, p);
+  if (!fs.existsSync(full)) throw new Error(`Missing required file: ${p}`);
+  return fs.readFileSync(full, "utf8");
+};
+const json = (p) => {
+  try { return JSON.parse(read(p)); }
+  catch (e) { errors.push(`${p}: invalid JSON — ${e.message}`); return null; }
+};
+const exists = (p) => fs.existsSync(path.join(root, p));
+const safeLocalPath = (raw) => {
+  const clean = raw.split(/[?#]/, 1)[0];
+  if (!clean || clean.startsWith("#")) return null;
+  let decoded;
+  try { decoded = decodeURIComponent(clean); } catch { return null; }
+  if (decoded.startsWith("/")) decoded = decoded.slice(1);
+  if (decoded.startsWith("./")) decoded = decoded.slice(2);
+  if (decoded.includes("${") || decoded.includes("{{")) return null;
+  return decoded;
+};
+
+const curriculum = json("data/learning-world.json");
+const design = json("data/learning-design.json");
+const searchIndex = json("data/search-index.json");
+const sourceData = json("data/sources.json");
+const issueIndex = json("issues/index.json");
+
+if (curriculum) {
+  const tracks = curriculum.tracks || [];
+  const pillars = curriculum.pillars || [];
+  const ids = tracks.map(t => t.id);
+  if (tracks.length !== 32) errors.push(`Expected 32 disciplines; found ${tracks.length}`);
+  if (new Set(ids).size !== ids.length) errors.push("Discipline IDs are not unique");
+  if (pillars.length !== 5) errors.push(`Expected five learning batches; found ${pillars.length}`);
+
+  const membership = new Map(ids.map(id => [id, 0]));
+  for (const pillar of pillars) {
+    for (const id of pillar.tracks || []) {
+      if (!membership.has(id)) errors.push(`Batch ${pillar.id} references unknown discipline ${id}`);
+      else membership.set(id, membership.get(id) + 1);
+    }
+  }
+  for (const [id, count] of membership) if (count !== 1) errors.push(`${id} belongs to ${count} batches; expected exactly one`);
+
+  let outlineCount = 0;
+  let bilingualCount = 0;
+  for (const track of tracks) {
+    if (!pillarIds().has(track.pillar)) errors.push(`${track.id} has unknown batch ${track.pillar}`);
+    if (!Array.isArray(track.stages) || track.stages.length !== 4) {
+      errors.push(`${track.id} must have four stages`);
+      continue;
+    }
+    for (const [si, stage] of track.stages.entries()) {
+      if (!Array.isArray(stage.units) || stage.units.length !== 3) {
+        errors.push(`${track.id} stage ${si + 1} must have three outline units`);
+        continue;
+      }
+      for (const unit of stage.units) {
+        outlineCount++;
+        const fields = ["zh", "en", "desc", "descEn"];
+        if (fields.every(k => typeof unit[k] === "string" && unit[k].trim())) bilingualCount++;
+        else errors.push(`${track.id} has a unit missing bilingual title/description`);
+      }
+    }
+    const maturity = track.contentMaturity;
+    if (!maturity || !Number.isInteger(maturity.completeLessons) || !Number.isInteger(maturity.totalUnits)) {
+      errors.push(`${track.id} has invalid contentMaturity metadata`);
+    } else {
+      if (maturity.completeLessons < 0 || maturity.completeLessons > maturity.totalUnits) errors.push(`${track.id} has out-of-range maturity count`);
+      if (maturity.completeLessons > 0 && !exists(`data/lessons/${track.id}-foundations.json`) && track.id !== "logic") {
+        warnings.push(`${track.id} claims completed lessons but no conventional lesson file was found; verify mapping`);
+      }
+    }
+  }
+  function pillarIds() { return new Set(pillars.map(p => p.id)); }
+  if (outlineCount !== 384) errors.push(`Expected 384 outline units; found ${outlineCount}`);
+  console.log(`Curriculum: ${tracks.length} disciplines, ${pillars.length} batches, ${outlineCount} bilingual outline entries (${bilingualCount} complete bilingual entries).`);
+  const complete = tracks.reduce((n, t) => n + (t.contentMaturity?.completeLessons || 0), 0);
+  console.log(`Declared complete lessons: ${complete} (outline entries are not counted as complete lessons).`);
+}
+
+if (design) {
+  for (const key of ["learningCycle", "adaptiveRules", "questionLadder", "crossAxis", "courseTemplate"]) {
+    if (!design[key]) errors.push(`Learning design is missing ${key}`);
+  }
+  if (!Array.isArray(design.courseTemplate?.required) || !Array.isArray(design.courseTemplate?.qualityGate)) {
+    errors.push("Learning design courseTemplate required/qualityGate must be arrays");
+  }
+}
+
+if (searchIndex) {
+  if (!Array.isArray(searchIndex)) errors.push("Search index must be an array");
+  else for (const item of searchIndex) {
+    if (!item.path) errors.push("Search index entry is missing path");
+    else {
+      const local = safeLocalPath(item.path);
+      if (local && !exists(local)) errors.push(`Search index path does not exist: ${item.path}`);
+    }
+  }
+}
+
+if (sourceData) {
+  for (const record of sourceData.records || []) {
+    const url = record.url || record.sourceUrl || record.canonicalUrl;
+    if (url && !/^https:\/\//i.test(url)) errors.push(`Source URL must use HTTPS: ${record.id || "unknown"}`);
+  }
+}
+
+if (issueIndex) {
+  if (!Array.isArray(issueIndex)) errors.push("Issue index must be an array");
+  else for (const item of issueIndex) {
+    for (const key of ["htmlPath", "markdownPath"]) if (item[key] && !exists(item[key])) errors.push(`Issue archive path missing: ${item[key]}`);
+  }
+}
+
+const htmlFiles = [];
+function walk(dir) {
+  for (const entry of fs.readdirSync(path.join(root, dir), { withFileTypes: true })) {
+    const rel = path.posix.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      if (![".git", "node_modules"].includes(entry.name)) walk(rel);
+    } else if (entry.name.endsWith(".html")) htmlFiles.push(rel);
+  }
+}
+walk(".");
+for (const file of htmlFiles) {
+  const html = read(file);
+  const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
+  for (const [i, match] of scripts.entries()) {
+    const attrs = match[1] || "";
+    if (/\bsrc\s*=/.test(attrs)) errors.push(`${file}: external script import found; review and vendor/pin before use`);
+    const type = attrs.match(/\btype=["']([^"']+)["']/i)?.[1];
+    if (!type || /javascript|module/i.test(type)) {
+      try { new vm.Script(match[2], { filename: `${file}#script-${i + 1}` }); }
+      catch (e) { errors.push(`${file}: inline JavaScript syntax error — ${e.message}`); }
+    }
+  }
+  for (const match of html.matchAll(/\b(?:href|src)=["']([^"']+)["']/gi)) {
+    const raw = match[1].trim();
+    if (!raw || /^(?:https?:|mailto:|tel:|javascript:|data:|blob:|#)/i.test(raw)) continue;
+    const local = safeLocalPath(raw);
+    if (!local) continue;
+    const target = path.posix.normalize(path.posix.join(path.posix.dirname(file), local));
+    if (!target.startsWith("..") && !exists(target)) errors.push(`${file}: broken local reference ${raw} -> ${target}`);
+  }
+}
+console.log(`HTML: inspected ${htmlFiles.length} files for inline JavaScript syntax and local references.`);
+console.log(`Search records: ${Array.isArray(searchIndex) ? searchIndex.length : 0}; source records: ${sourceData?.records?.length || 0}.`);
+
+for (const warning of warnings) console.warn(`WARN: ${warning}`);
+if (errors.length) {
+  console.error(`\nValidation failed with ${errors.length} error(s):`);
+  for (const error of errors) console.error(`- ${error}`);
+  process.exit(1);
+}
+console.log("\nStatic validation passed.");
