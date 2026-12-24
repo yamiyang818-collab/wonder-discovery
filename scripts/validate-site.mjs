@@ -115,8 +115,37 @@ if (sourceData) {
 
 if (issueIndex) {
   if (!Array.isArray(issueIndex)) errors.push("Issue index must be an array");
-  else for (const item of issueIndex) {
-    for (const key of ["htmlPath", "markdownPath"]) if (item[key] && !exists(item[key])) errors.push(`Issue archive path missing: ${item[key]}`);
+  else {
+    const dates = new Set();
+    const home = read("index.html");
+    const latest = home.match(/<article id="latest-issue"[^>]*>[\s\S]*?<\/article>/) ||
+      home.match(/<article[^>]*\bid="latest-issue"[^>]*>[\s\S]*?<\/article>/);
+    for (const [i, item] of issueIndex.entries()) {
+      const date = item.date;
+      if (typeof date !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(date) ||
+          Number.isNaN(Date.parse(date)) || new Date(date).toISOString().slice(0,10) !== date) {
+        errors.push("Issue has invalid calendar date: " + date);
+        continue;
+      }
+      if (dates.has(date)) errors.push("Duplicate issue date: " + date);
+      dates.add(date);
+      if (i > 0 && issueIndex[i - 1].date <= date) errors.push("Issue dates must be strictly descending");
+      if (item.issue !== issueIndex.length - i) errors.push("Non-contiguous actual publication number: " + date);
+      if (date >= "2026-12-24" && Object.hasOwn(item, "day")) errors.push("New issues must not have course-day numbering: " + date);
+      if (!item.title?.zh?.trim() || !item.title?.en?.trim()) errors.push("Issue missing bilingual title: " + date);
+      for (const [key, extension] of [["htmlPath", "html"], ["markdownPath", "md"]]) {
+        const expected = "issues/" + date + "." + extension;
+        if (item[key] !== expected || !exists(expected)) errors.push("Missing or mismatched issue archive: " + expected);
+        else if (fs.statSync(path.join(root, expected)).size < 500) errors.push("Issue file too short: " + expected);
+      }
+      if (!home.includes('href="' + item.htmlPath + '"')) errors.push("Homepage archive link missing: " + date);
+      if (Array.isArray(searchIndex) && searchIndex.filter(x => x.path === item.htmlPath).length !== 1) errors.push("Issue must have one search record: " + date);
+      if (i === 0 && (!latest || !latest[0].includes('href="' + item.htmlPath + '"'))) errors.push("Homepage latest issue is stale: " + date);
+    }
+    for (const file of fs.readdirSync(path.join(root, "issues"))) {
+      if (/^\d{4}-\d{2}-\d{2}\.(html|md)$/.test(file) && !dates.has(file.slice(0,10))) errors.push("Unindexed issue archive: " + file);
+    }
+    console.log("Journal: " + dates.size + " actual archived publications; date, numbering, links and search checked.");
   }
 }
 

@@ -25,6 +25,14 @@ Build **惊奇与探索 / Wonder & Discovery** as a durable, bilingual, interdis
 7. Inspect the diff and confirm no progress, archive or private data was altered.
 8. Report exact changed files, commit/PR, tests actually run, failures, deployment status and remaining work. Never report a planned test as passed.
 
+## Ongoing daily journal
+- Use Asia/Shanghai calendar dates. Publish one substantive bilingual issue per natural day without a fixed end date, season reset, course-day numbering or countdown. The publication sequence is independent of course development.
+- Before editing, inspect the current main branch, issues/index.json and issues/ directory. If today's files exist, inspect rather than duplicate or overwrite. Never backdate a newly written issue or imply gaps were filled.
+- Add the date-named HTML and Markdown together. Keep issues/index.json unique, newest first, with a continuous positive integer issue number counting actual archived publications, not elapsed days. Preserve legacy day metadata and historic files as archival records only; do not use day for new issues.
+- Include a substantive cover story, 1–3 evidence-based selections, an ideas/classics perspective (at least one specific art/humanities work each week), a supported cross-disciplinary connection, an open question, English reading with 3–5 phrases and a paraphrase task, and a reflection prompt. Label evergreen material, distinguish observation, author interpretation and editorial analysis, and state source access/limits; do not invent current signals.
+- Update the home latest-issue card, date-based archive and search index in the same commit. Keep all historical links. Validate with node scripts/validate-site.mjs and node scripts/check-daily-issue.mjs on publication day. Review the diff, submit a feature-branch PR, verify CI, merge using the repository workflow, verify deployment and read back actual public pages.
+- The daily scheduled editorial automation writes and publishes; the repository Check Daily Publication workflow only detects missing files, it does not generate articles. Report failures and unverified steps honestly. Do not equate a running schedule with successful publication.
+
 ## Curriculum publication gate
 A complete lesson must include:
 - A precise, answerable central question and measurable learning objectives.
