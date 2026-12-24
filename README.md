@@ -14,7 +14,7 @@
 
 ## 体验入口 / Start here
 
-- `world.html` — 系统课程与学科地图：五个递进批次、32条学科路径、128个课程阶段、384个双语学习单元。每条路径包含核心问题、研究问题、学习方法和教材/课程锚点。 / A bilingual curriculum with five sequential batches, 32 pathways, 128 stages and 384 learning units.
+- `world.html` — 系统课程与学科地图：五个递进批次、32条学科路径、128个课程阶段、384个双语纲要节点。每条路径包含核心问题、研究问题、学习方法和教材/课程锚点。 / A bilingual curriculum with five sequential batches, 32 pathways, 128 stages and 384 bilingual outline entries.
 - `lesson.html?lesson=logic-foundations` — 首个完整引导式双语讲义：采用最近发展区、渐进提示、三道客观题和书面推理说明；选择题得分不会自动判定掌握。 / First complete ZPD-guided bilingual lesson, with graduated hints, three objective questions and written reasoning; multiple-choice scores do not automatically establish mastery.
 - `quality.html` — 课程质量审查：公开32门学科的成熟度、验收标准、已完成优化和下一阶段建设顺序。 / Curriculum quality review: maturity, acceptance criteria, delivered improvements and next development sequence.
 - `data/learning-design.json` — 32门学科共用的教学设计协议：最近发展区、难度校准、问题阶梯、横纵研究方法与课程质量门槛。 / Shared pedagogical protocol for all 32 disciplines.
@@ -34,6 +34,14 @@
 - `sources/*.html` — 本地静态来源档案，记录来源、采集日期、双语要点、编辑解释和版权说明。 / Local static source records with attribution, capture dates, bilingual key points, editorial interpretation and copyright notes.
 - `data/sources.json` — 来源元数据。 / Source metadata.
 - `data/search-index.json` — 本地双语搜索索引。 / Local bilingual search index.
+
+## 持续出版 / Ongoing publication
+
+- 每个北京时间自然日新增一期原创双语知识杂志；没有固定结束日期、学习倒计时或课程日编号。/ Publish one original bilingual knowledge issue per Asia/Shanghai calendar day, with no fixed end date, study countdown or course-day number.
+- 期号按实际已归档的出版物连续计数，不等同于自然日序号。2026-12-24起按第003期连续出版；旧的 day 字段仅为存档元数据，旧 HTML 与 Markdown 保持不变。12月17日与23日之间未见已发布档案，不补造历史。/ Issue numbers count actual archived publications. From 24 December 2026, numbering continues at Issue 003; historic day metadata and files are retained. Missing dates are not fabricated.
+- 首页提供最新一期及全部历史日期入口；搜索索引加入每期。课程独立研发，完整度遵守 V5 讲义标准。/ The homepage links to the latest issue and all archived dates; search includes each issue. Course development is independent and follows the V5 lesson standard.
+- 每日编辑计划负责生成并发布；GitHub Actions 的 Check Daily Publication 仅核验当天归档是否存在，不自动生成文章。其检查失败代表当天需要修复，不代表已经更新。/ The editorial schedule creates and publishes; the GitHub Actions check detects missing daily archives, but does not write articles.
+- 2026-12-24 更新：新增深海专题、历史期号映射、首页档案、搜索入口与索引校验。回滚时使用对该发布提交的 revert（不强推、不改写历史），保留已发布文章的独立档案；若只需修复显示，提交针对首页/索引的独立修订。/ Release note: deep-sea issue, historical mapping, homepage archive, search entry and index validation. Fix display with a targeted follow-up; use a revert if necessary, never force-push or rewrite history, and retain published archival articles.
 
 ## 设计原则 / Design principles
 

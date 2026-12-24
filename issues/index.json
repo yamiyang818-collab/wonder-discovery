@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-24",
+    "issue": 3,
+    "title": {
+      "zh": "在没有阳光的地方，生命如何获得能量？",
+      "en": "How does life find energy where sunlight never reaches?"
+    },
+    "summary": {
+      "zh": "从1977年的深海热液喷口发现，到管虫与微生物的共生、化学能与地球系统，再到北斋的海浪：理解生命如何在边界处创造新的可能。",
+      "en": "From the 1977 discovery of deep-sea vents to microbial symbiosis, chemical energy and Hokusai’s wave: explore how life finds new possibilities at boundaries."
+    },
+    "category": "science-nature",
+    "htmlPath": "issues/2026-12-24.html",
+    "markdownPath": "issues/2026-12-24.md"
+  },
+  {
     "date": "2026-12-23",
     "day": 8,
     "title": {
@@ -7,7 +22,8 @@
       "en": "The paradox of abundance: How should we measure real progress?"
     },
     "htmlPath": "issues/2026-12-23.html",
-    "markdownPath": "issues/2026-12-23.md"
+    "markdownPath": "issues/2026-12-23.md",
+    "issue": 2
   },
   {
     "date": "2026-12-17",
@@ -17,6 +33,7 @@
       "en": "How does knowledge become a capability in society?"
     },
     "htmlPath": "issues/2026-12-17.html",
-    "markdownPath": "issues/2026-12-17.md"
+    "markdownPath": "issues/2026-12-17.md",
+    "issue": 1
   }
 ]
