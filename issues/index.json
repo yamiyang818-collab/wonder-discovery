@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-24",
+    "issue": 3,
+    "title": {
+      "zh": "树荫的价值：城市如何创造可以感知的自然？",
+      "en": "The value of shade: Designing nature into cities"
+    },
+    "htmlPath": "issues/2026-12-24.html",
+    "markdownPath": "issues/2026-12-24.md"
+  },
+  {
     "date": "2026-12-23",
     "day": 8,
     "title": {
