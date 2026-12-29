@@ -224,3 +224,28 @@ if (!read("index.html").includes('href="english/index.html"') ||
     searchIndex.filter(x => x.path === "english/index.html").length !== 1)
   throw new Error("Independent English navigation or search entry missing");
 console.log("English: " + english.length + " archived lessons; unique dates, duration, word count, navigation and search checked.");
+
+// Editorial landing pages: validate stable navigation, real article links and source records.
+// This is structural validation, not scholarly review of claims or learning outcomes.
+const front = read("index.html");
+for (const id of ["latest-issue","journal","topics","learning","studio","archive","explore","missions","library"]) {
+  if (front.match(new RegExp('id="' + id + '"', "g"))?.length !== 1)
+    throw new Error("Missing or duplicate editorial section: " + id);
+}
+if (!front.includes('href="topics/index.html"') || !front.includes('href="english/index.html"'))
+  throw new Error("Missing topical or English front-page navigation");
+const topicalHub = read("topics/index.html");
+let topicCount = 0;
+for (const name of fs.readdirSync(path.join(root, "topics"))) {
+  if (name === "index.html" || !name.endsWith(".html")) continue;
+  const article = read("topics/" + name);
+  if (!topicalHub.includes('href="' + name + '"') ||
+      searchIndex.filter(x => x.path === "topics/" + name).length !== 1)
+    throw new Error("Feature not listed in topical hub or search: " + name);
+  if (article.length < 3000 || !article.includes('lang="en"') ||
+      !article.includes("Sources &amp; evidence") ||
+      (article.match(/href="https:\/\//g) || []).length < 2)
+    throw new Error("Feature lacks substantive structure or sources: " + name);
+  topicCount++;
+}
+console.log("Editorial features: " + topicCount + " indexed bilingual articles with source links; stable front-page navigation checked.");

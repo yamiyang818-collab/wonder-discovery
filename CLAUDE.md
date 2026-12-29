@@ -33,6 +33,12 @@ Build **惊奇与探索 / Wonder & Discovery** as a durable, bilingual, interdis
 - Update the home latest-issue card, date-based archive and search index in the same commit. Keep all historical links. Validate with node scripts/validate-site.mjs and node scripts/check-daily-issue.mjs on publication day. Review the diff, submit a feature-branch PR, verify CI, merge using the repository workflow, verify deployment and read back actual public pages.
 - The daily scheduled editorial automation writes and publishes; the repository Check Daily Publication workflow only detects missing files, it does not generate articles. Report failures and unverified steps honestly. Do not equate a running schedule with successful publication.
 
+## Content-first editorial experience
+- The homepage is an editorial front page, not a feature catalogue. Put the real latest issue and latest English lesson above the thematic features, learning pathways and practice tools. Preserve the stable IDs `latest-issue`, `journal`, `topics`, `learning`, `studio`, `archive`, `explore`, `missions`, and `library` so existing links and checks continue working.
+- In homepage updates, preserve the `feature-layout` structure and `id="latest-issue"` article. Use an accurate cover image only when its relevance, source and reuse permission are verified; omit it if unavailable, never retain an unrelated prior issue's image. Maintain all prior issue hyperlinks in the archive. Add newly published English entries to both English index data and the static fallback list; the English landing page derives its current lesson and review dates from actual dates, not fictional progress.
+- Independent topical features under `topics/` are substantive evergreen dossiers, not additional numbered daily issues and not complete curriculum lessons. A new feature needs a concrete question, mechanism or close analysis, evidence/case, uncertainty, bilingual explanation, meaningful practice and a traceable source record. Do not create empty categories or replace historic journal files. Link new features from topics/index.html and data/search-index.json.
+- Keep the visible practice studio connected to actual published material; each task should specify an inspectable output and observable criteria. Distinguish editorial estimates from demonstrated mastery. Keep all personal study outputs private unless separately authorised.
+
 ## Curriculum publication gate
 A complete lesson must include:
 - A precise, answerable central question and measurable learning objectives.
