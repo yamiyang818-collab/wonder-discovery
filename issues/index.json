@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-30",
+    "issue": 4,
+    "title": {
+      "zh": "秩序不一定来自中心：共享资源如何避免耗竭？",
+      "en": "Order without a single centre: How can shared resources avoid depletion?"
+    },
+    "summary": {
+      "zh": "从尼泊尔灌溉系统到行为实验与勃鲁盖尔的《收割者》，理解规则、信任和反馈如何把个体选择变成集体能力。",
+      "en": "From irrigation in Nepal to behavioural experiments and Bruegel’s The Harvesters, explore how rules, trust and feedback turn individual choices into collective capacity."
+    },
+    "category": "human-society",
+    "htmlPath": "issues/2026-12-30.html",
+    "markdownPath": "issues/2026-12-30.md"
+  },
+  {
     "date": "2026-12-24",
     "issue": 3,
     "title": {

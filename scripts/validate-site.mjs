@@ -190,3 +190,31 @@ if (errors.length) {
   process.exit(1);
 }
 console.log("\nStatic validation passed.");
+
+// Independent English archive. Dates are real published dates, not course-day numbers.
+const english = JSON.parse(read("english/index.json"));
+const englishHome = read("english/index.html");
+const englishSeen = new Set();
+if (!Array.isArray(english) || !english.length) throw new Error("English archive is empty");
+for (const [i, entry] of english.entries()) {
+  const {date, htmlPath} = entry;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || Number.isNaN(Date.parse(date)) ||
+      new Date(date).toISOString().slice(0,10) !== date || englishSeen.has(date) ||
+      (i > 0 && english[i-1].date <= date)) throw new Error("Invalid or duplicate English date: " + date);
+  englishSeen.add(date);
+  if (htmlPath !== "english/" + date + ".html" || !exists(htmlPath) ||
+      !entry.title?.zh || !entry.title?.en || entry.minutes < 30 || entry.minutes > 45 ||
+      entry.words < 250 || entry.words > 450)
+    throw new Error("Incomplete English index entry: " + date);
+  if (!englishHome.includes('href="' + date + '.html"') ||
+      searchIndex.filter(x => x.path === htmlPath).length !== 1)
+    throw new Error("English archive or search link missing: " + date);
+}
+for (const name of fs.readdirSync(path.join(root, "english"))) {
+  if (/^\d{4}-\d{2}-\d{2}\.html$/.test(name) && !englishSeen.has(name.slice(0,10)))
+    throw new Error("Unindexed English lesson: " + name);
+}
+if (!read("index.html").includes('href="english/index.html"') ||
+    searchIndex.filter(x => x.path === "english/index.html").length !== 1)
+  throw new Error("Independent English navigation or search entry missing");
+console.log("English: " + english.length + " archived lessons; unique dates, duration, word count, navigation and search checked.");
