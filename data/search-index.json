@@ -10,6 +10,21 @@
     "keywords": "专题研究 机制 证据 科学自然 技术商业 艺术人文 research features"
   },
   {
+    "title": "为什么读过很多书，却不一定真正学会？ / Why does reading more not necessarily lead to learning?",
+    "path": "topics/retrieval-practice.html",
+    "keywords": "认知科学 心理学 学习 记忆 提取练习 间隔复习 测试效应 Roediger Karpicke retrieval practice memory retention cognitive science"
+  },
+  {
+    "title": "大语言模型如何在一句话里找到相关信息？ / How does a language model find relevant information within a sentence?",
+    "path": "topics/transformer-attention.html",
+    "keywords": "AI 人工智能 Transformer 注意力 语言模型 词元 Q K V softmax attention next token 解释 causality"
+  },
+  {
+    "title": "为什么好的拍卖不只是把东西卖给出价最高的人？ / Why is a good auction more than selling to the highest bidder?",
+    "path": "topics/auction-design.html",
+    "keywords": "经济学 市场设计 拍卖理论 频谱 FCC 诺贝尔 Milgrom Wilson 赢家诅咒 组合 机制设计 auction spectrum winner curse market design"
+  },
+  {
     "title": "海底山脉和深海沟，为什么会同时存在？ / Why ridges and trenches coexist",
     "path": "topics/seafloor.html",
     "keywords": "海洋 地质 海底山脉 洋中脊 马里亚纳 海沟 扩张 俯冲 地球科学 NOAA USGS seafloor ridge trench tectonics"

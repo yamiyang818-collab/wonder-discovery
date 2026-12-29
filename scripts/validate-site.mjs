@@ -249,3 +249,18 @@ for (const name of fs.readdirSync(path.join(root, "topics"))) {
   topicCount++;
 }
 console.log("Editorial features: " + topicCount + " indexed bilingual articles with source links; stable front-page navigation checked.");
+
+// Long-form research features: require the visible evidence / practice / source path.
+const newResearchFeatures = ["retrieval-practice.html","transformer-attention.html","auction-design.html"];
+for (const filename of newResearchFeatures) {
+  const article = read("topics/" + filename);
+  for (const section of ["mechanism","evidence","limits","practice","output","sources"]) {
+    if (article.match(new RegExp('id="' + section + '"', "g"))?.length !== 1)
+      throw new Error("Missing deep feature section " + section + " in " + filename);
+  }
+  if ((article.match(/<details>/g) || []).length !== 3 ||
+      (article.match(/lang="en"/g) || []).length < 15 ||
+      !front.includes('href="topics/' + filename + '"'))
+    throw new Error("Deep feature practice, bilingual explanation or front page missing: " + filename);
+}
+console.log("Research dossier structure: 3 new features, each with evidence, limits, 3 hidden-answer checks, output and sources.");
