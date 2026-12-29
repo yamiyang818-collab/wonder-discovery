@@ -164,7 +164,12 @@ for (const file of htmlFiles) {
   const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
   for (const [i, match] of scripts.entries()) {
     const attrs = match[1] || "";
-    if (/\bsrc\s*=/.test(attrs)) errors.push(`${file}: external script import found; review and vendor/pin before use`);
+    if (/\bsrc\s*=/.test(attrs)) {
+      const src = attrs.match(/\bsrc=["']([^"']+)["']/)?.[1];
+      const resolved = src && path.posix.normalize(path.posix.join(path.posix.dirname(file), src));
+      if (resolved !== "assets/editorial.js" || !exists(resolved)) errors.push(`${file}: unapproved script import`);
+      else try { new vm.Script(read(resolved), {filename: resolved}); } catch(e) { errors.push(`${resolved}: syntax error — ${e.message}`); }
+    }
     const type = attrs.match(/\btype=["']([^"']+)["']/i)?.[1];
     if (!type || /javascript|module/i.test(type)) {
       try { new vm.Script(match[2], { filename: `${file}#script-${i + 1}` }); }

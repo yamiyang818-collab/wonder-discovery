@@ -10,6 +10,16 @@
     "keywords": "专题研究 机制 证据 科学自然 技术商业 艺术人文 research features"
   },
   {
+    "title": "没有中央大脑，系统如何运转？ / How do systems coordinate without a single centre?",
+    "path": "topics/distributed-governance.html",
+    "keywords": "治理 奥斯特罗姆 鳕鱼 章鱼 分布式 控制 资源 渔场 commons cod octopus"
+  },
+  {
+    "title": "AI为何需要电网，而不只是芯片？ / Why does AI need the grid, not just chips?",
+    "path": "topics/compute-infrastructure.html",
+    "keywords": "算力 数据中心 电网 电量 冷却 PUE IEA 工程 AI data centre grid electricity cooling"
+  },
+  {
     "title": "为什么读过很多书，却不一定真正学会？ / Why does reading more not necessarily lead to learning?",
     "path": "topics/retrieval-practice.html",
     "keywords": "认知科学 心理学 学习 记忆 提取练习 间隔复习 测试效应 Roediger Karpicke retrieval practice memory retention cognitive science"

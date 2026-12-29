@@ -25,4 +25,6 @@ jobs:
         with:
           node-version: 22
       - name: Validate JSON, curriculum, links and inline scripts
-        run: node scripts/validate-site.mjs
+        run: |
+          node scripts/validate-site.mjs
+          node scripts/test-editorial.mjs
