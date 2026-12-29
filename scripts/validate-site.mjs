@@ -206,6 +206,12 @@ for (const [i, entry] of english.entries()) {
       !entry.title?.zh || !entry.title?.en || entry.minutes < 30 || entry.minutes > 45 ||
       entry.words < 250 || entry.words > 450)
     throw new Error("Incomplete English index entry: " + date);
+  const lessonHtml = read(htmlPath);
+  const passages = [...lessonHtml.matchAll(/<p class="passage" lang="en" data-read>([\s\S]*?)<\/p>/g)];
+  const passageWords = passages.reduce((n, p) => n + p[1].trim().split(/\s+/).length, 0);
+  const readTargets = [...lessonHtml.matchAll(/<p\b[^>]*\bdata-read(?:\s|>)/g)];
+  if (!passages.length || passageWords !== entry.words || readTargets.length !== passages.length)
+    throw new Error("English passage length or TTS target mismatch: " + date);
   if (!englishHome.includes('href="' + date + '.html"') ||
       searchIndex.filter(x => x.path === htmlPath).length !== 1)
     throw new Error("English archive or search link missing: " + date);
