@@ -1,0 +1,56 @@
+[
+  {
+    "date": "2026-12-30",
+    "id": "ai-and-energy",
+    "title": {
+      "zh": "AI 与能源：从算力需求到电力约束",
+      "en": "AI and energy: from computing demand to power constraints"
+    },
+    "path": "english/press/ai-and-energy.html",
+    "articles": [
+      {
+        "id": "mechanism",
+        "title": {
+          "zh": "为什么 AI 需要电力与冷却？",
+          "en": "Why AI needs power and cooling"
+        },
+        "source": "MIT News · Adam Zewe",
+        "url": "https://news.mit.edu/2025/explained-generative-ai-environmental-impact-0117",
+        "published": "2025-01-17",
+        "verified": "2026-12-30",
+        "access": "检索结果提供开头及相关正文；未逐段核验全文。",
+        "quoteWords": 7,
+        "bridgeWords": 170
+      },
+      {
+        "id": "scale",
+        "title": {
+          "zh": "数据中心的用电会增长多少？",
+          "en": "How large might electricity demand become?"
+        },
+        "source": "International Energy Agency (IEA)",
+        "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai",
+        "published": "2025-04-10",
+        "verified": "2026-12-30",
+        "access": "已检索章节相关正文、报告概要和报告日期；未逐页核验模型附录。报告网页标注 CC BY 4.0。",
+        "quoteWords": 14,
+        "bridgeWords": 170
+      },
+      {
+        "id": "efficiency",
+        "title": {
+          "zh": "效率更高，是否意味着用电更少？",
+          "en": "Does higher efficiency mean lower total consumption?"
+        },
+        "source": "U.S. Department of Energy · FEMP",
+        "url": "https://www.energy.gov/cmei/femp/cooling-water-efficiency-opportunities-federal-data-centers",
+        "published": "网页未核验确切发布日期",
+        "verified": "2026-12-30",
+        "access": "已核验网页检索结果中的定义和公式；未逐项核验所有运维建议。",
+        "quoteWords": 3,
+        "bridgeWords": 180
+      }
+    ],
+    "expressions": 8
+  }
+]
