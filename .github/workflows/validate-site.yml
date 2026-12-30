@@ -29,3 +29,4 @@ jobs:
           node scripts/validate-site.mjs
           node scripts/test-editorial.mjs
           node scripts/test-workbench.mjs
+          node scripts/test-press.mjs
