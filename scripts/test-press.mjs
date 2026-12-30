@@ -63,7 +63,7 @@ const phraseStatus={},progress={},marker={closest:()=>({dataset:{reflect:'press/
 const doc={documentElement:{dataset:{}},querySelector:q=>({'[data-press-topic]':topic,'#phrase-status':phraseStatus,'#press-progress':progress}[q]||null),querySelectorAll:q=>({'[data-phrase]':[row],'[data-save-phrase]':[button],'[data-press-complete]':[marker]}[q]||[])};
 const storage={getItem:k=>map.get(k)??null,setItem:(k,v)=>map.set(k,v)};
 const events={};const window={WDWorkbench:core,addEventListener:(n,f)=>{events[n]=f}};
-vm.runInNewContext(read('assets/press.js'),{window,document:doc,localStorage:storage});
+vm.runInNewContext(read('assets/press-v2.js'),{window,document:doc,localStorage:storage});
 assert.equal(button.disabled,false);assert.match(progress.textContent,/1 \/ 1/);
 button.click();
 let book=JSON.parse(map.get(core.VOCAB_KEY));assert.deepEqual(book.cards[stored.id],stored);
@@ -72,3 +72,22 @@ assert.equal(map.get('wd-workbench-v1'),'private');
 const before=map.get(core.VOCAB_KEY);button.click();assert.equal(map.get(core.VOCAB_KEY),before);
 map.set(core.VOCAB_KEY,'corrupt');events.pageshow();assert.equal(button.disabled,true);button.click();assert.equal(map.get(core.VOCAB_KEY),'corrupt');
 console.log('Press: actual source archive, three reading bridges, translations, links, separated practice, eight phrase cards, real manual progress and non-destructive vocabulary save passed.');
+
+// Simulate actual media controls with a two-sentence audio element and matching offsets.
+const control=(extras={})=>({listeners:{},addEventListener(n,f){this.listeners[n]=f},...extras});
+const astatus={}, full=control(), one=control(), rate=control({value:'0.75'}), sentence=control({options:[{},{}],value:'1'}), loop=control({checked:false});
+const audio=control({dataset:{boundaries:'[0,2,5]'},paused:true,currentTime:0,playbackRate:1,ended:false,
+  play(){this.paused=false;this.listeners.play?.();return Promise.resolve();},
+  pause(){this.paused=true;this.listeners.pause?.();}});
+const scope={querySelector:q=>({'[data-rate]':rate,'[data-sentence]':sentence,'[data-loop]':loop}[q]),querySelectorAll:()=>[]};
+const box={querySelector:q=>({audio,'[data-fallback-status]':astatus,'[data-fallback-one]':one,'[data-fallback-all]':full}[q]),closest:()=>scope};
+const audioDoc={...doc,querySelectorAll:q=>({'[data-fallback] audio':[audio],'[data-fallback]':[box],'[data-phrase]':[],'[data-save-phrase]':[],'[data-press-complete]':[marker]}[q]||[])};
+map.set(core.VOCAB_KEY,'{"cards":{}}');
+vm.runInNewContext(read('assets/press-v2.js'),{window,document:audioDoc,localStorage:storage});
+assert.match(astatus.textContent,/2 句定位/);
+assert.equal(audio.playbackRate,.75);
+one.listeners.click();assert.equal(audio.paused,false);assert.equal(audio.currentTime,2);
+audio.currentTime=5;audio.listeners.timeupdate();assert.equal(audio.paused,true);assert.match(astatus.textContent,/当前句播放完成/);
+loop.checked=true;one.listeners.click();audio.currentTime=5;audio.listeners.timeupdate();assert.equal(audio.paused,false);assert.equal(audio.currentTime,2);
+full.listeners.click();assert.equal(audio.currentTime,0);
+console.log('Static audio fallback: init, speed, full track, sentence seeking, stop-at-boundary and sentence loop passed.');
