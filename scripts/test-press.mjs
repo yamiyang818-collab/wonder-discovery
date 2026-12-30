@@ -36,6 +36,18 @@ for(const [i,entry] of archive.entries()){
     for(const p of section.matchAll(/<p class="reading-text" lang="en" data-read>(.*?)<\/p>/g))count+=p[1].split(/\s+/).length;
     assert.equal(count,article.bridgeWords);assert.ok(count>=150&&count<=250);
     assert.equal((section.match(/class="wd-translation"/g)||[]).length,(section.match(/data-read>/g)||[]).length);
+    if(article.audioPath){
+      assert.ok(fs.statSync(article.audioPath).size>5000);
+      assert.ok(article.audioSeconds>0&&article.audioType.includes('synthetic'));
+      const bounds=JSON.parse(section.match(/data-boundaries='([^']+)'/)[1]);
+      assert.equal(bounds.length,article.sentenceCount+1);
+      assert.equal(bounds[0],0);assert.equal(bounds.at(-1),article.audioSeconds);
+      assert.ok(bounds.every((n,i)=>Number.isFinite(n)&&(!i||n>bounds[i-1])));
+      const sentenceCount=[...section.matchAll(/<p class="reading-text" lang="en" data-read>(.*?)<\/p>/g)]
+        .flatMap(p=>Array.from(new Intl.Segmenter('en',{granularity:'sentence'}).segment(p[1]))).length;
+      assert.equal(article.sentenceCount,sentenceCount);
+      assert.ok(section.includes('data-fallback-one')&&section.includes('data-fallback-all'));
+    }
   }
 }
 assert.ok([...sourcesByURL.values()].every(n=>n<=25));

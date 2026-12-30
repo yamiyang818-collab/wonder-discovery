@@ -20,7 +20,11 @@
         "verified": "2026-12-30",
         "access": "检索结果提供开头及相关正文；未逐段核验全文。",
         "quoteWords": 7,
-        "bridgeWords": 170
+        "bridgeWords": 170,
+        "audioPath": "english/press/audio/ai-and-energy-mechanism.mp3",
+        "audioSeconds": 65.36,
+        "audioType": "Flite synthetic US English (offline fallback, not human recording)",
+        "sentenceCount": 13
       },
       {
         "id": "scale",
@@ -34,7 +38,11 @@
         "verified": "2026-12-30",
         "access": "已检索章节相关正文、报告概要和报告日期；未逐页核验模型附录。报告网页标注 CC BY 4.0。",
         "quoteWords": 14,
-        "bridgeWords": 170
+        "bridgeWords": 170,
+        "audioPath": "english/press/audio/ai-and-energy-scale.mp3",
+        "audioSeconds": 72.29,
+        "audioType": "Flite synthetic US English (offline fallback, not human recording)",
+        "sentenceCount": 11
       },
       {
         "id": "efficiency",
@@ -48,7 +56,11 @@
         "verified": "2026-12-30",
         "access": "已核验网页检索结果中的定义和公式；未逐项核验所有运维建议。",
         "quoteWords": 3,
-        "bridgeWords": 180
+        "bridgeWords": 180,
+        "audioPath": "english/press/audio/ai-and-energy-efficiency.mp3",
+        "audioSeconds": 77.905,
+        "audioType": "Flite synthetic US English (offline fallback, not human recording)",
+        "sentenceCount": 14
       }
     ],
     "expressions": 8

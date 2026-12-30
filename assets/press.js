@@ -56,4 +56,53 @@
   // Re-read on returning from vocabulary lab so removed/reviewed cards are reflected.
   window.addEventListener('pageshow',()=>{paint();progress()});
   paint();progress();
+  // Static synthetic files are independent of browser speech synthesis. Media time is
+  // measured from the same Intl.Segmenter sentence order as editorial.js.
+  const fallbackPlayers=$$('[data-fallback] audio');
+  $$('[data-fallback]').forEach(box=>{
+    const audio=$('audio',box), scope=box.closest('[data-speech-scope]');
+    const rate=$('[data-rate]',scope), sentence=$('[data-sentence]',scope), loop=$('[data-loop]',scope);
+    const status=$('[data-fallback-status]',box), single=$('[data-fallback-one]',box);
+    const update=x=>status.textContent=x;
+    let bounds, segment=null;
+    try { bounds=JSON.parse(audio.dataset.boundaries); }
+    catch (_) { bounds=[]; }
+    const valid=Array.isArray(bounds)&&bounds.length===sentence.options.length+1&&bounds[0]===0&&bounds.every((v,i)=>Number.isFinite(v)&&(i===0||v>bounds[i-1]));
+    single.disabled=!valid;
+    if(!valid)update('句子对齐不匹配；仍可播放完整备用音轨。');
+    const speed=()=>{audio.playbackRate=Number(rate.value)||1;};
+    rate.addEventListener('change',speed);
+    speed();
+    function start(at, end=null){
+      segment=end===null?null:{start:at,end};
+      try{
+        speed();audio.currentTime=at;
+        Promise.resolve(audio.play()).catch(()=>update('备用音轨未能播放；请尝试播放器本身。'));
+      }catch(_){update('备用音轨无法加载或播放。');}
+    }
+    $('[data-fallback-all]',box).addEventListener('click',()=>start(0));
+    single.addEventListener('click',()=>{
+      const i=Number(sentence.value);
+      if(!valid||!Number.isInteger(i)||i<0||i>=bounds.length-1)return;
+      start(bounds[i],bounds[i+1]);
+    });
+    audio.addEventListener('play',()=>{
+      for(const other of fallbackPlayers)if(other!==audio)other.pause();
+      try{window.speechSynthesis?.cancel();}catch(_){}
+      update('备用合成音轨播放中 · '+audio.playbackRate+'×');
+    });
+    audio.addEventListener('timeupdate',()=>{
+      if(segment&&audio.currentTime>=segment.end){
+        if(loop.checked&&!audio.paused){audio.currentTime=segment.start;}
+        else{audio.pause();segment=null;update('当前句播放完成。');}
+      }
+    });
+    audio.addEventListener('ended',()=>{segment=null;update('备用全文播放完成。');});
+    audio.addEventListener('error',()=>update('备用音轨无法加载；可改用设备 TTS 或阅读。'));
+    // Native controls remain available for full-track seeking.
+    for(const control of $$('[data-play-all],[data-play-one],[data-stop]',scope)){
+      control.addEventListener('click',()=>{for(const player of fallbackPlayers)player.pause();segment=null;});
+    }
+  });
+  window.addEventListener('pagehide',()=>fallbackPlayers.forEach(a=>a.pause()));
 })();
