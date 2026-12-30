@@ -1,5 +1,15 @@
 [
   {
+    "title": "学习工作台 / Learning Desk",
+    "path": "workbench.html",
+    "keywords": "今日任务 英语 系统 学习 研究 作品 反馈 自检 practice learning workbench logic research"
+  },
+  {
+    "title": "英语实验室：点词精读与间隔复习 / English Lab",
+    "path": "english/lab.html",
+    "keywords": "英文 英语 点击单词 生词本 复习 单句 朗读 词汇 spaced repetition vocabulary recall"
+  },
+  {
     "title": "2026-12-30｜秩序不一定来自中心：共享资源如何避免耗竭？ / Order without a single centre: How can shared resources avoid depletion?",
     "path": "issues/2026-12-30.html",
     "keywords": "奥斯特罗姆 公地资源 尼泊尔 灌溉 行为实验 多中心治理 收割者 Ostrom commons irrigation polycentric governance Bruegel"

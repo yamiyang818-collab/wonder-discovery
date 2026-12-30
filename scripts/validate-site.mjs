@@ -167,7 +167,7 @@ for (const file of htmlFiles) {
     if (/\bsrc\s*=/.test(attrs)) {
       const src = attrs.match(/\bsrc=["']([^"']+)["']/)?.[1];
       const resolved = src && path.posix.normalize(path.posix.join(path.posix.dirname(file), src));
-      if (resolved !== "assets/editorial.js" || !exists(resolved)) errors.push(`${file}: unapproved script import`);
+      if (!["assets/editorial.js","assets/workbench-core.js","assets/workbench.js","assets/english-lab.js"].includes(resolved) || !exists(resolved)) errors.push(`${file}: unapproved script import`);
       else try { new vm.Script(read(resolved), {filename: resolved}); } catch(e) { errors.push(`${resolved}: syntax error — ${e.message}`); }
     }
     const type = attrs.match(/\btype=["']([^"']+)["']/i)?.[1];
