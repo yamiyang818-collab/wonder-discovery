@@ -4,3 +4,5 @@
 @media(max-width:780px){.columns{grid-template-columns:1fr}.sticky{position:static}.tracks{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap{padding:0 15px}.english-passage{font-size:19px}nav{gap:12px}.panel{padding:15px}.word-detail{scroll-margin-top:12px}}
 @media(max-width:380px){.tracks{grid-template-columns:1fr}.brand{width:100%}.btn{padding:9px 11px}.metrics{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.history-delete{border:none;background:transparent;color:var(--muted);font-size:12px;text-decoration:underline;padding:4px 0}.history-list .history-delete{width:auto;text-align:right}
