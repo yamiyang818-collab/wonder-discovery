@@ -1,5 +1,50 @@
 [
   {
+    "title": "阅读 / Reading — 书籍、演讲、原始资料",
+    "path": "reading/index.html",
+    "keywords": "阅读 书籍 经典 演讲 访谈 言论 文学 哲学 科学 读书 book speech reading"
+  },
+  {
+    "title": "费曼：科学诚信 / Cargo Cult Science",
+    "path": "reading/index.html#feynman-integrity",
+    "keywords": "Richard P. Feynman 演讲 / Speech 费曼：科学诚信"
+  },
+  {
+    "title": "国富论：分工如何创造生产力 / The Wealth of Nations",
+    "path": "reading/index.html#smith-division",
+    "keywords": "Adam Smith 书籍 / Book 国富论：分工如何创造生产力"
+  },
+  {
+    "title": "物种起源：生存斗争的真正含义 / On the Origin of Species",
+    "path": "reading/index.html#darwin-struggle",
+    "keywords": "Charles Darwin 书籍 / Book 物种起源：生存斗争的真正含义"
+  },
+  {
+    "title": "沉思录：如何面对不可控的行动 / Meditations",
+    "path": "reading/index.html#aurelius-reflection",
+    "keywords": "Marcus Aurelius 书籍 / Book 沉思录：如何面对不可控的行动"
+  },
+  {
+    "title": "茶之书：日常如何成为审美经验 / The Book of Tea",
+    "path": "reading/index.html#okakura-tea",
+    "keywords": "Kakuzo Okakura 书籍 / Book 茶之书：日常如何成为审美经验"
+  },
+  {
+    "title": "韦布主镜：材料、工艺与系统制造 / Webb’s Mirrors",
+    "path": "reading/index.html#webb-engineering",
+    "keywords": "NASA Science 工程资料 / Technical reading 韦布主镜：材料、工艺与系统制造"
+  },
+  {
+    "title": "如何制造一面能看见早期宇宙的镜子？ / How do we build a mirror that can see the early universe?",
+    "path": "issues/2026-12-31.html",
+    "keywords": "韦布 望远镜 光学 铍 镜面 精密制造 供应链 反馈 控制 Webb telescope optics manufacturing"
+  },
+  {
+    "title": "为什么大镜面必须作为系统运作 / Why a big mirror must work as a system",
+    "path": "english/2026-12-31.html",
+    "keywords": "英语 口语 朗读 技术 精密工程 precision engineering mirror"
+  },
+  {
     "title": "外刊阅读：窄式阅读与主动表达 / Narrow Reading",
     "path": "english/press/index.html",
     "keywords": "外刊 窄式阅读 英语 表达 搭配 听读 跟读 连续主题 press narrow reading collocations listening"
