@@ -283,3 +283,10 @@ for (const item of readingCatalog) {
 }
 for (const file of ["competition.html","digital-economy.html","innovation.html","counterfactual-ai.html"]) if(!readingPage.includes('href="'+file+'"')) throw new Error("Reading room missing: "+file);
 console.log("Reading library: "+readingIds.size+" curated entries, source metadata, links, search and historic reading rooms checked.");
+
+// Guided inquiry: stable entry points, substantive bilingual tasks and source references.
+const inquiry = read("inquiry.html");
+for (const id of ["method","industry","science","perception","output"]) if (inquiry.match(new RegExp('id="'+id+'"',"g"))?.length!==1) throw new Error("Missing inquiry section: "+id);
+for (const p of ["index.html","research.html","workbench.html"]) if(!read(p).includes('href="inquiry.html"')) throw new Error("Missing inquiry entry: "+p);
+if(searchIndex.filter(x=>x.path==="inquiry.html").length!==1 || !inquiry.includes('href="research.html#title"') || (inquiry.match(/lang="en"/g)||[]).length<12 || (inquiry.match(/href="https:\/\//g)||[]).length<3 || !inquiry.includes("教学假设") || !inquiry.includes("3.75")) throw new Error("Incomplete inquiry practice, source or search structure");
+console.log("Inquiry lab: three guided projects, source links, bilingual tasks, existing private research workflow and entry points checked.");
