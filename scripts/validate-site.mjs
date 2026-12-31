@@ -269,3 +269,17 @@ for (const filename of newResearchFeatures) {
     throw new Error("Deep feature practice, bilingual explanation or front page missing: " + filename);
 }
 console.log("Research dossier structure: 3 new features, each with evidence, limits, 3 hidden-answer checks, output and sources.");
+
+// Reading library: check metadata, anchored navigation and archive discoverability.
+const readingCatalog = JSON.parse(read("reading/index.json"));
+const readingPage = read("reading/index.html");
+const readingIds = new Set();
+if (!Array.isArray(readingCatalog) || readingCatalog.length < 1) throw new Error("Empty reading library");
+if (!front.includes('href="reading/index.html"') || searchIndex.filter(x=>x.path==="reading/index.html").length!==1) throw new Error("Reading entry is missing");
+for (const item of readingCatalog) {
+  if (!item.id || readingIds.has(item.id) || !item.title || !item.en || !item.author || !item.originalDate || !item.verified || !item.added || !item.scope || !item.location || !item.zh || !item.eng || !item.task || !/^https:\/\//.test(item.source)) throw new Error("Incomplete reading source: "+item.id);
+  readingIds.add(item.id);
+  if (!readingPage.includes('id="'+item.id+'"') || !readingPage.includes('href="'+item.source+'"') || searchIndex.filter(x=>x.path==="reading/index.html#"+item.id).length!==1) throw new Error("Reading item missing page/source/search: "+item.id);
+}
+for (const file of ["competition.html","digital-economy.html","innovation.html","counterfactual-ai.html"]) if(!readingPage.includes('href="'+file+'"')) throw new Error("Reading room missing: "+file);
+console.log("Reading library: "+readingIds.size+" curated entries, source metadata, links, search and historic reading rooms checked.");

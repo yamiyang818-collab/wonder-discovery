@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-31",
+    "issue": 5,
+    "title": {
+      "zh": "如何制造一面能看见早期宇宙的镜子？",
+      "en": "How do we build a mirror that can see the early universe?"
+    },
+    "summary": {
+      "zh": "从韦布望远镜的分段镜面、低温制造、精密校准和微流星体撞击，理解设计、供应链与反馈如何共同决定工程性能。",
+      "en": "Webb’s segmented optics, cryogenic manufacturing, alignment and impact damage reveal how design, supply chains and feedback jointly shape engineering performance."
+    },
+    "category": "science-engineering",
+    "htmlPath": "issues/2026-12-31.html",
+    "markdownPath": "issues/2026-12-31.md"
+  },
+  {
     "date": "2026-12-30",
     "issue": 4,
     "title": {
