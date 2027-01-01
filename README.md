@@ -1,12 +1,12 @@
-# 惊奇与探索｜Wonder & Discovery
+# 网站说明 / Website
 
-**一座开放、可漫游、可共同建设的知识探索岛。 / An open island of knowledge to explore and build together.**
+**阅读、学习、思考与写作。 / Reading, learning, thinking and writing.**
 
 这里不是一门需要按时完成的课程，也不是追逐热点的资讯流。它从真实问题出发，穿过科学、技术、自然、社会、哲学、艺术与文化，让好奇心成为理解世界、独立思考、创造作品和建立连接的起点。 / This is neither a course to rush through nor a feed chasing trends. It begins with real questions and wanders across science, technology, nature, society, philosophy, art and culture, turning curiosity into understanding, independent thought, original work and human connection.
 
 ## 课程架构更新 / Curriculum architecture
 
-- 2026-12-23：32门学科按学习逻辑重组为五个递进批次：认知基础（5门）、理解世界（6门）、理解技术与未来（6门）、理解经济与社会（7门）、理解人类与创造（8门）。保留每门学科四阶段、12个学习单元的结构；批次是建议学习顺序，不限制跨领域探索。 / The 32 disciplines are organised into five learning batches: cognitive foundations (5), understanding the world (6), technology and the future (6), economics and society (7), and humanity and creation (8). Each discipline retains four stages and 12 learning units; the sequence guides learning without restricting exploration.
+- 2026-12-23：32门学科按学习逻辑重组为五个递进批次：认知基础（5门）、理解世界（6门）、理解技术与未来（6门）、理解经济与社会（7门）、理解人类与创造（8门）。保留每门学科四阶段、12个学习单元的结构；批次是建议学习顺序，不限制跨领域学习。 / The 32 disciplines are organised into five learning batches: cognitive foundations (5), understanding the world (6), technology and the future (6), economics and society (7), and humanity and creation (8). Each discipline retains four stages and 12 learning units; the sequence guides learning without restricting exploration.
 
 ## 教学设计更新 / Pedagogy update
 
@@ -18,17 +18,17 @@
 - `lesson.html?lesson=logic-foundations` — 首个完整引导式双语讲义：采用最近发展区、渐进提示、三道客观题和书面推理说明；选择题得分不会自动判定掌握。 / First complete ZPD-guided bilingual lesson, with graduated hints, three objective questions and written reasoning; multiple-choice scores do not automatically establish mastery.
 - `quality.html` — 课程质量审查：公开32门学科的成熟度、验收标准、已完成优化和下一阶段建设顺序。 / Curriculum quality review: maturity, acceptance criteria, delivered improvements and next development sequence.
 - `data/learning-design.json` — 32门学科共用的教学设计协议：最近发展区、难度校准、问题阶梯、横纵研究方法与课程质量门槛。 / Shared pedagogical protocol for all 32 disciplines.
-- `research.html` — 探索笔记：本地保存研究问题、假设、证据、反例、修订判断和原创作品；支持 JSON 备份与导入。 / A local-first research notebook with JSON export and import.
+- `research.html` — 笔记：本地保存研究问题、假设、证据、反例、修订判断和原创作品；支持 JSON 备份与导入。 / A local-first research notebook with JSON export and import.
 
-- `explore.html` — 多层级探索地图：领域 → 主题 → 核心问题 → 机制与证据；包含 90 个探索节点、面包屑、树形导航、站内搜索和跨层级跳转。 / Multi-level atlas: fields → topics → questions → mechanisms and evidence, with 90 nodes, breadcrumbs, tree navigation, search and cross-level links.
+- `explore.html` — 多层级问题地图：领域 → 主题 → 核心问题 → 机制与证据；包含 90 个问题节点、面包屑、树形导航、站内搜索和跨层级跳转。 / Multi-level atlas: fields → topics → questions → mechanisms and evidence, with 90 nodes, breadcrumbs, tree navigation, search and cross-level links.
 
-- `index.html` — 探索岛首页：今日奇问、随机探索、主题远征、创造工坊、静态知识收藏、站内搜索与英文朗读。 / The island homepage: daily questions, random discovery, expeditions, creative challenges, static library, local search and English listening.
-- `field-guide.html` — 探索指南：发现问题、寻找证据、绘制机制、挑战观点、创造作品。 / Field guide: notice questions, find evidence, map mechanisms, challenge ideas and create work.
-- `commons.html` — 开放公地：公开阅读、分享邀请卡、共同创作原则与社区建设说明。 / The Commons: public reading, shareable invitations, collaboration principles and the roadmap for community building.
+- `index.html` — 首页：今日奇问、随机问题、更多内容、写作与实践、静态知识收藏、站内搜索与英文朗读。 / The island homepage: daily questions, random discovery, expeditions, creative challenges, static library, local search and English listening.
+- `field-guide.html` — 提问方法：发现问题、寻找证据、绘制机制、挑战观点、创造作品。 / Field guide: notice questions, find evidence, map mechanisms, challenge ideas and create work.
+- `commons.html` — 分享：公开阅读、分享邀请卡、共同创作原则与社区建设说明。 / The Commons: public reading, shareable invitations, collaboration principles and the roadmap for community building.
 
 ## 内容与档案 / Content and archive
 
-- `issues/YYYY-MM-DD.html` — 按日期独立保存的双语探索记录。 / Date-based bilingual exploration issues.
+- `issues/YYYY-MM-DD.html` — 按日期独立保存的双语杂志。 / Date-based bilingual exploration issues.
 - `issues/YYYY-MM-DD.md` — 对应的Markdown原始记录。 / Corresponding Markdown source records.
 - `reading/*.html` — 双语专题阅读和研究导读。 / Bilingual thematic readings and research guides.
 - `sources/*.html` — 本地静态来源档案，记录来源、采集日期、双语要点、编辑解释和版权说明。 / Local static source records with attribution, capture dates, bilingual key points, editorial interpretation and copyright notes.
@@ -45,11 +45,11 @@
 
 ## 设计原则 / Design principles
 
-1. **问题优先 / Questions first** — 不按僵硬学科边界限制探索；从问题出发，跨领域建立连接。 / Do not let rigid disciplinary boundaries constrain exploration; begin with questions and connect fields.
+1. **问题优先 / Questions first** — 不按僵硬学科边界限制学习；从问题出发，跨领域建立连接。 / Do not let rigid disciplinary boundaries constrain exploration; begin with questions and connect fields.
 2. **证据优先 / Evidence first** — 区分原始证据、专业解释、编辑推断和个人观点。 / Distinguish primary evidence, expert interpretation, editorial inference and personal opinion.
 3. **作品导向 / Make things** — 把理解变成图解、短文、实验、模型、观察记录或其他可检查的作品。 / Turn understanding into diagrams, essays, experiments, models, field notes or other inspectable work.
 4. **允许修正 / Revision is progress** — 保留不确定性、反例和重要修订，不把改变看法当作失败。 / Preserve uncertainty, counterexamples and important revisions; changing one's mind is not failure.
-5. **不以打卡替代学习 / No streaks as a proxy** — 不用速度、排名或连续打卡衡量探索质量。 / Do not measure exploration by speed, rankings or streaks.
+5. **不以打卡替代学习 / No streaks as a proxy** — 不用速度、排名或连续打卡衡量学习质量。 / Do not measure exploration by speed, rankings or streaks.
 6. **开放分享 / Open sharing** — 鼓励分享问题、来源和原创作品，尊重署名、隐私与授权。 / Encourage sharing questions, sources and original work while respecting attribution, privacy and licences.
 
 ## 双语与朗读 / Bilingual and listening support
@@ -64,9 +64,9 @@
 - 每份来源档案尽可能记录机构、标题、原始出处、采集日期、页面性质和授权说明。 / Each source record documents the institution, title, original attribution, capture date, page type and licensing note wherever possible.
 - 静态保存不等于自动获得版权。只有在具体许可允许时才复制或翻译原文；否则使用摘要、必要短引文和独立解释。 / Static preservation does not grant copyright. Reproduce or translate source text only where the specific licence permits; otherwise use summaries, necessary short quotations and original analysis.
 
-## 开放公地当前阶段 / Current stage of the Commons
+## 分享当前阶段 / Current stage of the Commons
 
-网站当前支持公开阅读、页面链接分享和可复制的探索邀请卡；尚未接入用户账号、评论区或自动投稿系统。任何后续社区功能都应先明确隐私、审核、署名、授权和内容管理规则。 / The site currently supports public reading, page sharing and a copyable exploration invitation. User accounts, comments and automated submissions are not yet connected. Any future community features must first define privacy, moderation, attribution, licensing and content-management rules.
+网站当前支持公开阅读、页面链接分享和可复制的分享邀请；尚未接入用户账号、评论区或自动投稿系统。任何后续社区功能都应先明确隐私、审核、署名、授权和内容管理规则。 / The site currently supports public reading, page sharing and a copyable exploration invitation. User accounts, comments and automated submissions are not yet connected. Any future community features must first define privacy, moderation, attribution, licensing and content-management rules.
 
 ## V5 工程基础 / V5 Engineering Foundation
 

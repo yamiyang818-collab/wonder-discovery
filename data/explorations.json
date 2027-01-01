@@ -289,8 +289,8 @@
       "level": 2,
       "title": "深海生命与极端生态",
       "en": "Deep-Sea Life & Extreme Ecosystems",
-      "desc": "探索没有阳光的生态系统如何获取能量并维持生命。",
-      "lead": "探索没有阳光的生态系统如何获取能量并维持生命。",
+      "desc": "了解没有阳光的生态系统如何获取能量并维持生命。",
+      "lead": "了解没有阳光的生态系统如何获取能量并维持生命。",
       "children": [
         "deep-life-q1",
         "deep-life-q2"
@@ -298,7 +298,7 @@
       "sections": [
         {
           "title": "本主题的核心 / The central idea",
-          "body": "探索没有阳光的生态系统如何获取能量并维持生命。",
+          "body": "了解没有阳光的生态系统如何获取能量并维持生命。",
           "bodyEn": "Explore how ecosystems without sunlight obtain energy and sustain complex forms of life."
         },
         {
@@ -2649,8 +2649,8 @@
       "level": 2,
       "title": "语言与认知",
       "en": "Language & Cognition",
-      "desc": "探索语言如何组织经验、传递知识并影响思考。",
-      "lead": "探索语言如何组织经验、传递知识并影响思考。",
+      "desc": "了解语言如何组织经验、传递知识并影响思考。",
+      "lead": "了解语言如何组织经验、传递知识并影响思考。",
       "children": [
         "language-q1",
         "language-q2"
@@ -2658,7 +2658,7 @@
       "sections": [
         {
           "title": "本主题的核心 / The central idea",
-          "body": "探索语言如何组织经验、传递知识并影响思考。",
+          "body": "了解语言如何组织经验、传递知识并影响思考。",
           "bodyEn": "Explore how language organises experience, transmits knowledge and influences thought."
         },
         {

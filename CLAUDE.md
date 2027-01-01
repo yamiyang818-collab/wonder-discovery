@@ -1,7 +1,7 @@
-# Claude Code Project Instructions — Wonder & Discovery
+# Claude Code Project Instructions
 
 ## Product mission
-Build **惊奇与探索 / Wonder & Discovery** as a durable, bilingual, interdisciplinary learning and knowledge-discovery system. It is not merely a course catalogue, reading library, news feed, or feature showcase. The product should help learners discover meaningful questions, understand mechanisms, reason independently, create inspectable work, and build knowledge over years.
+Build the website as a durable, bilingual, interdisciplinary learning and knowledge-discovery system. It is not merely a course catalogue, reading library, news feed, or feature showcase. The product should help learners discover meaningful questions, understand mechanisms, reason independently, create inspectable work, and build knowledge over years.
 
 ## Non-negotiable principles
 1. Preserve existing published pages, date-based archives, attribution, learner progress and user-created work. Never overwrite historical issues to make a new release look complete.
@@ -92,4 +92,7 @@ A task is done only when code/data are committed, automated checks pass, the rel
 - Evolve actual inquiry projects incrementally using publicly checkable sources: hard-tech product/technology/market/supply chain/cost-profit/commercial discovery, natural science and engineering, human experience and arts, classics and ideas. Include a substantial counterexample/constraint and a useful next step, not empty category pages. Use ordinary low-risk observation for personal experience, not claims of clinical effects. Maintain local private research records, never publish personal progress or company information. Do not set a finish date or judge learning without learner evidence. Daily journal and English publication still take priority; do not reissue archived editions.
 
 ### Plain-language navigation (2027-01-01)
-- Use simple, natural reader-facing names: 问题与探索 / Questions & Exploration (inquiry.html), 探索笔记 / Exploration Notes (research.html), 英语练习 / English Practice (english/lab.html). Do not name site sections, courses or personal-growth activities 实验室、研究室、成长实验 or lab/studio metaphors. Keep scientific terminology, institution names and authentic source titles where factually appropriate. Use existing URLs, IDs and storage keys; preserve dated publications and learning data. Prefer actions such as 阅读、提问、练习、记录、创作 instead of invented institutional labels or slogans.
+- Use simple, natural reader-facing names: 问题 / Questions (inquiry.html), 笔记 / Notes (research.html), 英语练习 / English Practice (english/lab.html). Do not name site sections, courses or personal-growth activities 实验室、研究室、成长实验 or lab/studio metaphors. Keep scientific terminology, institution names and authentic source titles where factually appropriate. Use existing URLs, IDs and storage keys; preserve dated publications and learning data. Prefer actions such as 阅读、提问、练习、记录、创作 instead of invented institutional labels or slogans.
+
+### Naming preference (2027-01-01)
+- The reader prefers no invented site brand for now. Use 首页 / Home for the homepage link and page-specific browser titles; no replacement project name, slogan, or pseudo-institution. Use 问题 / Questions (inquiry.html), 笔记 / Notes (research.html), 问题地图 / Question Map (explore.html), 提问方法 / Asking Questions (field-guide.html), 英语练习 / English Practice, 阅读 / Reading, 世界 / World. Avoid naming features with 探索 or its metaphorical equivalents. Keep legitimate scientific and historical terms in content. Keep repository name, URLs, archives, private storage keys and all functionality intact. Do not invent a new brand unless the reader approves it.

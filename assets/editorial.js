@@ -13,6 +13,9 @@
   }
   // Only explicit bilingual paragraph pairs are switched. English study passages remain English.
   setLang(lang());
+  // Legacy edition chrome only; never rewrite article content or private data.
+  if(typeof document.title==='string')document.title=document.title.replace(/\s*[·|｜]\s*(?:Wonder\s*&\s*Discovery|惊奇与探索)\s*$/i,'');
+  $$('a[href="../index.html"],a[href="index.html"],a.brand').forEach(a=>{if(/惊奇与探索|Wonder\s*&\s*Discovery/i.test(a.textContent))a.textContent='首页'});
   // Update legacy navigation labels without modifying dated editions or learning records.
   $$('a[href^="lab.html?date="]').forEach(a=>{const label=a.textContent;if(label.includes('English Lab')||label.includes('英语实验室'))a.textContent=label.replaceAll('English Lab','English Practice').replaceAll('英语实验室','英语练习')});
   function splitSentences(text){const t=text.trim().replace(/\s+/g,' ');if(!t)return [];if(typeof Intl.Segmenter==='function')return [...new Intl.Segmenter('en',{granularity:'sentence'}).segment(t)].map(v=>v.segment.trim()).filter(Boolean);return t.match(/[^.!?]+(?:[.!?]+|$)/g)?.map(x=>x.trim()).filter(Boolean)||[t]}
