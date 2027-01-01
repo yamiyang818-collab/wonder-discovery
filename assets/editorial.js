@@ -13,6 +13,8 @@
   }
   // Only explicit bilingual paragraph pairs are switched. English study passages remain English.
   setLang(lang());
+  // Update legacy navigation labels without modifying dated editions or learning records.
+  $('a[href^="lab.html?date="]').forEach(a=>{const label=a.textContent;if(label.includes('English Lab')||label.includes('英语实验室'))a.textContent=label.replaceAll('English Lab','English Practice').replaceAll('英语实验室','英语练习')});
   function splitSentences(text){const t=text.trim().replace(/\s+/g,' ');if(!t)return [];if(typeof Intl.Segmenter==='function')return [...new Intl.Segmenter('en',{granularity:'sentence'}).segment(t)].map(v=>v.segment.trim()).filter(Boolean);return t.match(/[^.!?]+(?:[.!?]+|$)/g)?.map(x=>x.trim()).filter(Boolean)||[t]}
   let cancelActive=()=>{};
   function speaker(scope){

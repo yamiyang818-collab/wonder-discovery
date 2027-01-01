@@ -6,11 +6,13 @@ const fake=(extras={})=>({checked:false,value:'',hidden:false,textContent:'',dat
 const c=fake(),saved=fake(),t=fake(),btn=fake(),answer=fake({hidden:true}),reveal=fake(),status=fake(),langSelect=fake({addEventListener(name,fn){this.handler=fn}}),langHost=fake({querySelector(){return langSelect}});
 const nodes={'[data-read-check]':c,'[data-save-question]':saved,'textarea':t,'[data-save-note]':btn,'[data-reveal]':reveal,'[data-answer]':answer,'[data-local-status]':status};
 const ref=fake({dataset:{reflect:'issues/2026-12-30.html'},querySelector:q=>nodes[q]||null});
+const historicLink=fake({textContent:'进入英语实验室：点词、收藏与回忆 / English Lab'});
 const body=fake(), map=new Map([['wd-progress','legacy untouched'],['wd-lang','bi']]);
-const events={};const document={body,querySelector:q=>q==='[data-language]'?langHost:null,querySelectorAll:q=>q==='[data-reflect]'?[ref]:q==='[data-lang-mode]'?[langSelect]:[],getElementById:()=>null};
+const events={};const document={body,querySelector:q=>q==='[data-language]'?langHost:null,querySelectorAll:q=>q==='[data-reflect]'?[ref]:q==='[data-lang-mode]'?[langSelect]:q==='a[href^="lab.html?date="]'?[historicLink]:[],getElementById:()=>null};
 const window={addEventListener:(n,f)=>{events[n]=f},dispatchEvent:e=>events[e.type]?.()};
 const localStorage={getItem:k=>map.get(k)??null,setItem:(k,v)=>map.set(k,v)};
 vm.runInNewContext(src,{document,window,localStorage,location:{hash:''},Event:class{constructor(type){this.type=type}},Intl});
+assert.equal(historicLink.textContent,'进入英语练习：点词、收藏与回忆 / English Practice');
 assert.equal(body.dataset.lang,'bi');langSelect.handler({target:{value:'en'}});assert.equal(body.dataset.lang,'en');assert.equal(map.get('wd-lang'),'en');
 c.checked=true;c.onchange();saved.checked=true;saved.onchange();t.value='A private observation';btn.onclick();reveal.onclick();assert.equal(answer.hidden,false);reveal.onclick();assert.equal(answer.hidden,true);
 let state=JSON.parse(map.get('wd-editorial-progress-v1'));assert.equal(state.read['issues/2026-12-30.html'],true);assert.equal(state.saved['issues/2026-12-30.html'],true);assert.equal(state.notes['issues/2026-12-30.html'],'A private observation');assert.equal(map.get('wd-progress'),'legacy untouched');

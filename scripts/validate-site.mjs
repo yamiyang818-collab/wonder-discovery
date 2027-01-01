@@ -290,3 +290,7 @@ for (const id of ["method","industry","science","perception","output"]) if (inqu
 for (const p of ["index.html","research.html","workbench.html"]) if(!read(p).includes('href="inquiry.html"')) throw new Error("Missing inquiry entry: "+p);
 if(searchIndex.filter(x=>x.path==="inquiry.html").length!==1 || !inquiry.includes('href="research.html#title"') || (inquiry.match(/lang="en"/g)||[]).length<12 || (inquiry.match(/href="https:\/\//g)||[]).length<3 || !inquiry.includes("教学假设") || !inquiry.includes("3.75")) throw new Error("Incomplete inquiry practice, source or search structure");
 console.log("Inquiry lab: three guided projects, source links, bilingual tasks, existing private research workflow and entry points checked.");
+
+// Plain-language labels: only navigation/feature names, not real scientific terminology.
+for(const p of ["index.html","inquiry.html","research.html","workbench.html","english/index.html","english/lab.html","data/search-index.json","world.html","quality.html","lesson.html"]){const body=read(p);if(/问题实验室|研究实验室|个人研究室|英语实验室|成长实验|Inquiry Lab|English Lab|Research Lab/i.test(body))throw new Error("Outdated reader-facing terminology: "+p);}
+console.log("Plain-language navigation checked; existing paths preserved.");

@@ -1,6 +1,6 @@
 [
   {
-    "title": "问题实验室 / Inquiry Lab：从问题到原创作品",
+    "title": "问题与探索 / Questions & Exploration：从问题到原创作品",
     "path": "inquiry.html",
     "keywords": "好奇心 科学行为 提问 假设 证据 反例 原创作品 研究 AMR 机器人 产品 技术 商业 市场 供应链 成本 利润 ROI 韦布 莫奈 观察 inquiry hypothesis evidence research robotics economics perception"
   },
@@ -65,7 +65,7 @@
     "keywords": "今日任务 英语 系统 学习 研究 作品 反馈 自检 practice learning workbench logic research"
   },
   {
-    "title": "英语实验室：点词精读与间隔复习 / English Lab",
+    "title": "英语练习：点词精读与间隔复习 / English Practice",
     "path": "english/lab.html",
     "keywords": "英文 英语 点击单词 生词本 复习 单句 朗读 词汇 spaced repetition vocabulary recall"
   },
@@ -155,9 +155,9 @@
     "keywords": "学科地图 系统课程 学习世界 终身学习 数学 物理 化学 生物 地球科学 海洋科学 AI 计算机 机器人 半导体 能源 经济学 金融 心理学 社会学 历史 哲学 逻辑 艺术 音乐 建筑 文学 舞蹈 curriculum syllabus discipline learning world lifelong learning"
   },
   {
-    "title": "个人研究室 / Personal Research Lab",
+    "title": "探索笔记 / Exploration Notes",
     "path": "research.html",
-    "keywords": "研究室 个人研究 问题 假设 证据 反例 笔记 原创作品 研究项目 personal research inquiry hypothesis evidence counterexample notes original work"
+    "keywords": "探索笔记 个人研究 问题 假设 证据 反例 笔记 原创作品 研究项目 personal research inquiry hypothesis evidence counterexample notes original work"
   },
   {
     "title": "层层探索 / Exploration Atlas",
