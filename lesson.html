@@ -13,7 +13,7 @@ table{width:100%;border-collapse:collapse;font-size:13px;background:var(--paper)
 .source-list{padding-left:20px}.source-list li{margin:6px 0;font-size:13px}footer{border-top:1px solid var(--line);padding-top:15px;color:var(--muted);font:11px/1.8 Arial;margin-top:30px}
 body[data-lang="zh"] .en,body[data-lang="zh"] .en-title{display:none!important}body[data-lang="en"] .zh{display:none!important}
 @media(max-width:800px){.steps{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}@media(max-width:560px){main{padding:12px}.nav{padding:10px 12px}.metrics{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero{padding:24px 19px}}
-</style></head><body data-lang="bi"><header><div class="nav"><a class="brand" href="index.html">首页</a><div><a href="world.html">学科课程 / Learning World</a><a href="workbench.html#logic">迁移练习工作台</a> <button id="lang">双语 / Bilingual</button><button id="theme">◐ 外观 / Theme</button></div></div></header><main id="app"><div class="panel">课程正在加载… / Loading lesson…</div></main>
+</style></head><body data-lang="bi"><header><div class="nav"><a class="brand" href="index.html">首页</a><div><a href="world.html">学科课程 / Learning World</a><a href="workbench.html#logic">迁移练习</a> <button id="lang">双语 / Bilingual</button><button id="theme">◐ 外观 / Theme</button></div></div></header><main id="app"><div class="panel">课程正在加载… / Loading lesson…</div></main>
 <script>
 const $=id=>document.getElementById(id),params=new URLSearchParams(location.search),lessonId=params.get("lesson")||"logic-foundations";
 let lesson=null,mode=localStorage.getItem("wd-lang")||"bi";if(!["bi","zh","en"].includes(mode))mode="bi";document.body.dataset.lang=mode;

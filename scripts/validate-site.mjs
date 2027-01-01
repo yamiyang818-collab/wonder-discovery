@@ -298,3 +298,7 @@ console.log("Plain-language navigation checked; existing paths preserved.");
 // The current site is intentionally unbranded. Dated historical files stay intact.
 for(const p of ["index.html","inquiry.html","research.html","explore.html","field-guide.html","workbench.html","data/search-index.json","english/index.html","english/lab.html","reading/index.html","topics/index.html","world.html"]){if(/惊奇与探索|Wonder\s*(?:&amp;|&)\s*Discovery|问题与探索|探索笔记|世界探索|探索指南/i.test(read(p)))throw new Error("Old public label: "+p);}
 console.log("Unbranded homepage and plain reader-facing names checked.");
+
+// Functional name for the existing learning page; technical paths are unchanged.
+for(const p of ["index.html","workbench.html","inquiry.html","english/index.html","english/lab.html","english/press/index.html","english/press/ai-and-energy.html","lesson.html","assets/workbench.js","data/search-index.json"]){if(/工作台|Learning Desk/i.test(read(p)))throw new Error("Old learning label: "+p);}
+console.log("Learning labels checked.");
