@@ -2,7 +2,7 @@ name: Check Daily Publication
 
 on:
   schedule:
-    # 09:30 Asia/Shanghai; the daily editorial run is scheduled for 08:30.
+    # 09:30 Asia/Shanghai; after 05:00 publication and 08:00 recovery.
     - cron: "30 1 * * *"
   workflow_dispatch:
 
@@ -23,5 +23,5 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Verify today's public issue is archived
+      - name: Verify today's magazine and English lesson are archived
         run: node scripts/check-daily-issue.mjs

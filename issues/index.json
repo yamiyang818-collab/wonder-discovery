@@ -1,5 +1,20 @@
 [
   {
+    "date": "2027-01-01",
+    "issue": 6,
+    "title": {
+      "zh": "同一座城市，为什么隔一条街就可能有不同的夏天？",
+      "en": "Why can summer feel different just one street away?"
+    },
+    "summary": {
+      "zh": "从自行车移动测温、树冠与路面热交换，到修拉的公园画作，理解城市微气候如何由空间尺度、能量流和设计共同塑造。",
+      "en": "Mobile temperature measurements, tree canopy, pavement and Seurat's park scene reveal how spatial scale, energy flows and design shape urban microclimates."
+    },
+    "category": "science-nature",
+    "htmlPath": "issues/2027-01-01.html",
+    "markdownPath": "issues/2027-01-01.md"
+  },
+  {
     "date": "2026-12-31",
     "issue": 5,
     "title": {
