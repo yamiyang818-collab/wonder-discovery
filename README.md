@@ -18,7 +18,7 @@
 - `lesson.html?lesson=logic-foundations` — 首个完整引导式双语讲义：采用最近发展区、渐进提示、三道客观题和书面推理说明；选择题得分不会自动判定掌握。 / First complete ZPD-guided bilingual lesson, with graduated hints, three objective questions and written reasoning; multiple-choice scores do not automatically establish mastery.
 - `quality.html` — 课程质量审查：公开32门学科的成熟度、验收标准、已完成优化和下一阶段建设顺序。 / Curriculum quality review: maturity, acceptance criteria, delivered improvements and next development sequence.
 - `data/learning-design.json` — 32门学科共用的教学设计协议：最近发展区、难度校准、问题阶梯、横纵研究方法与课程质量门槛。 / Shared pedagogical protocol for all 32 disciplines.
-- `research.html` — 个人研究室：本地保存研究问题、假设、证据、反例、修订判断和原创作品；支持 JSON 备份与导入。 / A local-first research notebook with JSON export and import.
+- `research.html` — 探索笔记：本地保存研究问题、假设、证据、反例、修订判断和原创作品；支持 JSON 备份与导入。 / A local-first research notebook with JSON export and import.
 
 - `explore.html` — 多层级探索地图：领域 → 主题 → 核心问题 → 机制与证据；包含 90 个探索节点、面包屑、树形导航、站内搜索和跨层级跳转。 / Multi-level atlas: fields → topics → questions → mechanisms and evidence, with 90 nodes, breadcrumbs, tree navigation, search and cross-level links.
 
