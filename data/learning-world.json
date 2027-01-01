@@ -84,7 +84,7 @@
       "en": "Batch 5: Humanity & Creation",
       "question": "人类如何形成价值、思想、审美，并创造意义？",
       "questionEn": "How do humans form values, ideas and aesthetics, and create meaning?",
-      "intro": "通过伦理、认识论、政治思想，以及音乐、艺术、建筑、文学和舞蹈，探索价值判断、思想传统、审美经验与身体表达。",
+      "intro": "通过伦理、认识论、政治思想，以及音乐、艺术、建筑、文学和舞蹈，理解价值判断、思想传统、审美经验与身体表达。",
       "introEn": "Explore value judgements, intellectual traditions, aesthetic experience and embodied expression through ethics, epistemology, political thought, music, art, architecture, literature and dance.",
       "tracks": [
         "ethics",
@@ -4181,7 +4181,7 @@
     "title": "32 disciplines in five sequential learning batches",
     "titleZh": "32门学科，五个递进学习批次",
     "principle": "Five batches provide a coherent learning sequence, not a restriction on exploration. Each discipline retains its four-stage pathway and 12 learning units. Batch order moves from cognitive tools to understanding the world, technological change, economic-social systems, and human meaning and creation.",
-    "principleZh": "五批次用于建立递进的学习顺序，而不是限制自由探索。每门学科仍保留四个阶段、十二个学习单元。整体顺序从认知工具出发，逐步理解自然与文明、技术变革、经济社会系统，最后进入人类价值、思想与创造。",
+    "principleZh": "五批次用于建立递进的学习顺序，而不是限制跨领域学习。每门学科仍保留四个阶段、十二个学习单元。整体顺序从认知工具出发，逐步理解自然与文明、技术变革、经济社会系统，最后进入人类价值、思想与创造。",
     "batches": [
       {
         "order": 1,

@@ -294,3 +294,7 @@ console.log("Inquiry lab: three guided projects, source links, bilingual tasks, 
 // Plain-language labels: only navigation/feature names, not real scientific terminology.
 for(const p of ["index.html","inquiry.html","research.html","workbench.html","english/index.html","english/lab.html","data/search-index.json","world.html","quality.html","lesson.html"]){const body=read(p);if(/问题实验室|研究实验室|个人研究室|英语实验室|成长实验|Inquiry Lab|English Lab|Research Lab/i.test(body))throw new Error("Outdated reader-facing terminology: "+p);}
 console.log("Plain-language navigation checked; existing paths preserved.");
+
+// The current site is intentionally unbranded. Dated historical files stay intact.
+for(const p of ["index.html","inquiry.html","research.html","explore.html","field-guide.html","workbench.html","data/search-index.json","english/index.html","english/lab.html","reading/index.html","topics/index.html","world.html"]){if(/惊奇与探索|Wonder\s*(?:&amp;|&)\s*Discovery|问题与探索|探索笔记|世界探索|探索指南/i.test(read(p)))throw new Error("Old public label: "+p);}
+console.log("Unbranded homepage and plain reader-facing names checked.");
