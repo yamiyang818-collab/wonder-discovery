@@ -96,3 +96,5 @@ A task is done only when code/data are committed, automated checks pass, the rel
 
 ### Naming preference (2027-01-01)
 - The reader prefers no invented site brand for now. Use 首页 / Home for the homepage link and page-specific browser titles; no replacement project name, slogan, or pseudo-institution. Use 问题 / Questions (inquiry.html), 笔记 / Notes (research.html), 问题地图 / Question Map (explore.html), 提问方法 / Asking Questions (field-guide.html), 英语练习 / English Practice, 阅读 / Reading, 世界 / World. Avoid naming features with 探索 or its metaphorical equivalents. Keep legitimate scientific and historical terms in content. Keep repository name, URLs, archives, private storage keys and all functionality intact. Do not invent a new brand unless the reader approves it.
+
+- Use 学习 / Learning for workbench.html. Do not call this feature 工作台、学习工作台、Desk or Learning Desk in reader-facing text. The existing filename, URLs, anchors and learner storage remain unchanged. 

@@ -58,7 +58,7 @@
     for(const [name,used] of [['hint',r?.hintUsed],['model',r?.modelUsed]]){$(name).dataset.used=String(!!used);$(name).setAttribute('aria-expanded','false');$(name+'-text').hidden=true;}
     $('export-box').hidden=true;$('save-status').className='status';$('save-status').textContent=r?'已载入'+(r.status==='checked'?'自查成果':'草稿')+'；修改后请保存。':'未提交个人成果。';renderHistory();
   }
-  $('today').textContent=date+' · LEARNING DESK';
+  $('today').textContent=date+' · LEARNING';
   try{document.documentElement.dataset.theme=localStorage.getItem('wd-theme')||'light'}catch(_){}
   $('theme').addEventListener('click',()=>{const mode=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=mode;try{localStorage.setItem('wd-theme',mode)}catch(_){}});
   document.querySelectorAll('[data-track]').forEach(b=>b.addEventListener('click',()=>selectTrack(b.dataset.track)));
