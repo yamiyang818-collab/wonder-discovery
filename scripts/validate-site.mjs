@@ -302,3 +302,13 @@ console.log("Unbranded homepage and plain reader-facing names checked.");
 // Functional name for the existing learning page; technical paths are unchanged.
 for(const p of ["index.html","workbench.html","inquiry.html","english/index.html","english/lab.html","english/press/index.html","english/press/ai-and-energy.html","lesson.html","assets/workbench.js","data/search-index.json"]){if(/工作台|Learning Desk/i.test(read(p)))throw new Error("Old learning label: "+p);}
 console.log("Learning labels checked.");
+
+// Reader-first entry points must survive daily cover replacements.
+const readerStart = front.match(/<section[^>]*id="reader-start"[\s\S]*?<\/section>/)?.[0];
+if (!readerStart || front.indexOf(readerStart) > front.indexOf('id="journal"') || !readerStart.includes('data-lang-part="zh"') || !readerStart.includes('data-lang-part="en"')) throw new Error("Missing bilingual reader purpose before latest issue");
+for (const target of ["#journal","topics/index.html","english/press/index.html"]) if (!readerStart.includes('href="'+target+'"')) throw new Error("Missing reader start route: "+target);
+for (const id of ["technology","nature","business","mind-arts"]) if (!topicalHub.includes('id="'+id+'"') || !topicalHub.includes('href="#'+id+'"')) throw new Error("Missing topic group or quick link: "+id);
+console.log("Reader purpose and grouped topic routes checked.");
+
+if (!englishHome.includes('id="english-start"') || !englishHome.includes('id="english-start-read"') || !englishHome.includes('id="english-start-practice"') || !englishHome.includes('href="lab.html#review"') || !englishHome.includes("lessons=d;latest();render();review()")) throw new Error("Missing current English lesson or practice routes");
+console.log("Latest English lesson and read/practice/review paths checked.");
