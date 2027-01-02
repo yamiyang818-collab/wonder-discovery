@@ -1,5 +1,59 @@
 [
   {
+    "date": "2027-01-02",
+    "id": "production-flow",
+    "title": {
+      "zh": "制造中的时间：为什么越忙越慢？",
+      "en": "Manufacturing flow: why being busy can slow delivery"
+    },
+    "path": "english/press/production-flow.html",
+    "articles": [
+      {
+        "id": "capacity",
+        "title": {
+          "zh": "利用率与排队的数学关系",
+          "en": "Capacity and the mathematics of waiting"
+        },
+        "source": "MIT OpenCourseWare · 2.854, Fall 2016",
+        "url": "https://live.ocw.mit.edu/courses/2-854-introduction-to-manufacturing-systems-fall-2016/927056a1af54772a587fd84ad4951e71_MIT2_854F16_Mm1Queue.pdf#page=1",
+        "published": "2016年秋课程（确切材料发布日期未核验）",
+        "verified": "2027-01-02",
+        "access": "实际查阅讲义第1页，模型假设、系统时间与纯等待时间公式。",
+        "quoteWords": 9,
+        "bridgeWords": 175
+      },
+      {
+        "id": "setup",
+        "title": {
+          "zh": "改善换模：不一定先买新设备",
+          "en": "Recovering capacity through faster changeovers"
+        },
+        "source": "NIST MEP · Atlantis Industries",
+        "url": "https://www.nist.gov/mep/successstories/2026/helping-clients-reduce-setup-times",
+        "published": "2026-12-15",
+        "verified": "2027-01-02",
+        "access": "核验公司背景、挑战、项目方法、结果；基线细节、观察期限未知。",
+        "quoteWords": 11,
+        "bridgeWords": 172
+      },
+      {
+        "id": "handoffs",
+        "title": {
+          "zh": "订单越多，为什么反而出问题？",
+          "en": "When order growth exposes weak handoffs"
+        },
+        "source": "NIST MEP · Lochard Inc.",
+        "url": "https://www.nist.gov/mep/successstories/2024/fastlane-breaks-down-silos-at-lochard-inc",
+        "published": "2024-07-31",
+        "verified": "2027-01-02",
+        "access": "核验About、Challenge、MEP's Role、Results，未获取订单流水和独立审计。",
+        "quoteWords": 13,
+        "bridgeWords": 180
+      }
+    ],
+    "expressions": 8
+  },
+  {
     "date": "2026-12-30",
     "id": "ai-and-energy",
     "title": {
