@@ -1,5 +1,20 @@
 [
   {
+    "title": "设备从80%忙到90%，为什么订单停留时间可能翻倍？ / Why can moving from 80% to 90% utilisation double lead time?",
+    "path": "issues/2027-01-02.html",
+    "keywords": "制造 交期 排队 供应商 产能 换型 利润 Little queue utilisation capacity"
+  },
+  {
+    "title": "为什么忙碌的工厂反而可能交付缓慢 / Why a busy factory can deliver slowly",
+    "path": "english/2027-01-02.html",
+    "keywords": "英语 商务 交期 供应商 询价 lead time capacity queue"
+  },
+  {
+    "title": "制造中的时间：为什么越忙越慢？ / Manufacturing flow: why being busy can slow delivery",
+    "path": "english/press/production-flow.html",
+    "keywords": "外刊 窄式阅读 制造 产能 交期 NIST MIT 供应商 商务 英语 setup lead time"
+  },
+  {
     "title": "同一座城市，为什么隔一条街就可能有不同的夏天？ / Why can summer feel different just one street away?",
     "path": "issues/2027-01-01.html",
     "keywords": "城市 热岛 微气候 空气温度 树冠 蒸散 修拉 城市设计 pavement canopy urban heat microclimate"

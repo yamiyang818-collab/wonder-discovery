@@ -1,5 +1,20 @@
 [
   {
+    "date": "2027-01-02",
+    "issue": 7,
+    "title": {
+      "zh": "设备从80%忙到90%，为什么订单停留时间可能翻倍？",
+      "en": "Why can moving from 80% to 90% utilisation double lead time?"
+    },
+    "summary": {
+      "zh": "一台机器不变，只多接一点订单，交付时间却可能翻倍。用排队模型和近期真实制造案例，判断供应商产能、交付风险与降本机会。",
+      "en": "One more order can change much more than output. A queueing model and real manufacturing cases reveal capacity risk, delivery trade-offs and cost opportunities."
+    },
+    "category": "economy-business",
+    "htmlPath": "issues/2027-01-02.html",
+    "markdownPath": "issues/2027-01-02.md"
+  },
+  {
     "date": "2027-01-01",
     "issue": 6,
     "title": {
